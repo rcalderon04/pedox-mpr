@@ -1,0 +1,22 @@
+Removed Pin From Net: NetName=VCC_P3V3 Pin=J1-2
+Added Pin To Net: NetName=VCC_P3V3 Pin=J21-2
+Added Pin To Net: NetName=VCC_P3V3 Pin=J21-2
+Added Pin To Net: NetName=VCC_P3V3 Pin=R1-2
+Added Member To Class: ClassName=U_3V3_LDO Member=Component C1 CAP 22uF 10V 0805(2012)
+Added Member To Class: ClassName=U_3V3_LDO Member=Component C2 CAP 4.7uF 16V 0603(1608)
+Added Member To Class: ClassName=U_3V3_LDO Member=Component C3 CAP 10nF 50V 0402(1005)
+Added Member To Class: ClassName=U_3V3_LDO Member=Component C4 CAP 22uF 10V 0805(2012)
+Added Member To Class: ClassName=U_DAQ_Connectors Member=Component J11 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=U_DAQ_POWER_PATH Member=Component J21 
+Added Member To Class: ClassName=U_3V3_LDO Member=Component R1 R2_1
+Added Member To Class: ClassName=U_3V3_LDO Member=Component R2 R2_1
+Added Member To Class: ClassName=U_SAML21_Xplained_Pro_SAML21_peripherals Member=Component SW1 Can be ordered in low volumes from Mouser
+Added Member To Class: ClassName=U_3V3_LDO Member=Component U1 TPS735xxDRV
+Added Rule: Name=Schematic Assembly Testpoint Usage
+Added Rule: Name=Schematic Assembly Testpoint Usage_1
+Added Rule: Name=Schematic Assembly Testpoint Usage_2
+Added Rule: Name=Schematic Assembly Testpoint Usage_3
+Added Rule: Name=Schematic Assembly Testpoint Usage_4
+Added Rule: Name=Schematic Assembly Testpoint Usage_5
+Added Rule: Name=Schematic Assembly Testpoint Usage_6
+Added Rule: Name=Schematic Assembly Testpoint Usage_7

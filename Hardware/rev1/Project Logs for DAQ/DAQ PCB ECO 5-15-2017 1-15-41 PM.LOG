@@ -1,0 +1,62 @@
+Removed Pin From Net: NetName=VCC_TARGET_P5V0 Pin=J4-1
+Removed Pin From Net: NetName=PB09_S4_UART_RX Pin=J4-2
+Removed Pin From Net: NetName=DGND Pin=J4-3
+Removed Pin From Net: NetName=PB08_S4_UART_TX Pin=J4-4
+Removed Pin From Net: NetName=VCC_DS_RTC Pin=P1-1
+Removed Pin From Net: NetName=VCC_TARGET_P5V0 Pin=P1-2
+Removed Pin From Net: NetName=AGND Pin=P1-3
+Removed Pin From Net: NetName=DGND Pin=P1-4
+Removed Pin From Net: NetName=EXT_S1_P0 Pin=P1-5
+Removed Pin From Net: NetName=EXT_S1_P1 Pin=P1-6
+Removed Pin From Net: NetName=EXT_S1_P2 Pin=P1-7
+Removed Pin From Net: NetName=EXT_S1_P3 Pin=P1-8
+Removed Pin From Net: NetName=EXT_PA12 Pin=P1-9
+Removed Pin From Net: NetName=EXT_PA13 Pin=P1-10
+Removed Member From Class: ClassName=U_DAQ_Connectors Member=P1
+Change Component Footprint: Designator=J4 Old Footprint=AP8-00628 New Footprint=CONN HEADER .100 DUAL R/A 14POS
+Change Component Comment : Designator=J4 Old Comment=HEADER 2x2 New Comment=929667-01-07-I
+Change component parameters (AddParameter): Name = "Brand"; Value = "3M Electronic Solutions Division"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.ciiva.com/733/ts0769-733091.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.ciiva.com/733/ts0769-733091.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Factory Pack Quantity"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "3M"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number"; Value = "929667-01-07-I"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part # Aliases"; Value = "07630803654 80001315839"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pricing 1"; Value = "1=4.21, 10=3.765, 100=3.1006, 500=2.451, 1000=2.104, 5000=1.9194, 10000=1.8456 (USD)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Product Category"; Value = "Headers & Wire Housings"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Product Type"; Value = "Headers"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = "929"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stock 1"; Value = "0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "929667E-01-07-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "Pin Strip"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Brand"; Value = "3M Electronic Solutions Division"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.ciiva.com/733/ts0769-733091.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.ciiva.com/733/ts0769-733091.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Factory Pack Quantity"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "3M"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number"; Value = "929667-01-07-I"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part # Aliases"; Value = "07630803654 80001315839"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pricing 1"; Value = "1=4.21, 10=3.765, 100=3.1006, 500=2.451, 1000=2.104, 5000=1.9194, 10000=1.8456 (USD)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Product Category"; Value = "Headers & Wire Housings"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Product Type"; Value = "Headers"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = "929"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stock 1"; Value = "0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "929667E-01-07-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "Pin Strip"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VCC_DS_RTC Pin=J4-1
+Added Pin To Net: NetName=EXT_PA13 Pin=J4-2
+Added Pin To Net: NetName=VCC_TARGET_P5V0 Pin=J4-3
+Added Pin To Net: NetName=EXT_PA12 Pin=J4-4
+Added Pin To Net: NetName=DGND Pin=J4-5
+Added Pin To Net: NetName=EXT_S1_P3 Pin=J4-6
+Added Pin To Net: NetName=AGND Pin=J4-7
+Added Pin To Net: NetName=EXT_S1_P2 Pin=J4-8
+Added Pin To Net: NetName=EXT_S1_P0 Pin=J4-9
+Added Pin To Net: NetName=EXT_S1_P1 Pin=J4-10
+Added Pin To Net: NetName=VCC_TARGET_P5V0 Pin=J4-11
+Added Pin To Net: NetName=PB08_S4_UART_TX Pin=J4-12
+Added Pin To Net: NetName=DGND Pin=J4-13
+Added Pin To Net: NetName=PB09_S4_UART_RX Pin=J4-14

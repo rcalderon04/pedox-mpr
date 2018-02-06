@@ -1,0 +1,6 @@
+Removed Member From Class: ClassName=U_230VAC Stepdown 5V-20W Member=C8
+Removed Member From Class: ClassName=U_Battery_Charger_bq24030 Member=C17
+Removed Member From Class: ClassName=U_Solenoid Interface Member=U13
+Added Member To Class: ClassName=U_230VAC Stepdown 5V-20W Member=Component C5 CAP 1nF 50V 0603(1608)
+Added Member To Class: ClassName=U_Battery_Charger_bq24030 Member=Component C14 CAP 33uF 10V 1206(3216)
+Added Member To Class: ClassName=U_Solenoid Interface Member=Component U14 SFH6156-4T

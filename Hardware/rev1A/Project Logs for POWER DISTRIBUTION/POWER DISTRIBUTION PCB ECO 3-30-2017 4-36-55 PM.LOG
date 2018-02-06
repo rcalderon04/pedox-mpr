@@ -1,0 +1,30 @@
+Add component (AddParameter): Name = "MfgPN"; Value = "00-96-UNC-PAN-250L"; VariantName = "[No Variations]"
+Added Component: Designator=HW1(4-40 Pan Head)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "MfgPN"; Value = "00-96-UNC-PAN-250L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MfgPN"; Value = "00-96-UNC-PAN-250L"; VariantName = "[No Variations]"
+Added Component: Designator=HW2(4-40 Pan Head)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "MfgPN"; Value = "00-96-UNC-PAN-250L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MfgPN"; Value = "00-96-UNC-PAN-250L"; VariantName = "[No Variations]"
+Added Component: Designator=HW3(4-40 Pan Head)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "MfgPN"; Value = "00-96-UNC-PAN-250L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MfgPN"; Value = "00-96-UNC-PAN-250L"; VariantName = "[No Variations]"
+Added Component: Designator=HW4(4-40 Pan Head)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "MfgPN"; Value = "00-96-UNC-PAN-250L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MfgPN"; Value = "00-96-UNC-PAN-250L"; VariantName = "[No Variations]"
+Added Component: Designator=HW5(4-40 Pan Head)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "MfgPN"; Value = "00-96-UNC-PAN-250L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MfgPN"; Value = "00-96-UNC-PAN-250L"; VariantName = "[No Variations]"
+Added Component: Designator=HW6(4-40 Pan Head)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "MfgPN"; Value = "00-96-UNC-PAN-250L"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Power Distribution - TOP Member=Component HW1 00-96-UNC-PAN-250L
+Added Member To Class: ClassName=Power Distribution - TOP Member=Component HW2 00-96-UNC-PAN-250L
+Added Member To Class: ClassName=Power Distribution - TOP Member=Component HW3 00-96-UNC-PAN-250L
+Added Member To Class: ClassName=Power Distribution - TOP Member=Component HW4 00-96-UNC-PAN-250L
+Added Member To Class: ClassName=Power Distribution - TOP Member=Component HW5 00-96-UNC-PAN-250L
+Added Member To Class: ClassName=Power Distribution - TOP Member=Component HW6 00-96-UNC-PAN-250L

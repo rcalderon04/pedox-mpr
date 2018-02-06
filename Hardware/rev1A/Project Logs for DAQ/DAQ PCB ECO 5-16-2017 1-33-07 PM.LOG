@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=VCC_P3V3 Pin=R1-2
+Removed Pin From Net: NetName=AGND Pin=R2-1
+Removed Member From Class: ClassName=U_3V3_LDO Member=R1
+Removed Member From Class: ClassName=U_3V3_LDO Member=R2
+Added Member To Class: ClassName=U_SAML21_MCU Member=Component C15 CAP-NONPOL_4
+Added Member To Class: ClassName=U_DAQ_Connectors Member=Component J8 5103309-5

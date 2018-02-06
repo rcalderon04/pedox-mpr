@@ -1,0 +1,1507 @@
+Removed Pin From Net: NetName=GND_PWR Pin=C23-1
+Removed Pin From Net: NetName=VCC Pin=C23-2
+Removed Pin From Net: NetName=GND Pin=C24_U_Logic Optoisolator1-1
+Removed Pin From Net: NetName=VCC_MCU Pin=C24_U_Logic Optoisolator1-2
+Removed Pin From Net: NetName=GND Pin=C24_U_Logic Optoisolator2-1
+Removed Pin From Net: NetName=VCC_MCU Pin=C24_U_Logic Optoisolator2-2
+Removed Pin From Net: NetName=GND Pin=C24_U_Logic Optoisolator3-1
+Removed Pin From Net: NetName=VCC_MCU Pin=C24_U_Logic Optoisolator3-2
+Removed Pin From Net: NetName=GND Pin=C24_U_Logic Optoisolator4-1
+Removed Pin From Net: NetName=VCC_MCU Pin=C24_U_Logic Optoisolator4-2
+Removed Pin From Net: NetName=VCC Pin=C25_U_Logic Optoisolator1-1
+Removed Pin From Net: NetName=GND_PWR Pin=C25_U_Logic Optoisolator1-2
+Removed Pin From Net: NetName=VCC Pin=C25_U_Logic Optoisolator2-1
+Removed Pin From Net: NetName=GND_PWR Pin=C25_U_Logic Optoisolator2-2
+Removed Pin From Net: NetName=VCC Pin=C25_U_Logic Optoisolator3-1
+Removed Pin From Net: NetName=GND_PWR Pin=C25_U_Logic Optoisolator3-2
+Removed Pin From Net: NetName=VCC Pin=C25_U_Logic Optoisolator4-1
+Removed Pin From Net: NetName=GND_PWR Pin=C25_U_Logic Optoisolator4-2
+Removed Pin From Net: NetName=VCC_12V Pin=C26_U_Optoisolator1-1
+Removed Pin From Net: NetName=GND_PWR Pin=C26_U_Optoisolator1-2
+Removed Pin From Net: NetName=VCC_12V Pin=C26_U_Optoisolator2-1
+Removed Pin From Net: NetName=GND_PWR Pin=C26_U_Optoisolator2-2
+Removed Pin From Net: NetName=VCC_12V Pin=C26_U_Optoisolator3-1
+Removed Pin From Net: NetName=GND_PWR Pin=C26_U_Optoisolator3-2
+Removed Pin From Net: NetName=VCC_12V Pin=C26_U_Optoisolator4-1
+Removed Pin From Net: NetName=GND_PWR Pin=C26_U_Optoisolator4-2
+Removed Pin From Net: NetName=VCC_12V Pin=C26_U_Optoisolator5-1
+Removed Pin From Net: NetName=GND_PWR Pin=C26_U_Optoisolator5-2
+Removed Pin From Net: NetName=VCC_12V Pin=C26_U_Optoisolator6-1
+Removed Pin From Net: NetName=GND_PWR Pin=C26_U_Optoisolator6-2
+Removed Pin From Net: NetName=GND_PWR Pin=C28_U_Solenoid Driver1-2
+Removed Pin From Net: NetName=GND_PWR Pin=C28_U_Solenoid Driver2-2
+Removed Pin From Net: NetName=GND_PWR Pin=C28_U_Solenoid Driver3-2
+Removed Pin From Net: NetName=GND_PWR Pin=C28_U_Solenoid Driver4-2
+Removed Pin From Net: NetName=GND_PWR Pin=C28_U_Solenoid Driver5-2
+Removed Pin From Net: NetName=GND_PWR Pin=C28_U_Solenoid Driver6-2
+Removed Pin From Net: NetName=GND_PWR Pin=C29_U_Solenoid Driver1-1
+Removed Pin From Net: NetName=VCC_12V Pin=C29_U_Solenoid Driver1-2
+Removed Pin From Net: NetName=GND_PWR Pin=C29_U_Solenoid Driver2-1
+Removed Pin From Net: NetName=VCC_12V Pin=C29_U_Solenoid Driver2-2
+Removed Pin From Net: NetName=GND_PWR Pin=C29_U_Solenoid Driver3-1
+Removed Pin From Net: NetName=VCC_12V Pin=C29_U_Solenoid Driver3-2
+Removed Pin From Net: NetName=GND_PWR Pin=C29_U_Solenoid Driver4-1
+Removed Pin From Net: NetName=VCC_12V Pin=C29_U_Solenoid Driver4-2
+Removed Pin From Net: NetName=GND_PWR Pin=C29_U_Solenoid Driver5-1
+Removed Pin From Net: NetName=VCC_12V Pin=C29_U_Solenoid Driver5-2
+Removed Pin From Net: NetName=GND_PWR Pin=C29_U_Solenoid Driver6-1
+Removed Pin From Net: NetName=VCC_12V Pin=C29_U_Solenoid Driver6-2
+Removed Pin From Net: NetName=VCC Pin=D1-2
+Removed Pin From Net: NetName=VCC Pin=D2-2
+Removed Pin From Net: NetName=GND_PWR Pin=D5_U_Solenoid Driver1-2
+Removed Pin From Net: NetName=GND_PWR Pin=D5_U_Solenoid Driver2-2
+Removed Pin From Net: NetName=GND_PWR Pin=D5_U_Solenoid Driver3-2
+Removed Pin From Net: NetName=GND_PWR Pin=D5_U_Solenoid Driver4-2
+Removed Pin From Net: NetName=GND_PWR Pin=D5_U_Solenoid Driver5-2
+Removed Pin From Net: NetName=GND_PWR Pin=D5_U_Solenoid Driver6-2
+Removed Pin From Net: NetName=GND_PWR Pin=DS5-2
+Removed Pin From Net: NetName=GND_PWR Pin=DS6-2
+Removed Pin From Net: NetName=GND_PWR Pin=DS7-2
+Removed Pin From Net: NetName=GND_PWR Pin=DS8-2
+Removed Pin From Net: NetName=GND_PWR Pin=J16-2
+Removed Pin From Net: NetName=GND_PWR Pin=J18-2
+Removed Pin From Net: NetName=GND_PWR Pin=J20-2
+Removed Pin From Net: NetName=GND_PWR Pin=J22-2
+Removed Pin From Net: NetName=GND_PWR Pin=J25-2
+Removed Pin From Net: NetName=GND_PWR Pin=J29-2
+Removed Pin From Net: NetName=GND_PWR Pin=Q1-3
+Removed Pin From Net: NetName=GND_PWR Pin=Q2-3
+Removed Pin From Net: NetName=GND_PWR Pin=Q3-3
+Removed Pin From Net: NetName=GND_PWR Pin=Q4-3
+Removed Pin From Net: NetName=GND_PWR Pin=Q5-3
+Removed Pin From Net: NetName=GND_PWR Pin=Q6-3
+Removed Pin From Net: NetName=GND_PWR Pin=R29-1
+Removed Pin From Net: NetName=NetJ40_2 Pin=R29-2
+Removed Pin From Net: NetName=GND_PWR Pin=R31-1
+Removed Pin From Net: NetName=NetJ41_2 Pin=R31-2
+Removed Pin From Net: NetName=GND_PWR Pin=R33-1
+Removed Pin From Net: NetName=GND_PWR Pin=R35-1
+Removed Pin From Net: NetName=GND_PWR Pin=R44_U_Solenoid Driver1-2
+Removed Pin From Net: NetName=GND_PWR Pin=R44_U_Solenoid Driver2-2
+Removed Pin From Net: NetName=GND_PWR Pin=R44_U_Solenoid Driver3-2
+Removed Pin From Net: NetName=GND_PWR Pin=R44_U_Solenoid Driver4-2
+Removed Pin From Net: NetName=GND_PWR Pin=R44_U_Solenoid Driver5-2
+Removed Pin From Net: NetName=GND_PWR Pin=R44_U_Solenoid Driver6-2
+Removed Pin From Net: NetName=GND_PWR Pin=R45_U_Solenoid Driver1-1
+Removed Pin From Net: NetName=GND_PWR Pin=R45_U_Solenoid Driver2-1
+Removed Pin From Net: NetName=GND_PWR Pin=R45_U_Solenoid Driver3-1
+Removed Pin From Net: NetName=GND_PWR Pin=R45_U_Solenoid Driver4-1
+Removed Pin From Net: NetName=GND_PWR Pin=R45_U_Solenoid Driver5-1
+Removed Pin From Net: NetName=GND_PWR Pin=R45_U_Solenoid Driver6-1
+Removed Pin From Net: NetName=GND_PWR Pin=R46_U_Solenoid Driver1-1
+Removed Pin From Net: NetName=GND_PWR Pin=R46_U_Solenoid Driver2-1
+Removed Pin From Net: NetName=GND_PWR Pin=R46_U_Solenoid Driver3-1
+Removed Pin From Net: NetName=GND_PWR Pin=R46_U_Solenoid Driver4-1
+Removed Pin From Net: NetName=GND_PWR Pin=R46_U_Solenoid Driver5-1
+Removed Pin From Net: NetName=GND_PWR Pin=R46_U_Solenoid Driver6-1
+Removed Pin From Net: NetName=SOL_CH0 Pin=R47-1
+Removed Pin From Net: NetName=NetQ1_1 Pin=R48-1
+Removed Pin From Net: NetName=GND_PWR Pin=R48-2
+Removed Pin From Net: NetName=NetDS10_1 Pin=R49-2
+Removed Pin From Net: NetName=SOL_CH1 Pin=R50-1
+Removed Pin From Net: NetName=NetQ2_1 Pin=R51-1
+Removed Pin From Net: NetName=GND_PWR Pin=R51-2
+Removed Pin From Net: NetName=NetDS11_1 Pin=R52-2
+Removed Pin From Net: NetName=SOL_CH2 Pin=R53-1
+Removed Pin From Net: NetName=NetQ3_1 Pin=R54-1
+Removed Pin From Net: NetName=GND_PWR Pin=R54-2
+Removed Pin From Net: NetName=NetDS12_1 Pin=R55-2
+Removed Pin From Net: NetName=SOL_CH3 Pin=R56-1
+Removed Pin From Net: NetName=NetQ4_1 Pin=R57-1
+Removed Pin From Net: NetName=GND_PWR Pin=R57-2
+Removed Pin From Net: NetName=GND_PWR Pin=R60-2
+Removed Pin From Net: NetName=NetDS14_1 Pin=R61-2
+Removed Pin From Net: NetName=SOL_CH5 Pin=R62-1
+Removed Pin From Net: NetName=GND_PWR Pin=R63-2
+Removed Pin From Net: NetName=NetDS15_1 Pin=R64-2
+Removed Pin From Net: NetName=VCC Pin=S1-3
+Removed Pin From Net: NetName=VCC Pin=S2-3
+Removed Pin From Net: NetName=VCC Pin=S3-3
+Removed Pin From Net: NetName=VCC Pin=S4-3
+Removed Pin From Net: NetName=VCC Pin=U2-8
+Removed Pin From Net: NetName=VCC Pin=U3-8
+Removed Pin From Net: NetName=NetJ40_1 Pin=U6-3
+Removed Pin From Net: NetName=VCC Pin=U6-4
+Removed Pin From Net: NetName=NetJ41_1 Pin=U6-5
+Removed Pin From Net: NetName=GND_PWR Pin=U6-11
+Removed Pin From Net: NetName=NetU7_2 Pin=U7-2
+Removed Pin From Net: NetName=GND_PWR Pin=U7-4
+Removed Pin From Net: NetName=NetU8_2 Pin=U8-2
+Removed Pin From Net: NetName=GND_PWR Pin=U8-4
+Removed Pin From Net: NetName=NetU9_2 Pin=U9-2
+Removed Pin From Net: NetName=GND_PWR Pin=U9-4
+Removed Pin From Net: NetName=LOAD_LINE Pin=U10-1
+Removed Pin From Net: NetName=NetU10_2 Pin=U10-2
+Removed Pin From Net: NetName=GND_PWR Pin=U10-4
+Removed Pin From Net: NetName=VCC_MCU Pin=U11_U_Logic Optoisolator1-1
+Removed Pin From Net: NetName=S\S\R\_\C\H\2\ Pin=U11_U_Logic Optoisolator1-2
+Removed Pin From Net: NetName=GND Pin=U11_U_Logic Optoisolator1-4
+Removed Pin From Net: NetName=GND_PWR Pin=U11_U_Logic Optoisolator1-5
+Removed Pin From Net: NetName=NetJ40_1 Pin=U11_U_Logic Optoisolator1-6
+Removed Pin From Net: NetName=VCC Pin=U11_U_Logic Optoisolator1-8
+Removed Pin From Net: NetName=VCC_MCU Pin=U11_U_Logic Optoisolator2-1
+Removed Pin From Net: NetName=S\S\R\_\C\H\3\ Pin=U11_U_Logic Optoisolator2-2
+Removed Pin From Net: NetName=GND Pin=U11_U_Logic Optoisolator2-4
+Removed Pin From Net: NetName=GND_PWR Pin=U11_U_Logic Optoisolator2-5
+Removed Pin From Net: NetName=VCC Pin=U11_U_Logic Optoisolator2-8
+Removed Pin From Net: NetName=VCC_MCU Pin=U11_U_Logic Optoisolator3-1
+Removed Pin From Net: NetName=S\S\R\_\C\H\1\ Pin=U11_U_Logic Optoisolator3-2
+Removed Pin From Net: NetName=GND Pin=U11_U_Logic Optoisolator3-4
+Removed Pin From Net: NetName=GND_PWR Pin=U11_U_Logic Optoisolator3-5
+Removed Pin From Net: NetName=VCC Pin=U11_U_Logic Optoisolator3-8
+Removed Pin From Net: NetName=VCC_MCU Pin=U11_U_Logic Optoisolator4-1
+Removed Pin From Net: NetName=S\S\R\_\C\H\0\ Pin=U11_U_Logic Optoisolator4-2
+Removed Pin From Net: NetName=GND Pin=U11_U_Logic Optoisolator4-4
+Removed Pin From Net: NetName=GND_PWR Pin=U11_U_Logic Optoisolator4-5
+Removed Pin From Net: NetName=NetJ41_1 Pin=U11_U_Logic Optoisolator4-6
+Removed Pin From Net: NetName=VCC Pin=U11_U_Logic Optoisolator4-8
+Removed Pin From Net: NetName=SOL_CH1 Pin=U12_U_Optoisolator1-2
+Removed Pin From Net: NetName=GND_PWR Pin=U12_U_Optoisolator1-5
+Removed Pin From Net: NetName=NetQ2_1 Pin=U12_U_Optoisolator1-6
+Removed Pin From Net: NetName=VCC_12V Pin=U12_U_Optoisolator1-8
+Removed Pin From Net: NetName=SOL_CH5 Pin=U12_U_Optoisolator2-2
+Removed Pin From Net: NetName=GND_PWR Pin=U12_U_Optoisolator2-5
+Removed Pin From Net: NetName=VCC_12V Pin=U12_U_Optoisolator2-8
+Removed Pin From Net: NetName=SOL_CH4 Pin=U12_U_Optoisolator3-2
+Removed Pin From Net: NetName=GND_PWR Pin=U12_U_Optoisolator3-5
+Removed Pin From Net: NetName=VCC_12V Pin=U12_U_Optoisolator3-8
+Removed Pin From Net: NetName=SOL_CH3 Pin=U12_U_Optoisolator4-2
+Removed Pin From Net: NetName=GND_PWR Pin=U12_U_Optoisolator4-5
+Removed Pin From Net: NetName=NetQ4_1 Pin=U12_U_Optoisolator4-6
+Removed Pin From Net: NetName=VCC_12V Pin=U12_U_Optoisolator4-8
+Removed Pin From Net: NetName=SOL_CH2 Pin=U12_U_Optoisolator5-2
+Removed Pin From Net: NetName=GND_PWR Pin=U12_U_Optoisolator5-5
+Removed Pin From Net: NetName=NetQ3_1 Pin=U12_U_Optoisolator5-6
+Removed Pin From Net: NetName=VCC_12V Pin=U12_U_Optoisolator5-8
+Removed Pin From Net: NetName=SOL_CH0 Pin=U12_U_Optoisolator6-2
+Removed Pin From Net: NetName=GND_PWR Pin=U12_U_Optoisolator6-5
+Removed Pin From Net: NetName=NetQ1_1 Pin=U12_U_Optoisolator6-6
+Removed Pin From Net: NetName=VCC_12V Pin=U12_U_Optoisolator6-8
+Removed Pin From Net: NetName=VCC_12V Pin=U17_U_Solenoid Driver1-4
+Removed Pin From Net: NetName=GND_PWR Pin=U17_U_Solenoid Driver1-5
+Removed Pin From Net: NetName=VCC_12V Pin=U17_U_Solenoid Driver2-4
+Removed Pin From Net: NetName=GND_PWR Pin=U17_U_Solenoid Driver2-5
+Removed Pin From Net: NetName=VCC_12V Pin=U17_U_Solenoid Driver3-4
+Removed Pin From Net: NetName=GND_PWR Pin=U17_U_Solenoid Driver3-5
+Removed Pin From Net: NetName=VCC_12V Pin=U17_U_Solenoid Driver4-4
+Removed Pin From Net: NetName=GND_PWR Pin=U17_U_Solenoid Driver4-5
+Removed Pin From Net: NetName=VCC_12V Pin=U17_U_Solenoid Driver5-4
+Removed Pin From Net: NetName=GND_PWR Pin=U17_U_Solenoid Driver5-5
+Removed Pin From Net: NetName=VCC_12V Pin=U17_U_Solenoid Driver6-4
+Removed Pin From Net: NetName=GND_PWR Pin=U17_U_Solenoid Driver6-5
+Removed Member From Class: ClassName=U_Load Interface Member=C23
+Removed Member From Class: ClassName=U_Load Interface Member=J40
+Removed Member From Class: ClassName=U_Load Interface Member=J41
+Removed Member From Class: ClassName=U_Load Interface Member=J42
+Removed Member From Class: ClassName=U_Load Interface Member=J43
+Removed Member From Class: ClassName=U_Solenoid Interface Member=J44
+Removed Member From Class: ClassName=U_Solenoid Interface Member=J45
+Removed Member From Class: ClassName=U_Solenoid Interface Member=J46
+Removed Member From Class: ClassName=U_Solenoid Interface Member=J47
+Removed Member From Class: ClassName=U_Solenoid Interface Member=J48
+Removed Member From Class: ClassName=U_Solenoid Interface Member=J49
+Removed Member From Class: ClassName=U_Solenoid Interface Member=Q1
+Removed Member From Class: ClassName=U_Solenoid Interface Member=Q2
+Removed Member From Class: ClassName=U_Solenoid Interface Member=Q3
+Removed Member From Class: ClassName=U_Solenoid Interface Member=Q4
+Removed Member From Class: ClassName=U_Solenoid Interface Member=Q5
+Removed Member From Class: ClassName=U_Solenoid Interface Member=Q6
+Removed Member From Class: ClassName=U_Load Interface Member=R28
+Removed Member From Class: ClassName=U_Load Interface Member=R29
+Removed Member From Class: ClassName=U_Load Interface Member=R30
+Removed Member From Class: ClassName=U_Load Interface Member=R31
+Removed Member From Class: ClassName=U_Solenoid Interface Member=R47
+Removed Member From Class: ClassName=U_Solenoid Interface Member=R48
+Removed Member From Class: ClassName=U_Solenoid Interface Member=R49
+Removed Member From Class: ClassName=U_Solenoid Interface Member=R50
+Removed Member From Class: ClassName=U_Solenoid Interface Member=R63
+Removed Member From Class: ClassName=U_Solenoid Interface Member=R64
+Removed Member From Class: ClassName=U_Load Interface Member=U10
+Change Component Footprint: Designator=U6 Old Footprint=PW0014A_N New Footprint=PC PIN 4
+Change Component Comment : Designator=R55 Old Comment=1K5 1% 0805(2012) New Comment=1K65 1% 0603(1608)
+Change Component Comment : Designator=R61 Old Comment=1K5 1% 0805(2012) New Comment=1K65 1% 0603(1608)
+Change Component Comment : Designator=R33 Old Comment=10K 1% 0603(1608) New Comment=2K 1% 0603(1608)
+Change Component Comment : Designator=R35 Old Comment=10K 1% 0603(1608) New Comment=2K 1% 0603(1608)
+Change Component Comment : Designator=R54 Old Comment=100K 1% 0603(1608) New Comment=1K5 1% 0805(2012)
+Change Component Comment : Designator=R56 Old Comment=100K 1% 0603(1608) New Comment=1K5 1% 0805(2012)
+Change Component Comment : Designator=R60 Old Comment=100K 1% 0603(1608) New Comment=1K5 1% 0805(2012)
+Change Component Comment : Designator=R62 Old Comment=100K 1% 0603(1608) New Comment=1K5 1% 0805(2012)
+Change Component Comment : Designator=R51 Old Comment=100K 1% 0603(1608) New Comment=1K65 1% 0603(1608)
+Change Component Comment : Designator=R53 Old Comment=100K 1% 0603(1608) New Comment=1K65 1% 0603(1608)
+Change Component Comment : Designator=R57 Old Comment=100K 1% 0603(1608) New Comment=1K65 1% 0603(1608)
+Change Component Comment : Designator=R59 Old Comment=100K 1% 0603(1608) New Comment=1K65 1% 0603(1608)
+Change Component Comment : Designator=Q1 Old Comment=DMG2305UX-7 New Comment=MMBT3904LT1G
+Change Component Comment : Designator=Q2 Old Comment=DMG2305UX-7 New Comment=MMBT3904LT1G
+Change Component Comment : Designator=Q3 Old Comment=DMG2305UX-7 New Comment=MMBT3904LT1G
+Change Component Comment : Designator=Q4 Old Comment=DMG2305UX-7 New Comment=MMBT3904LT1G
+Change Component Comment : Designator=U6 Old Comment=LMV344MTX New Comment=LS240D12
+Change Component Comment : Designator=U7 Old Comment=LS240D12R New Comment=LS240D12
+Change Component Comment : Designator=U8 Old Comment=LS240D12R New Comment=LS240D12
+Change Component Comment : Designator=U9 Old Comment=LS240D12R New Comment=LS240D12
+Change Component Designator: OldDesignator=C4 NewDesignator=C25
+Change Component Designator: OldDesignator=C5 NewDesignator=C26
+Change Component Designator: OldDesignator=C6 NewDesignator=C27
+Change Component Designator: OldDesignator=C7 NewDesignator=C4
+Change Component Designator: OldDesignator=C8 NewDesignator=C5
+Change Component Designator: OldDesignator=C9 NewDesignator=C6
+Change Component Designator: OldDesignator=C10 NewDesignator=C7
+Change Component Designator: OldDesignator=C11 NewDesignator=C8
+Change Component Designator: OldDesignator=C12 NewDesignator=C9
+Change Component Designator: OldDesignator=C13 NewDesignator=C10
+Change Component Designator: OldDesignator=C14 NewDesignator=C11
+Change Component Designator: OldDesignator=C15 NewDesignator=C13
+Change Component Designator: OldDesignator=C16 NewDesignator=C12
+Change Component Designator: OldDesignator=C17 NewDesignator=C14
+Change Component Designator: OldDesignator=C18 NewDesignator=C15
+Change Component Designator: OldDesignator=C19 NewDesignator=C16
+Change Component Designator: OldDesignator=C20 NewDesignator=C17
+Change Component Designator: OldDesignator=C21 NewDesignator=C18
+Change Component Designator: OldDesignator=C22 NewDesignator=C19
+Change Component Designator: OldDesignator=J9 NewDesignator=J5
+Change Component Designator: OldDesignator=J10 NewDesignator=J6
+Change Component Designator: OldDesignator=J11 NewDesignator=J7
+Change Component Designator: OldDesignator=J12 NewDesignator=J8
+Change Component Designator: OldDesignator=J13 NewDesignator=J9
+Change Component Designator: OldDesignator=J14 NewDesignator=J10
+Change Component Designator: OldDesignator=J15 NewDesignator=J11
+Change Component Designator: OldDesignator=J16 NewDesignator=J12
+Change Component Designator: OldDesignator=J17 NewDesignator=J13
+Change Component Designator: OldDesignator=J18 NewDesignator=J14
+Change Component Designator: OldDesignator=J19 NewDesignator=J15
+Change Component Designator: OldDesignator=J20 NewDesignator=J16
+Change Component Designator: OldDesignator=J21 NewDesignator=J17
+Change Component Designator: OldDesignator=J22 NewDesignator=J18
+Change Component Designator: OldDesignator=J23 NewDesignator=J19
+Change Component Designator: OldDesignator=J24 NewDesignator=J20
+Change Component Designator: OldDesignator=J25 NewDesignator=J21
+Change Component Designator: OldDesignator=J26 NewDesignator=J22
+Change Component Designator: OldDesignator=J27 NewDesignator=J23
+Change Component Designator: OldDesignator=J28 NewDesignator=J24
+Change Component Designator: OldDesignator=J29 NewDesignator=J25
+Change Component Designator: OldDesignator=J30 NewDesignator=J26
+Change Component Designator: OldDesignator=J31 NewDesignator=J27
+Change Component Designator: OldDesignator=J32 NewDesignator=J28
+Change Component Designator: OldDesignator=J33 NewDesignator=J29
+Change Component Designator: OldDesignator=J34 NewDesignator=J30
+Change Component Designator: OldDesignator=J35 NewDesignator=J31
+Change Component Designator: OldDesignator=J36 NewDesignator=J32
+Change Component Designator: OldDesignator=J37 NewDesignator=J33
+Change Component Designator: OldDesignator=J38 NewDesignator=J34
+Change Component Designator: OldDesignator=J39 NewDesignator=J35
+Change Component Designator: OldDesignator=R24 NewDesignator=R28
+Change Component Designator: OldDesignator=R25 NewDesignator=R29
+Change Component Designator: OldDesignator=R26 NewDesignator=R30
+Change Component Designator: OldDesignator=R27 NewDesignator=R31
+Change Component Designator: OldDesignator=R36 NewDesignator=R40
+Change Component Designator: OldDesignator=R37 NewDesignator=R41
+Change Component Designator: OldDesignator=R38 NewDesignator=R42
+Change Component Designator: OldDesignator=R39 NewDesignator=R43
+Change Component Designator: OldDesignator=R40 NewDesignator=R44
+Change Component Designator: OldDesignator=R41 NewDesignator=R45
+Change Component Designator: OldDesignator=R42 NewDesignator=R46
+Change Component Designator: OldDesignator=R43 NewDesignator=R47
+Change Component Designator: OldDesignator=Rdppm1 NewDesignator=R27
+Change Component Designator: OldDesignator=Rset1 NewDesignator=R25
+Change Component Designator: OldDesignator=Rset2 NewDesignator=R24
+Change Component Designator: OldDesignator=Rtmr1 NewDesignator=R26
+Change Component Designator: OldDesignator=U13 NewDesignator=U11
+Change Component Designator: OldDesignator=U14 NewDesignator=U12
+Change Component Designator: OldDesignator=U15 NewDesignator=U13
+Change Component Designator: OldDesignator=U16 NewDesignator=U14
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "2000.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "2000.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "2000.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "2000.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1650.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1650.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1650.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1650.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1650.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1650.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1650.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1650.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "2012"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.125 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1500.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "2012"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.125 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1500.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1650.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1650.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "2012"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.125 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1500.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "2012"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.125 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1500.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "2012"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.125 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1500.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "2012"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.125 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1500.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1650.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1650.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "2012"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.125 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1500.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "2012"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.125 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1500.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.onsemi.com/"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.onsemi.cn/pub_link/Collateral/MMBT3904LT1-D.PDF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.onsemi.cn/pub_link/Collateral/318-08.PDF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 12"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "fT Min (MHz)"; Value = "300"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "IC Continuous (A)"; Value = "0.2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "On Semiconductor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageDescription"; Value = "3-Pin Small Outline Transistor, Body 2.92 x 1.3 mm, Pitch 0.95 mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = "SOT-23-3-318-08"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageVersion"; Value = "Rev. AP, 11/2009"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PartNumber"; Value = "MMBT3904LT1G"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Polarity"; Value = "NPN"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.onsemi.com/"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.onsemi.cn/pub_link/Collateral/MMBT3904LT1-D.PDF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.onsemi.cn/pub_link/Collateral/318-08.PDF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 12"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "fT Min (MHz)"; Value = "300"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "IC Continuous (A)"; Value = "0.2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "On Semiconductor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageDescription"; Value = "3-Pin Small Outline Transistor, Body 2.92 x 1.3 mm, Pitch 0.95 mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = "SOT-23-3-318-08"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageVersion"; Value = "Rev. AP, 11/2009"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PartNumber"; Value = "MMBT3904LT1G"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Polarity"; Value = "NPN"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.onsemi.com/"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.onsemi.cn/pub_link/Collateral/MMBT3904LT1-D.PDF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.onsemi.cn/pub_link/Collateral/318-08.PDF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 12"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "fT Min (MHz)"; Value = "300"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "IC Continuous (A)"; Value = "0.2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "On Semiconductor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageDescription"; Value = "3-Pin Small Outline Transistor, Body 2.92 x 1.3 mm, Pitch 0.95 mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = "SOT-23-3-318-08"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageVersion"; Value = "Rev. AP, 11/2009"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PartNumber"; Value = "MMBT3904LT1G"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Polarity"; Value = "NPN"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.onsemi.com/"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.onsemi.cn/pub_link/Collateral/MMBT3904LT1-D.PDF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.onsemi.cn/pub_link/Collateral/318-08.PDF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 12"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "fT Min (MHz)"; Value = "300"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "IC Continuous (A)"; Value = "0.2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "On Semiconductor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageDescription"; Value = "3-Pin Small Outline Transistor, Body 2.92 x 1.3 mm, Pitch 0.95 mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = "SOT-23-3-318-08"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageVersion"; Value = "Rev. AP, 11/2009"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PartNumber"; Value = "MMBT3904LT1G"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Polarity"; Value = "NPN"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.onsemi.com/"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.onsemi.cn/pub_link/Collateral/MMBT3904LT1-D.PDF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.onsemi.cn/pub_link/Collateral/318-08.PDF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 12"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "fT Min (MHz)"; Value = "300"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "IC Continuous (A)"; Value = "0.2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "On Semiconductor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageDescription"; Value = "3-Pin Small Outline Transistor, Body 2.92 x 1.3 mm, Pitch 0.95 mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = "SOT-23-3-318-08"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageVersion"; Value = "Rev. AP, 11/2009"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PartNumber"; Value = "MMBT3904LT1G"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Polarity"; Value = "NPN"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.onsemi.com/"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.onsemi.cn/pub_link/Collateral/MMBT3904LT1-D.PDF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.onsemi.cn/pub_link/Collateral/318-08.PDF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 12"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "fT Min (MHz)"; Value = "300"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "IC Continuous (A)"; Value = "0.2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "On Semiconductor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageDescription"; Value = "3-Pin Small Outline Transistor, Body 2.92 x 1.3 mm, Pitch 0.95 mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = "SOT-23-3-318-08"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageVersion"; Value = "Rev. AP, 11/2009"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PartNumber"; Value = "MMBT3904LT1G"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Polarity"; Value = "NPN"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.onsemi.com/"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.onsemi.cn/pub_link/Collateral/MMBT3904LT1-D.PDF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.onsemi.cn/pub_link/Collateral/318-08.PDF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 12"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "fT Min (MHz)"; Value = "300"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "IC Continuous (A)"; Value = "0.2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "On Semiconductor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageDescription"; Value = "3-Pin Small Outline Transistor, Body 2.92 x 1.3 mm, Pitch 0.95 mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = "SOT-23-3-318-08"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageVersion"; Value = "Rev. AP, 11/2009"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PartNumber"; Value = "MMBT3904LT1G"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Polarity"; Value = "NPN"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.onsemi.com/"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.onsemi.cn/pub_link/Collateral/MMBT3904LT1-D.PDF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.onsemi.cn/pub_link/Collateral/318-08.PDF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 12"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "fT Min (MHz)"; Value = "300"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "IC Continuous (A)"; Value = "0.2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "On Semiconductor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageDescription"; Value = "3-Pin Small Outline Transistor, Body 2.92 x 1.3 mm, Pitch 0.95 mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = "SOT-23-3-318-08"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageVersion"; Value = "Rev. AP, 11/2009"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PartNumber"; Value = "MMBT3904LT1G"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Polarity"; Value = "NPN"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "3D Model"; Value = "LS Series.sat LS Series.dwg LS Series.stp"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Catalog Drawings"; Value = "LS Series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Category"; Value = "Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Circuit"; Value = "SPST-NO (1 Form A)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.ciiva.com/15141/getdatasheetpartid-309413-15141489.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.ciiva.com/15141/getdatasheetpartid-309413-15141489.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "https://datasheet.ciiva.com/15711/l-s-15711317.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "https://datasheet.ciiva.com/15711/l-s-15711317.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "https://datasheet.ciiva.com/1526/l-s-1526714.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "https://datasheet.ciiva.com/1526/l-s-1526714.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink4Description"; Value = "https://datasheet.ciiva.com/16297/l-s-16297147.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink4URL"; Value = "https://datasheet.ciiva.com/16297/l-s-16297147.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink5Description"; Value = "https://datasheet.ciiva.com/1526/l-s-1526845.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink5URL"; Value = "https://datasheet.ciiva.com/1526/l-s-1526845.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink6Description"; Value = "https://datasheet.ciiva.com/2421/l-s-2421742.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink6URL"; Value = "https://datasheet.ciiva.com/2421/l-s-2421742.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink7Description"; Value = "https://datasheet.ciiva.com/4469/l-s-10151-4469407.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink7URL"; Value = "https://datasheet.ciiva.com/4469/l-s-10151-4469407.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Family"; Value = "Solid State Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Load Current"; Value = "12A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Crydom"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number"; Value = "LS240D12"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Type"; Value = "Through Hole"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Online Catalog"; Value = "LS Series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Other Names"; Value = "CC1549"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Other Related Documents"; Value = "Declaration of Conformity"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Type"; Value = "AC, Zero Cross"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package / Case"; Value = "4-SIP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pricing 1"; Value = "1=24.47, 10=23.32, 50=22.25, 100=21.6 (USD)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Product Training Modules"; Value = "Solid State Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Relay Type"; Value = "Relay"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = "LS"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Standard Package"; Value = "20"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stock 1"; Value = "74"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Device Package"; Value = "4-SIP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "CC1549-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination Style"; Value = "PC Pin"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Input"; Value = "4 ~ 10VDC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Load"; Value = "24 ~ 280 V"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "3D Model"; Value = "LS Series.sat LS Series.dwg LS Series.stp"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Catalog Drawings"; Value = "LS Series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Category"; Value = "Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Circuit"; Value = "SPST-NO (1 Form A)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.ciiva.com/15141/getdatasheetpartid-309413-15141489.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.ciiva.com/15141/getdatasheetpartid-309413-15141489.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "https://datasheet.ciiva.com/15711/l-s-15711317.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "https://datasheet.ciiva.com/15711/l-s-15711317.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "https://datasheet.ciiva.com/1526/l-s-1526714.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "https://datasheet.ciiva.com/1526/l-s-1526714.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink4Description"; Value = "https://datasheet.ciiva.com/16297/l-s-16297147.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink4URL"; Value = "https://datasheet.ciiva.com/16297/l-s-16297147.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink5Description"; Value = "https://datasheet.ciiva.com/1526/l-s-1526845.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink5URL"; Value = "https://datasheet.ciiva.com/1526/l-s-1526845.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink6Description"; Value = "https://datasheet.ciiva.com/2421/l-s-2421742.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink6URL"; Value = "https://datasheet.ciiva.com/2421/l-s-2421742.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink7Description"; Value = "https://datasheet.ciiva.com/4469/l-s-10151-4469407.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink7URL"; Value = "https://datasheet.ciiva.com/4469/l-s-10151-4469407.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Family"; Value = "Solid State Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Load Current"; Value = "12A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Crydom"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number"; Value = "LS240D12"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Type"; Value = "Through Hole"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Online Catalog"; Value = "LS Series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Other Names"; Value = "CC1549"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Other Related Documents"; Value = "Declaration of Conformity"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Type"; Value = "AC, Zero Cross"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package / Case"; Value = "4-SIP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pricing 1"; Value = "1=24.47, 10=23.32, 50=22.25, 100=21.6 (USD)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Product Training Modules"; Value = "Solid State Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Relay Type"; Value = "Relay"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = "LS"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Standard Package"; Value = "20"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stock 1"; Value = "74"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Device Package"; Value = "4-SIP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "CC1549-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination Style"; Value = "PC Pin"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Input"; Value = "4 ~ 10VDC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Load"; Value = "24 ~ 280 V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "3D Model"; Value = "LS Series.sat LS Series.dwg LS Series.stp"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Catalog Drawings"; Value = "LS Series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Category"; Value = "Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Circuit"; Value = "SPST-NO (1 Form A)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.ciiva.com/15141/getdatasheetpartid-309413-15141489.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.ciiva.com/15141/getdatasheetpartid-309413-15141489.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "https://datasheet.ciiva.com/15711/l-s-15711317.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "https://datasheet.ciiva.com/15711/l-s-15711317.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "https://datasheet.ciiva.com/1526/l-s-1526714.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "https://datasheet.ciiva.com/1526/l-s-1526714.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink4Description"; Value = "https://datasheet.ciiva.com/16297/l-s-16297147.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink4URL"; Value = "https://datasheet.ciiva.com/16297/l-s-16297147.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink5Description"; Value = "https://datasheet.ciiva.com/1526/l-s-1526845.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink5URL"; Value = "https://datasheet.ciiva.com/1526/l-s-1526845.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink6Description"; Value = "https://datasheet.ciiva.com/2421/l-s-2421742.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink6URL"; Value = "https://datasheet.ciiva.com/2421/l-s-2421742.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink7Description"; Value = "https://datasheet.ciiva.com/4469/l-s-10151-4469407.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink7URL"; Value = "https://datasheet.ciiva.com/4469/l-s-10151-4469407.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Family"; Value = "Solid State Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Load Current"; Value = "12A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Crydom"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number"; Value = "LS240D12"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Type"; Value = "Through Hole"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Online Catalog"; Value = "LS Series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Other Names"; Value = "CC1549"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Other Related Documents"; Value = "Declaration of Conformity"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Type"; Value = "AC, Zero Cross"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package / Case"; Value = "4-SIP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pricing 1"; Value = "1=24.47, 10=23.32, 50=22.25, 100=21.6 (USD)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Product Training Modules"; Value = "Solid State Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Relay Type"; Value = "Relay"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = "LS"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Standard Package"; Value = "20"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stock 1"; Value = "74"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Device Package"; Value = "4-SIP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "CC1549-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination Style"; Value = "PC Pin"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Input"; Value = "4 ~ 10VDC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Load"; Value = "24 ~ 280 V"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "3D Model"; Value = "LS Series.sat LS Series.dwg LS Series.stp"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Catalog Drawings"; Value = "LS Series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Category"; Value = "Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Circuit"; Value = "SPST-NO (1 Form A)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.ciiva.com/15141/getdatasheetpartid-309413-15141489.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.ciiva.com/15141/getdatasheetpartid-309413-15141489.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "https://datasheet.ciiva.com/15711/l-s-15711317.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "https://datasheet.ciiva.com/15711/l-s-15711317.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "https://datasheet.ciiva.com/1526/l-s-1526714.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "https://datasheet.ciiva.com/1526/l-s-1526714.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink4Description"; Value = "https://datasheet.ciiva.com/16297/l-s-16297147.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink4URL"; Value = "https://datasheet.ciiva.com/16297/l-s-16297147.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink5Description"; Value = "https://datasheet.ciiva.com/1526/l-s-1526845.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink5URL"; Value = "https://datasheet.ciiva.com/1526/l-s-1526845.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink6Description"; Value = "https://datasheet.ciiva.com/2421/l-s-2421742.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink6URL"; Value = "https://datasheet.ciiva.com/2421/l-s-2421742.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink7Description"; Value = "https://datasheet.ciiva.com/4469/l-s-10151-4469407.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink7URL"; Value = "https://datasheet.ciiva.com/4469/l-s-10151-4469407.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Family"; Value = "Solid State Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Load Current"; Value = "12A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Crydom"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number"; Value = "LS240D12"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Type"; Value = "Through Hole"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Online Catalog"; Value = "LS Series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Other Names"; Value = "CC1549"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Other Related Documents"; Value = "Declaration of Conformity"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Type"; Value = "AC, Zero Cross"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package / Case"; Value = "4-SIP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pricing 1"; Value = "1=24.47, 10=23.32, 50=22.25, 100=21.6 (USD)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Product Training Modules"; Value = "Solid State Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Relay Type"; Value = "Relay"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = "LS"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Standard Package"; Value = "20"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stock 1"; Value = "74"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Device Package"; Value = "4-SIP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "CC1549-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination Style"; Value = "PC Pin"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Input"; Value = "4 ~ 10VDC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Load"; Value = "24 ~ 280 V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "3D Model"; Value = "LS Series.sat LS Series.dwg LS Series.stp"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Catalog Drawings"; Value = "LS Series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Category"; Value = "Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Circuit"; Value = "SPST-NO (1 Form A)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.ciiva.com/15141/getdatasheetpartid-309413-15141489.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.ciiva.com/15141/getdatasheetpartid-309413-15141489.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "https://datasheet.ciiva.com/15711/l-s-15711317.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "https://datasheet.ciiva.com/15711/l-s-15711317.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "https://datasheet.ciiva.com/1526/l-s-1526714.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "https://datasheet.ciiva.com/1526/l-s-1526714.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink4Description"; Value = "https://datasheet.ciiva.com/16297/l-s-16297147.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink4URL"; Value = "https://datasheet.ciiva.com/16297/l-s-16297147.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink5Description"; Value = "https://datasheet.ciiva.com/1526/l-s-1526845.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink5URL"; Value = "https://datasheet.ciiva.com/1526/l-s-1526845.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink6Description"; Value = "https://datasheet.ciiva.com/2421/l-s-2421742.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink6URL"; Value = "https://datasheet.ciiva.com/2421/l-s-2421742.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink7Description"; Value = "https://datasheet.ciiva.com/4469/l-s-10151-4469407.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink7URL"; Value = "https://datasheet.ciiva.com/4469/l-s-10151-4469407.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Family"; Value = "Solid State Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Load Current"; Value = "12A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Crydom"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number"; Value = "LS240D12"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Type"; Value = "Through Hole"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Online Catalog"; Value = "LS Series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Other Names"; Value = "CC1549"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Other Related Documents"; Value = "Declaration of Conformity"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Type"; Value = "AC, Zero Cross"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package / Case"; Value = "4-SIP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pricing 1"; Value = "1=24.47, 10=23.32, 50=22.25, 100=21.6 (USD)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Product Training Modules"; Value = "Solid State Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Relay Type"; Value = "Relay"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = "LS"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Standard Package"; Value = "20"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stock 1"; Value = "74"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Device Package"; Value = "4-SIP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "CC1549-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination Style"; Value = "PC Pin"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Input"; Value = "4 ~ 10VDC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Load"; Value = "24 ~ 280 V"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "3D Model"; Value = "LS Series.sat LS Series.dwg LS Series.stp"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Catalog Drawings"; Value = "LS Series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Category"; Value = "Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Circuit"; Value = "SPST-NO (1 Form A)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.ciiva.com/15141/getdatasheetpartid-309413-15141489.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.ciiva.com/15141/getdatasheetpartid-309413-15141489.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "https://datasheet.ciiva.com/15711/l-s-15711317.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "https://datasheet.ciiva.com/15711/l-s-15711317.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "https://datasheet.ciiva.com/1526/l-s-1526714.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "https://datasheet.ciiva.com/1526/l-s-1526714.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink4Description"; Value = "https://datasheet.ciiva.com/16297/l-s-16297147.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink4URL"; Value = "https://datasheet.ciiva.com/16297/l-s-16297147.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink5Description"; Value = "https://datasheet.ciiva.com/1526/l-s-1526845.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink5URL"; Value = "https://datasheet.ciiva.com/1526/l-s-1526845.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink6Description"; Value = "https://datasheet.ciiva.com/2421/l-s-2421742.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink6URL"; Value = "https://datasheet.ciiva.com/2421/l-s-2421742.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink7Description"; Value = "https://datasheet.ciiva.com/4469/l-s-10151-4469407.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink7URL"; Value = "https://datasheet.ciiva.com/4469/l-s-10151-4469407.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Family"; Value = "Solid State Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Load Current"; Value = "12A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Crydom"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number"; Value = "LS240D12"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Type"; Value = "Through Hole"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Online Catalog"; Value = "LS Series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Other Names"; Value = "CC1549"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Other Related Documents"; Value = "Declaration of Conformity"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Type"; Value = "AC, Zero Cross"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package / Case"; Value = "4-SIP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pricing 1"; Value = "1=24.47, 10=23.32, 50=22.25, 100=21.6 (USD)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Product Training Modules"; Value = "Solid State Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Relay Type"; Value = "Relay"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = "LS"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Standard Package"; Value = "20"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stock 1"; Value = "74"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Device Package"; Value = "4-SIP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "CC1549-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination Style"; Value = "PC Pin"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Input"; Value = "4 ~ 10VDC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Load"; Value = "24 ~ 280 V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "3D Model"; Value = "LS Series.sat LS Series.dwg LS Series.stp"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Catalog Drawings"; Value = "LS Series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Category"; Value = "Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Circuit"; Value = "SPST-NO (1 Form A)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.ciiva.com/15141/getdatasheetpartid-309413-15141489.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.ciiva.com/15141/getdatasheetpartid-309413-15141489.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "https://datasheet.ciiva.com/15711/l-s-15711317.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "https://datasheet.ciiva.com/15711/l-s-15711317.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "https://datasheet.ciiva.com/1526/l-s-1526714.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "https://datasheet.ciiva.com/1526/l-s-1526714.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink4Description"; Value = "https://datasheet.ciiva.com/16297/l-s-16297147.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink4URL"; Value = "https://datasheet.ciiva.com/16297/l-s-16297147.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink5Description"; Value = "https://datasheet.ciiva.com/1526/l-s-1526845.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink5URL"; Value = "https://datasheet.ciiva.com/1526/l-s-1526845.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink6Description"; Value = "https://datasheet.ciiva.com/2421/l-s-2421742.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink6URL"; Value = "https://datasheet.ciiva.com/2421/l-s-2421742.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink7Description"; Value = "https://datasheet.ciiva.com/4469/l-s-10151-4469407.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink7URL"; Value = "https://datasheet.ciiva.com/4469/l-s-10151-4469407.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Family"; Value = "Solid State Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Load Current"; Value = "12A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Crydom"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number"; Value = "LS240D12"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Type"; Value = "Through Hole"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Online Catalog"; Value = "LS Series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Other Names"; Value = "CC1549"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Other Related Documents"; Value = "Declaration of Conformity"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Type"; Value = "AC, Zero Cross"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package / Case"; Value = "4-SIP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pricing 1"; Value = "1=24.47, 10=23.32, 50=22.25, 100=21.6 (USD)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Product Training Modules"; Value = "Solid State Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Relay Type"; Value = "Relay"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = "LS"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Standard Package"; Value = "20"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stock 1"; Value = "74"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Device Package"; Value = "4-SIP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "CC1549-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination Style"; Value = "PC Pin"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Input"; Value = "4 ~ 10VDC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Load"; Value = "24 ~ 280 V"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "3D Model"; Value = "LS Series.sat LS Series.dwg LS Series.stp"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Catalog Drawings"; Value = "LS Series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Category"; Value = "Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Circuit"; Value = "SPST-NO (1 Form A)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.ciiva.com/15141/getdatasheetpartid-309413-15141489.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.ciiva.com/15141/getdatasheetpartid-309413-15141489.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "https://datasheet.ciiva.com/15711/l-s-15711317.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "https://datasheet.ciiva.com/15711/l-s-15711317.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "https://datasheet.ciiva.com/1526/l-s-1526714.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "https://datasheet.ciiva.com/1526/l-s-1526714.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink4Description"; Value = "https://datasheet.ciiva.com/16297/l-s-16297147.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink4URL"; Value = "https://datasheet.ciiva.com/16297/l-s-16297147.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink5Description"; Value = "https://datasheet.ciiva.com/1526/l-s-1526845.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink5URL"; Value = "https://datasheet.ciiva.com/1526/l-s-1526845.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink6Description"; Value = "https://datasheet.ciiva.com/2421/l-s-2421742.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink6URL"; Value = "https://datasheet.ciiva.com/2421/l-s-2421742.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink7Description"; Value = "https://datasheet.ciiva.com/4469/l-s-10151-4469407.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink7URL"; Value = "https://datasheet.ciiva.com/4469/l-s-10151-4469407.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Family"; Value = "Solid State Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Load Current"; Value = "12A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Crydom"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number"; Value = "LS240D12"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Type"; Value = "Through Hole"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Online Catalog"; Value = "LS Series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Other Names"; Value = "CC1549"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Other Related Documents"; Value = "Declaration of Conformity"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Type"; Value = "AC, Zero Cross"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package / Case"; Value = "4-SIP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pricing 1"; Value = "1=24.47, 10=23.32, 50=22.25, 100=21.6 (USD)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Product Training Modules"; Value = "Solid State Relays"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Relay Type"; Value = "Relay"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = "LS"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Standard Package"; Value = "20"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stock 1"; Value = "74"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Device Package"; Value = "4-SIP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "CC1549-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination Style"; Value = "PC Pin"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Input"; Value = "4 ~ 10VDC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Load"; Value = "24 ~ 280 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Capacitance @ Vr, F"; Value = "390pF @ 5V, 1MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Discrete Semiconductor Products"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Average Rectified (Io)"; Value = "1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Reverse Leakage @ Vr"; Value = "500µA @ 15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Diode Type"; Value = "Schottky"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor Diodes Division"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "VS-10BQ015-M3/5BT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature - Junction"; Value = "-55°C ~ 125°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package / Case"; Value = "DO-214AA, SMB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Cut Tape (CT)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Status"; Value = "Active"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=0.42, 10=0.342, 25=0.3124, 100=0.2326, 250=0.21076, 500=0.17444, 1000=0.13083 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Recovery Time (trr)"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "RoHS Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Speed"; Value = "Fast Recovery =< 500ns, > 200mA (Io)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock 1"; Value = "13523"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Device Package"; Value = "DO-214AA (SMB)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "VS-10BQ015-M3/5BTGICT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - DC Reverse (Vr) (Max)"; Value = "15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - Forward (Vf) (Max) @ If"; Value = "390mV @ 2A"; VariantName = "[No Variations]"
+Added Component: Designator=D6_U_DRV1031(DIOM4336X24N)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Capacitance @ Vr, F"; Value = "390pF @ 5V, 1MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Discrete Semiconductor Products"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Average Rectified (Io)"; Value = "1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Reverse Leakage @ Vr"; Value = "500µA @ 15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Diode Type"; Value = "Schottky"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor Diodes Division"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "VS-10BQ015-M3/5BT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature - Junction"; Value = "-55°C ~ 125°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package / Case"; Value = "DO-214AA, SMB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Cut Tape (CT)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Status"; Value = "Active"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=0.42, 10=0.342, 25=0.3124, 100=0.2326, 250=0.21076, 500=0.17444, 1000=0.13083 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Recovery Time (trr)"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "RoHS Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Speed"; Value = "Fast Recovery =< 500ns, > 200mA (Io)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock 1"; Value = "13523"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Device Package"; Value = "DO-214AA (SMB)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "VS-10BQ015-M3/5BTGICT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - DC Reverse (Vr) (Max)"; Value = "15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - Forward (Vf) (Max) @ If"; Value = "390mV @ 2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Capacitance @ Vr, F"; Value = "390pF @ 5V, 1MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Discrete Semiconductor Products"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Average Rectified (Io)"; Value = "1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Reverse Leakage @ Vr"; Value = "500µA @ 15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Diode Type"; Value = "Schottky"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor Diodes Division"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "VS-10BQ015-M3/5BT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature - Junction"; Value = "-55°C ~ 125°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package / Case"; Value = "DO-214AA, SMB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Cut Tape (CT)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Status"; Value = "Active"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=0.42, 10=0.342, 25=0.3124, 100=0.2326, 250=0.21076, 500=0.17444, 1000=0.13083 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Recovery Time (trr)"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "RoHS Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Speed"; Value = "Fast Recovery =< 500ns, > 200mA (Io)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock 1"; Value = "13523"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Device Package"; Value = "DO-214AA (SMB)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "VS-10BQ015-M3/5BTGICT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - DC Reverse (Vr) (Max)"; Value = "15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - Forward (Vf) (Max) @ If"; Value = "390mV @ 2A"; VariantName = "[No Variations]"
+Added Component: Designator=D6_U_DRV1032(DIOM4336X24N)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Capacitance @ Vr, F"; Value = "390pF @ 5V, 1MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Discrete Semiconductor Products"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Average Rectified (Io)"; Value = "1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Reverse Leakage @ Vr"; Value = "500µA @ 15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Diode Type"; Value = "Schottky"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor Diodes Division"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "VS-10BQ015-M3/5BT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature - Junction"; Value = "-55°C ~ 125°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package / Case"; Value = "DO-214AA, SMB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Cut Tape (CT)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Status"; Value = "Active"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=0.42, 10=0.342, 25=0.3124, 100=0.2326, 250=0.21076, 500=0.17444, 1000=0.13083 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Recovery Time (trr)"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "RoHS Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Speed"; Value = "Fast Recovery =< 500ns, > 200mA (Io)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock 1"; Value = "13523"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Device Package"; Value = "DO-214AA (SMB)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "VS-10BQ015-M3/5BTGICT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - DC Reverse (Vr) (Max)"; Value = "15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - Forward (Vf) (Max) @ If"; Value = "390mV @ 2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Capacitance @ Vr, F"; Value = "390pF @ 5V, 1MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Discrete Semiconductor Products"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Average Rectified (Io)"; Value = "1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Reverse Leakage @ Vr"; Value = "500µA @ 15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Diode Type"; Value = "Schottky"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor Diodes Division"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "VS-10BQ015-M3/5BT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature - Junction"; Value = "-55°C ~ 125°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package / Case"; Value = "DO-214AA, SMB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Cut Tape (CT)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Status"; Value = "Active"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=0.42, 10=0.342, 25=0.3124, 100=0.2326, 250=0.21076, 500=0.17444, 1000=0.13083 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Recovery Time (trr)"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "RoHS Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Speed"; Value = "Fast Recovery =< 500ns, > 200mA (Io)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock 1"; Value = "13523"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Device Package"; Value = "DO-214AA (SMB)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "VS-10BQ015-M3/5BTGICT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - DC Reverse (Vr) (Max)"; Value = "15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - Forward (Vf) (Max) @ If"; Value = "390mV @ 2A"; VariantName = "[No Variations]"
+Added Component: Designator=D6_U_DRV1033(DIOM4336X24N)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Capacitance @ Vr, F"; Value = "390pF @ 5V, 1MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Discrete Semiconductor Products"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Average Rectified (Io)"; Value = "1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Reverse Leakage @ Vr"; Value = "500µA @ 15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Diode Type"; Value = "Schottky"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor Diodes Division"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "VS-10BQ015-M3/5BT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature - Junction"; Value = "-55°C ~ 125°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package / Case"; Value = "DO-214AA, SMB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Cut Tape (CT)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Status"; Value = "Active"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=0.42, 10=0.342, 25=0.3124, 100=0.2326, 250=0.21076, 500=0.17444, 1000=0.13083 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Recovery Time (trr)"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "RoHS Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Speed"; Value = "Fast Recovery =< 500ns, > 200mA (Io)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock 1"; Value = "13523"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Device Package"; Value = "DO-214AA (SMB)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "VS-10BQ015-M3/5BTGICT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - DC Reverse (Vr) (Max)"; Value = "15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - Forward (Vf) (Max) @ If"; Value = "390mV @ 2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Capacitance @ Vr, F"; Value = "390pF @ 5V, 1MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Discrete Semiconductor Products"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Average Rectified (Io)"; Value = "1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Reverse Leakage @ Vr"; Value = "500µA @ 15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Diode Type"; Value = "Schottky"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor Diodes Division"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "VS-10BQ015-M3/5BT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature - Junction"; Value = "-55°C ~ 125°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package / Case"; Value = "DO-214AA, SMB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Cut Tape (CT)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Status"; Value = "Active"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=0.42, 10=0.342, 25=0.3124, 100=0.2326, 250=0.21076, 500=0.17444, 1000=0.13083 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Recovery Time (trr)"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "RoHS Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Speed"; Value = "Fast Recovery =< 500ns, > 200mA (Io)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock 1"; Value = "13523"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Device Package"; Value = "DO-214AA (SMB)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "VS-10BQ015-M3/5BTGICT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - DC Reverse (Vr) (Max)"; Value = "15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - Forward (Vf) (Max) @ If"; Value = "390mV @ 2A"; VariantName = "[No Variations]"
+Added Component: Designator=D6_U_DRV1034(DIOM4336X24N)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Capacitance @ Vr, F"; Value = "390pF @ 5V, 1MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Discrete Semiconductor Products"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Average Rectified (Io)"; Value = "1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Reverse Leakage @ Vr"; Value = "500µA @ 15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Diode Type"; Value = "Schottky"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor Diodes Division"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "VS-10BQ015-M3/5BT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature - Junction"; Value = "-55°C ~ 125°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package / Case"; Value = "DO-214AA, SMB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Cut Tape (CT)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Status"; Value = "Active"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=0.42, 10=0.342, 25=0.3124, 100=0.2326, 250=0.21076, 500=0.17444, 1000=0.13083 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Recovery Time (trr)"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "RoHS Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Speed"; Value = "Fast Recovery =< 500ns, > 200mA (Io)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock 1"; Value = "13523"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Device Package"; Value = "DO-214AA (SMB)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "VS-10BQ015-M3/5BTGICT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - DC Reverse (Vr) (Max)"; Value = "15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - Forward (Vf) (Max) @ If"; Value = "390mV @ 2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Capacitance @ Vr, F"; Value = "390pF @ 5V, 1MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Discrete Semiconductor Products"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Average Rectified (Io)"; Value = "1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Reverse Leakage @ Vr"; Value = "500µA @ 15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Diode Type"; Value = "Schottky"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor Diodes Division"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "VS-10BQ015-M3/5BT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature - Junction"; Value = "-55°C ~ 125°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package / Case"; Value = "DO-214AA, SMB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Cut Tape (CT)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Status"; Value = "Active"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=0.42, 10=0.342, 25=0.3124, 100=0.2326, 250=0.21076, 500=0.17444, 1000=0.13083 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Recovery Time (trr)"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "RoHS Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Speed"; Value = "Fast Recovery =< 500ns, > 200mA (Io)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock 1"; Value = "13523"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Device Package"; Value = "DO-214AA (SMB)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "VS-10BQ015-M3/5BTGICT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - DC Reverse (Vr) (Max)"; Value = "15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - Forward (Vf) (Max) @ If"; Value = "390mV @ 2A"; VariantName = "[No Variations]"
+Added Component: Designator=D6_U_DRV1035(DIOM4336X24N)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Capacitance @ Vr, F"; Value = "390pF @ 5V, 1MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Discrete Semiconductor Products"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Average Rectified (Io)"; Value = "1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Reverse Leakage @ Vr"; Value = "500µA @ 15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Diode Type"; Value = "Schottky"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor Diodes Division"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "VS-10BQ015-M3/5BT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature - Junction"; Value = "-55°C ~ 125°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package / Case"; Value = "DO-214AA, SMB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Cut Tape (CT)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Status"; Value = "Active"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=0.42, 10=0.342, 25=0.3124, 100=0.2326, 250=0.21076, 500=0.17444, 1000=0.13083 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Recovery Time (trr)"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "RoHS Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Speed"; Value = "Fast Recovery =< 500ns, > 200mA (Io)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock 1"; Value = "13523"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Device Package"; Value = "DO-214AA (SMB)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "VS-10BQ015-M3/5BTGICT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - DC Reverse (Vr) (Max)"; Value = "15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - Forward (Vf) (Max) @ If"; Value = "390mV @ 2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Capacitance @ Vr, F"; Value = "390pF @ 5V, 1MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Discrete Semiconductor Products"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Average Rectified (Io)"; Value = "1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Reverse Leakage @ Vr"; Value = "500µA @ 15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Diode Type"; Value = "Schottky"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor Diodes Division"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "VS-10BQ015-M3/5BT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature - Junction"; Value = "-55°C ~ 125°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package / Case"; Value = "DO-214AA, SMB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Cut Tape (CT)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Status"; Value = "Active"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=0.42, 10=0.342, 25=0.3124, 100=0.2326, 250=0.21076, 500=0.17444, 1000=0.13083 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Recovery Time (trr)"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "RoHS Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Speed"; Value = "Fast Recovery =< 500ns, > 200mA (Io)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock 1"; Value = "13523"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Device Package"; Value = "DO-214AA (SMB)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "VS-10BQ015-M3/5BTGICT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - DC Reverse (Vr) (Max)"; Value = "15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - Forward (Vf) (Max) @ If"; Value = "390mV @ 2A"; VariantName = "[No Variations]"
+Added Component: Designator=D6_U_DRV1036(DIOM4336X24N)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Capacitance @ Vr, F"; Value = "390pF @ 5V, 1MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Discrete Semiconductor Products"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://media.digikey.com/pdf/Data%20Sheets/Vishay%20Semiconductors/VS-10BQ015-M3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Average Rectified (Io)"; Value = "1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Reverse Leakage @ Vr"; Value = "500µA @ 15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Diode Type"; Value = "Schottky"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor Diodes Division"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "VS-10BQ015-M3/5BT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature - Junction"; Value = "-55°C ~ 125°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package / Case"; Value = "DO-214AA, SMB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Cut Tape (CT)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Status"; Value = "Active"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=0.42, 10=0.342, 25=0.3124, 100=0.2326, 250=0.21076, 500=0.17444, 1000=0.13083 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Recovery Time (trr)"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "RoHS Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Speed"; Value = "Fast Recovery =< 500ns, > 200mA (Io)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock 1"; Value = "13523"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Device Package"; Value = "DO-214AA (SMB)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "VS-10BQ015-M3/5BTGICT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - DC Reverse (Vr) (Max)"; Value = "15V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - Forward (Vf) (Max) @ If"; Value = "390mV @ 2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A08-1416"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Added Component: Designator=J36(AP9-00078)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A08-1416"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A08-1416"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Added Component: Designator=J37(AP9-00078)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A08-1416"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A08-1416"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Added Component: Designator=J38(AP9-00078)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A08-1416"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A08-1416"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Added Component: Designator=J39(AP9-00078)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A08-1416"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VCC_MCU Pin=D1-2
+Added Pin To Net: NetName=VCC_MCU Pin=D2-2
+Added Pin To Net: NetName=VCC_12V Pin=D6_U_DRV1031-1
+Added Pin To Net: NetName=VCC_12V Pin=D6_U_DRV1032-1
+Added Pin To Net: NetName=VCC_12V Pin=D6_U_DRV1033-1
+Added Pin To Net: NetName=VCC_12V Pin=D6_U_DRV1034-1
+Added Pin To Net: NetName=VCC_12V Pin=D6_U_DRV1035-1
+Added Pin To Net: NetName=VCC_12V Pin=D6_U_DRV1036-1
+Added Pin To Net: NetName=VCC_12V Pin=J12-1
+Added Pin To Net: NetName=VCC_12V Pin=J14-1
+Added Pin To Net: NetName=VCC_12V Pin=J16-1
+Added Pin To Net: NetName=VCC_12V Pin=J18-1
+Added Pin To Net: NetName=VCC_12V Pin=J21-1
+Added Pin To Net: NetName=VCC_12V Pin=J25-1
+Added Pin To Net: NetName=GND Pin=Q1-2
+Added Pin To Net: NetName=GND Pin=Q2-2
+Added Pin To Net: NetName=GND Pin=Q3-2
+Added Pin To Net: NetName=GND Pin=Q4-2
+Added Pin To Net: NetName=VCC_MCU Pin=R32-2
+Added Pin To Net: NetName=S\S\R\_\C\H\2\ Pin=R33-1
+Added Pin To Net: NetName=NetQ1_1 Pin=R33-2
+Added Pin To Net: NetName=VCC_MCU Pin=R34-2
+Added Pin To Net: NetName=S\S\R\_\C\H\0\ Pin=R35-1
+Added Pin To Net: NetName=NetQ2_1 Pin=R35-2
+Added Pin To Net: NetName=SOL_CH0 Pin=R51-1
+Added Pin To Net: NetName=NetDS10_1 Pin=R52-2
+Added Pin To Net: NetName=SOL_CH1 Pin=R53-1
+Added Pin To Net: NetName=NetDS11_1 Pin=R54-2
+Added Pin To Net: NetName=SOL_CH2 Pin=R55-1
+Added Pin To Net: NetName=NetDS12_1 Pin=R56-2
+Added Pin To Net: NetName=SOL_CH3 Pin=R57-1
+Added Pin To Net: NetName=NetJ40_2 Pin=R60-1
+Added Pin To Net: NetName=NetDS14_1 Pin=R60-2
+Added Pin To Net: NetName=SOL_CH5 Pin=R61-1
+Added Pin To Net: NetName=NetJ41_2 Pin=R62-1
+Added Pin To Net: NetName=NetDS15_1 Pin=R62-2
+Added Pin To Net: NetName=GND Pin=S1-3
+Added Pin To Net: NetName=GND Pin=S2-3
+Added Pin To Net: NetName=GND Pin=S3-3
+Added Pin To Net: NetName=GND Pin=S4-3
+Added Pin To Net: NetName=VCC_MCU Pin=U2-8
+Added Pin To Net: NetName=VCC_MCU Pin=U3-8
+Added Pin To Net: NetName=LOAD_LINE Pin=U6-1
+Added Pin To Net: NetName=NetU7_2 Pin=U6-2
+Added Pin To Net: NetName=VCC_MCU Pin=U6-3
+Added Pin To Net: NetName=NetU8_2 Pin=U7-2
+Added Pin To Net: NetName=VCC_MCU Pin=U7-3
+Added Pin To Net: NetName=NetU9_2 Pin=U8-2
+Added Pin To Net: NetName=VCC_MCU Pin=U8-3
+Added Pin To Net: NetName=NetU10_2 Pin=U9-2
+Added Pin To Net: NetName=VCC_MCU Pin=U9-3
+Change Net Name : Old Net Name=NetC7_1 New Net Name=NetC4_1
+Change Net Name : Old Net Name=NetC8_1 New Net Name=NetC5_1
+Change Net Name : Old Net Name=NetC15_2 New Net Name=NetC13_2
+Change Net Name : Old Net Name=NetC18_2 New Net Name=NetC15_2
+Change Net Name : Old Net Name=NetC20_2 New Net Name=NetC17_2
+Change Net Name : Old Net Name=NetC21_2 New Net Name=NetC18_2
+Change Net Name : Old Net Name=NetC22_2 New Net Name=NetC19_2
+Change Net Name : Old Net Name=NetJ9_1 New Net Name=NetJ5_1
+Change Net Name : Old Net Name=NetJ9_2 New Net Name=NetJ5_2
+Change Net Name : Old Net Name=NetJ9_3 New Net Name=NetJ5_3
+Change Net Name : Old Net Name=NetJ11_3 New Net Name=NetJ7_3
+Change Net Name : Old Net Name=NetJ32_1 New Net Name=NetJ28_1
+Change Net Name : Old Net Name=NetJ34_1 New Net Name=NetJ30_1
+Change Net Name : Old Net Name=NetJ36_1 New Net Name=NetJ32_1
+Change Net Name : Old Net Name=NetJ38_1 New Net Name=NetJ34_1
+Change Net Name : Old Net Name=NetR24_1 New Net Name=NetR28_1
+Change Net Name : Old Net Name=NetR27_2 New Net Name=NetR31_2
+Change Net Name : Old Net Name=NetU7_2 New Net Name=NetU6_2
+Change Net Name : Old Net Name=NetU8_2 New Net Name=NetU7_2
+Change Net Name : Old Net Name=NetU9_2 New Net Name=NetU8_2
+Change Net Name : Old Net Name=NetU10_2 New Net Name=NetU9_2
+Change Net Name : Old Net Name=VCC New Net Name=VCC_DRV_EN
+Change Net Name : Old Net Name=VCC_MCU New Net Name=VCC
+Added Net: Name=NetC33_U_DRV1031_1
+Added Net: Name=NetC33_U_DRV1032_1
+Added Net: Name=NetC33_U_DRV1033_1
+Added Net: Name=NetC33_U_DRV1034_1
+Added Net: Name=NetC33_U_DRV1035_1
+Added Net: Name=NetC33_U_DRV1036_1
+Added Pin To Net: NetName=NetD6_U_DRV1031_2 Pin=D6_U_DRV1031-2
+Added Pin To Net: NetName=NetD6_U_DRV1031_2 Pin=J25-2
+Added Net: Name=NetD6_U_DRV1031_2
+Added Pin To Net: NetName=NetD6_U_DRV1032_2 Pin=D6_U_DRV1032-2
+Added Pin To Net: NetName=NetD6_U_DRV1032_2 Pin=J21-2
+Added Net: Name=NetD6_U_DRV1032_2
+Added Pin To Net: NetName=NetD6_U_DRV1033_2 Pin=D6_U_DRV1033-2
+Added Pin To Net: NetName=NetD6_U_DRV1033_2 Pin=J18-2
+Added Net: Name=NetD6_U_DRV1033_2
+Added Pin To Net: NetName=NetD6_U_DRV1034_2 Pin=D6_U_DRV1034-2
+Added Pin To Net: NetName=NetD6_U_DRV1034_2 Pin=J16-2
+Added Net: Name=NetD6_U_DRV1034_2
+Added Pin To Net: NetName=NetD6_U_DRV1035_2 Pin=D6_U_DRV1035-2
+Added Pin To Net: NetName=NetD6_U_DRV1035_2 Pin=J14-2
+Added Net: Name=NetD6_U_DRV1035_2
+Added Pin To Net: NetName=NetD6_U_DRV1036_2 Pin=D6_U_DRV1036-2
+Added Pin To Net: NetName=NetD6_U_DRV1036_2 Pin=J12-2
+Added Net: Name=NetD6_U_DRV1036_2
+Added Pin To Net: NetName=NetDS5_2 Pin=DS5-2
+Added Pin To Net: NetName=NetDS5_2 Pin=S1-2
+Added Pin To Net: NetName=NetDS5_2 Pin=U6-4
+Added Net: Name=NetDS5_2
+Added Pin To Net: NetName=NetDS6_2 Pin=DS6-2
+Added Pin To Net: NetName=NetDS6_2 Pin=S2-2
+Added Pin To Net: NetName=NetDS6_2 Pin=U7-4
+Added Net: Name=NetDS6_2
+Added Pin To Net: NetName=NetDS7_2 Pin=DS7-2
+Added Pin To Net: NetName=NetDS7_2 Pin=S3-2
+Added Pin To Net: NetName=NetDS7_2 Pin=U8-4
+Added Net: Name=NetDS7_2
+Added Pin To Net: NetName=NetDS8_2 Pin=DS8-2
+Added Pin To Net: NetName=NetDS8_2 Pin=S4-2
+Added Pin To Net: NetName=NetDS8_2 Pin=U9-4
+Added Net: Name=NetDS8_2
+Added Pin To Net: NetName=NetJ36_1 Pin=J36-1
+Added Net: Name=NetJ36_1
+Added Pin To Net: NetName=NetJ36_2 Pin=J36-2
+Added Pin To Net: NetName=NetJ36_2 Pin=R52-1
+Added Net: Name=NetJ36_2
+Added Pin To Net: NetName=NetJ37_1 Pin=J37-1
+Added Net: Name=NetJ37_1
+Added Pin To Net: NetName=NetJ37_2 Pin=J37-2
+Added Pin To Net: NetName=NetJ37_2 Pin=R54-1
+Added Net: Name=NetJ37_2
+Added Pin To Net: NetName=NetJ38_1 Pin=J38-1
+Added Net: Name=NetJ38_1
+Added Pin To Net: NetName=NetJ38_2 Pin=J38-2
+Added Pin To Net: NetName=NetJ38_2 Pin=R56-1
+Added Net: Name=NetJ38_2
+Added Pin To Net: NetName=NetJ39_1 Pin=J39-1
+Added Net: Name=NetJ39_1
+Added Pin To Net: NetName=NetJ39_2 Pin=J39-2
+Added Pin To Net: NetName=NetJ39_2 Pin=R58-1
+Added Net: Name=NetJ39_2
+Added Pin To Net: NetName=NetQ1_3 Pin=Q1-3
+Added Pin To Net: NetName=NetQ1_3 Pin=S1-1
+Added Net: Name=NetQ1_3
+Added Pin To Net: NetName=NetQ2_3 Pin=Q2-3
+Added Pin To Net: NetName=NetQ2_3 Pin=S2-1
+Added Net: Name=NetQ2_3
+Added Pin To Net: NetName=NetQ3_3 Pin=Q3-3
+Added Pin To Net: NetName=NetQ3_3 Pin=S3-1
+Added Net: Name=NetQ3_3
+Added Pin To Net: NetName=NetQ4_3 Pin=Q4-3
+Added Pin To Net: NetName=NetQ4_3 Pin=S4-1
+Added Net: Name=NetQ4_3
+Added Pin To Net: NetName=NetR51_2 Pin=R51-2
+Added Net: Name=NetR51_2
+Added Pin To Net: NetName=NetR53_2 Pin=R53-2
+Added Net: Name=NetR53_2
+Added Pin To Net: NetName=NetR55_2 Pin=R55-2
+Added Net: Name=NetR55_2
+Added Pin To Net: NetName=NetR57_2 Pin=R57-2
+Added Net: Name=NetR57_2
+Added Pin To Net: NetName=NetR59_2 Pin=R59-2
+Added Net: Name=NetR59_2
+Added Pin To Net: NetName=NetR61_2 Pin=R61-2
+Added Net: Name=NetR61_2
+Added Net: Name=NetR65_U_DRV1031_1
+Added Net: Name=NetR65_U_DRV1032_1
+Added Net: Name=NetR65_U_DRV1033_1
+Added Net: Name=NetR65_U_DRV1034_1
+Added Net: Name=NetR65_U_DRV1035_1
+Added Net: Name=NetR65_U_DRV1036_1
+Added Net: Name=NetR66_U_DRV1031_1
+Added Net: Name=NetR66_U_DRV1032_1
+Added Net: Name=NetR66_U_DRV1033_1
+Added Net: Name=NetR66_U_DRV1034_1
+Added Net: Name=NetR66_U_DRV1035_1
+Added Net: Name=NetR66_U_DRV1036_1
+Added Net: Name=NetU24_U_DRV1031_7
+Added Net: Name=NetU24_U_DRV1032_7
+Added Net: Name=NetU24_U_DRV1033_7
+Added Net: Name=NetU24_U_DRV1034_7
+Added Net: Name=NetU24_U_DRV1035_7
+Added Net: Name=NetU24_U_DRV1036_7
+Added Class: Name=U_DRV1031
+Added Class: Name=U_DRV1032
+Added Class: Name=U_DRV1033
+Added Class: Name=U_DRV1034
+Added Class: Name=U_DRV1035
+Added Class: Name=U_DRV1036
+Added Class: Name=DRV103
+Added Member To Class: ClassName=U_Solenoid Interface Member=Component J36 Open Link
+Added Member To Class: ClassName=U_Solenoid Interface Member=Component J37 Open Link
+Added Member To Class: ClassName=U_Solenoid Interface Member=Component J38 Open Link
+Added Member To Class: ClassName=U_Solenoid Interface Member=Component J39 Open Link
+Added Member To Class: ClassName=U_Solenoid Interface Member=Component J40 Open Link
+Added Member To Class: ClassName=U_Solenoid Interface Member=Component J41 Open Link
+Added Member To Class: ClassName=U_Load Interface Member=Component Q1 MMBT3904LT1G
+Added Member To Class: ClassName=U_Load Interface Member=Component Q2 MMBT3904LT1G
+Added Member To Class: ClassName=U_Load Interface Member=Component Q3 MMBT3904LT1G
+Added Member To Class: ClassName=U_Load Interface Member=Component Q4 MMBT3904LT1G
+Change Room Name: Old Name=U_Solenoid Driver1 New Name=U_DRV1034
+Change Room Scope: Old Scope=InComponentClass('U_Solenoid Driver1') New Scope=InComponentClass('U_DRV1034')
+Change Room Name: Old Name=U_Solenoid Driver2 New Name=U_DRV1033
+Change Room Scope: Old Scope=InComponentClass('U_Solenoid Driver2') New Scope=InComponentClass('U_DRV1033')
+Added Room: Name=Power Distribution - TOP
+Added Room: Name=U_5V Non-Isolated PoL Module
+Added Room: Name=U_230VAC Stepdown 5V-20W
+Added Room: Name=U_AC Mains Detect
+Added Room: Name=U_Battery_Charger_bq24030
+Added Room: Name=U_Boost_12V
+Added Room: Name=U_DRV1031
+Added Room: Name=U_DRV1032
+Added Room: Name=U_DRV1035
+Added Room: Name=U_DRV1036
+Added Room: Name=U_Load Interface
+Added Room: Name=U_Solenoid Interface
+Added Rule: Name=Schematic Clearance Constraint_1
+Added Rule: Name=Schematic Clearance Constraint_2
+Added Rule: Name=Schematic Clearance Constraint_3
+Added Rule: Name=Schematic Clearance Constraint_4
+Added Rule: Name=Schematic Clearance Constraint_5
+Added Rule: Name=Schematic Clearance Constraint_6
+Added Rule: Name=Schematic Clearance Constraint_7
+Added Rule: Name=Schematic Clearance Constraint_8
+Added Rule: Name=Schematic Clearance Constraint_9
+Added Rule: Name=Schematic Clearance Constraint_10
+Added Rule: Name=Schematic Power Plane Clearance
+Added Rule: Name=Schematic Power Plane Clearance_1
+Added Rule: Name=Schematic Power Plane Clearance_2
+Added Rule: Name=Schematic Power Plane Clearance_3
+Added Rule: Name=Schematic Power Plane Clearance_4
+Added Rule: Name=Schematic Power Plane Clearance_5
+Added Rule: Name=Schematic Power Plane Clearance_6
+Added Rule: Name=Schematic Power Plane Clearance_7
+Added Rule: Name=Schematic Power Plane Clearance_8
+Added Rule: Name=Schematic Power Plane Clearance_9

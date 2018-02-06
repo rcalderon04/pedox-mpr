@@ -1,0 +1,32 @@
+Output: Gerber Files
+Type  : Gerber
+From  : Variant [V1] of PCB Document [DAQ.PcbDoc]
+   Generated File[DAQ.GTL]
+   Generated File[DAQ.GP1]
+   Generated File[DAQ.GP2]
+   Generated File[DAQ.GBL]
+   Generated File[DAQ.GPB]
+   Generated File[DAQ.GPT]
+   Generated File[DAQ.GTO]
+   Generated File[DAQ.GTP]
+   Generated File[DAQ.GTS]
+   Generated File[DAQ.GBS]
+   Generated File[DAQ.GBP]
+   Generated File[DAQ.GBO]
+   Generated File[DAQ.GKO]
+   Generated File[DAQ.GM1]
+   Generated File[DAQ.GM3]
+   Generated File[DAQ.GM4]
+   Generated File[DAQ.GM6]
+   Generated File[DAQ.GM7]
+   Generated File[DAQ.GM13]
+   Generated File[DAQ.GM15]
+   Generated File[DAQ.RUL]
+   Generated File[DAQ.EXTREP]
+   Generated File[DAQ.REP]
+
+
+Files Generated   : 23
+Documents Printed : 0
+
+Finished Output Generation At 3:39:33 PM On 5/16/2017

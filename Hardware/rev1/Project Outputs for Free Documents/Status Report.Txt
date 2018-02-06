@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : PCB Document [WIRELESS.PcbDoc]
+   Generated File[WIRELESS.TXT]
+   Generated File[WIRELESS.LDP]
+   Generated File[WIRELESS.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 9:06:03 AM On 6/27/2017

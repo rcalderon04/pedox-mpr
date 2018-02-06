@@ -1,0 +1,24 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: POWER DISTRIBUTION.PcbDoc   4/25/2017  5:27:31 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : POWER DISTRIBUTION.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T2      12mil (0.305mm)                                           Round             5         PTH        0.91inch (23.07mm)
+T3      16mil (0.406mm)                                           Round             94        PTH        26.66inch (677.11mm)
+T4      20mil (0.508mm)                                           Round             70        PTH        29.97inch (761.18mm)
+T5      35mil (0.889mm)                                           Round             20        PTH        1.90inch (48.26mm)
+T6      35mil (0.899mm)                                           Round             20        PTH        10.81inch (274.48mm)
+T7      39mil (1.001mm)                                           Round             9         PTH        0.92inch (23.38mm)
+T8      47mil (1.199mm)                                           Round             40        PTH        16.86inch (428.19mm)
+T9      50mil (1.27mm)                                            Round             16        PTH        8.79inch (223.35mm)
+T10     63mil (1.6mm)                                             Round             14        PTH        19.56inch (496.93mm)
+T11     120mil (3.048mm)                                          Round             6         PTH        18.81inch (477.75mm)
+T1      126mil (3.2mm)                                            Round             1         NPTH       0.00inch (0.00mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              295
+
+Total Processing Time (hh:mm:ss) : 00:00:00

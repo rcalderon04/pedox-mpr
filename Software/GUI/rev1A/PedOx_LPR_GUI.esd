@@ -1,0 +1,116 @@
+<Eve_Project_T platform="FT800" height="240" project_name="PedOx_LPR_GUI" working_directory="C:/Users/rcalderon/Desktop/PedOx/PedOx/MediumPressureReservoir/Software/GUI" width="320">
+ <Eve_Screen_T name="SPLASH" Green="" Blue="" color="#000032">
+  <Eve_Text_T label="Software Build" resizeable="false" font="26" valign="center" halign="center" name="pedOxText" id="0" x_coordinate="85" y_coordinate="175" color="#ffffff" radius="7"/>
+  <Eve_Text_T label="Pediatric Oxygen" resizeable="false" font="27" valign="center" halign="center" name="softwareVersionText" id="0" x_coordinate="159" y_coordinate="89" color="#ffffff" radius="7"/>
+  <Eve_Text_T label="Intellectual Ventures Laboratory" resizeable="false" font="28" valign="center" halign="center" name="companyText" id="0" x_coordinate="160" y_coordinate="49" color="#ffffff" radius="7"/>
+ </Eve_Screen_T>
+ <Eve_Screen_T name="HOME_FULL" color="#000000">
+  <Eve_Button_T label="Display Off" font="23" height="41" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="7" gradientcolor="#ffffff" y_coordinate="189" Red="" width="125" draw3deffect="true"/>
+  <Eve_Text_T label="0" resizeable="false" font="31" valign="center" halign="right" name="slpmNum" id="0" x_coordinate="63" y_coordinate="141" color="#ffffff" radius="7"/>
+  <Eve_Text_T label="0" resizeable="false" font="31" valign="center" halign="right" name="psigNum" id="0" x_coordinate="175" y_coordinate="141" color="#ffffff" radius="7"/>
+  <Eve_Text_T label="0" resizeable="false" font="31" valign="center" halign="right" name="oxygenTimeRemainingNum" id="0" x_coordinate="252" y_coordinate="56" color="#ffffff" radius="7"/>
+  <Eve_Text_T label="Switch" resizeable="false" font="23" valign="center" halign="center" name="Eve Text" id="0" x_coordinate="274" y_coordinate="131" color="#ffffff" radius="7"/>
+  <Eve_Text_T label="Power" resizeable="false" font="23" valign="center" halign="center" name="Eve Text" id="0" x_coordinate="274" y_coordinate="155" color="#ffffff" radius="7"/>
+  <Eve_Point_T name="eveMainsIsConnected" id="0" Green="" Blue="" x_coordinate="225" y_coordinate="155" color="#ff0f07" Red="" point_size="144"/>
+  <Eve_Point_T name="eveMainsSwitch" id="0" Green="" Blue="" x_coordinate="225" y_coordinate="131" color="#ff0f07" Red="" point_size="144"/>
+  <Eve_Text_T label="PSIG" resizeable="false" font="26" valign="top" halign="center" name="Eve Text" id="0" x_coordinate="162" y_coordinate="99" color="#ffffff" radius="7"/>
+  <Eve_Text_T label="SLPM" resizeable="false" font="26" valign="top" halign="center" name="Eve Text" id="0" x_coordinate="49" y_coordinate="99" color="#ffffff" radius="7"/>
+  <Eve_Button_T label="Settings" font="29" height="41" name="eveHomeSettingsButton" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="189" gradientcolor="#ffffff" y_coordinate="189" Red="" width="125" draw3deffect="true"/>
+  <Eve_Text_T label="minutes" resizeable="false" font="26" valign="top" halign="center" name="Eve Text" id="0" x_coordinate="280" y_coordinate="58" color="#ffffff" radius="7"/>
+  <Eve_Line_T linewidth="45" name="Line" id="0" y2_coordinate="180" x_coordinate="0" x2_coordinate="320" y_coordinate="180" color="#003870"/>
+  <Eve_Gauge_T radius="57" y_coordinate="58" bgcolor="#002040" value="0" color="#ffffff" range="200" major="5" draw3deffect="true" drawticks="true" name="eveOxygenRemainingGauge" minor="5" drawbackground="false" id="0" Green="" x_coordinate="84" Blue="" drawpointer="true" Red=""/>
+  <Eve_Rects_T cornercurvature="16" name="Rectangle" id="0" y2_coordinate="168" x_coordinate="0" x2_coordinate="320" y_coordinate="115" color="#003870"/>
+ </Eve_Screen_T>
+ <Eve_Screen_T name="HOME_SIMPLE" color="#000000">
+  <Eve_Text_T label="SD ERROR" resizeable="false" font="26" valign="center" halign="center" name="Eve Text" id="0" x_coordinate="36" y_coordinate="193" color="#ffffff" radius="7"/>
+  <Eve_Rects_T cornercurvature="100" name="Rectangle" id="0" y2_coordinate="164" Green="" Blue="" x_coordinate="14" x2_coordinate="92" y_coordinate="12" color="#2cc240" Red=""/>
+  <Eve_Rects_T cornercurvature="120" name="Rectangle" id="0" y2_coordinate="164" Green="" Blue="" x_coordinate="14" x2_coordinate="92" y_coordinate="12" color="#000000"/>
+  <Eve_Text_T label="132" resizeable="false" font="31" valign="center" halign="right" name="Eve Text" id="0" x_coordinate="234" y_coordinate="87" color="#ffffff" radius="7"/>
+  <Eve_Button_T label="SETTINGS" font="22" height="41" name="eveHomeSettingsButton" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="189" gradientcolor="#ffffff" y_coordinate="189" Red="" width="125" draw3deffect="true"/>
+  <Eve_Text_T label="minutes" resizeable="false" font="26" valign="top" halign="center" name="Eve Text" id="0" x_coordinate="266" y_coordinate="89" color="#ffffff" radius="7"/>
+  <Eve_Line_T linewidth="45" name="Line" id="0" y2_coordinate="180" x_coordinate="0" x2_coordinate="320" y_coordinate="180" color="#003870"/>
+  <Eve_Rects_T cornercurvature="100" name="Rectangle" id="0" y2_coordinate="167" Green="" Blue="" x_coordinate="10" x2_coordinate="96" y_coordinate="9" color="#ffffff" Red=""/>
+ </Eve_Screen_T>
+ <Eve_Screen_T name="SETTINGS" color="#000000">
+  <Eve_Text_T label="Local Recording" resizeable="false" font="28" valign="center" halign="center" name="Eve Text" id="0" x_coordinate="80" y_coordinate="110" color="#ffffff" radius="7"/>
+  <Eve_Toggle_T font="27" name="eveShowFullDisplayToggle" id="0" knobcolor="#003870" textcolor="#ffffff" label_on="On" label_off="Off" state="true" x_coordinate="189" y_coordinate="103" barcolor="#002040" width="70" draw3deffect="true"/>
+  <Eve_Button_T label="Sleep" font="26" height="36" name="eveSettingsSetClockButton" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="259" gradientcolor="#ffffff" y_coordinate="200" Red="" width="60" draw3deffect="true"/>
+  <Eve_Button_T label="Set Tank" font="26" height="36" name="eveSettingsSetClockButton" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="70" gradientcolor="#ffffff" y_coordinate="200" Red="" width="60" draw3deffect="true"/>
+  <Eve_Button_T label="Calibrate" font="26" height="36" name="eveSettingsSetClockButton" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="133" gradientcolor="#ffffff" y_coordinate="200" Red="" width="60" draw3deffect="true"/>
+  <Eve_Button_T label="BACK" font="26" height="36" name="eveBackButton" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="5" gradientcolor="#ffffff" y_coordinate="200" Red="" width="54" draw3deffect="true"/>
+  <Eve_Button_T label="Set Clock" font="26" height="36" name="eveSettingsSetClockButton" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="196" gradientcolor="#ffffff" y_coordinate="200" Red="" width="60" draw3deffect="true"/>
+  <Eve_Text_T label="Show Details" resizeable="false" font="28" valign="center" halign="center" name="Eve Text" id="0" x_coordinate="70" y_coordinate="70" color="#ffffff" radius="7"/>
+  <Eve_Toggle_T font="27" name="eveShowFullDisplayToggle" id="0" knobcolor="#003870" textcolor="#ffffff" label_on="On" label_off="Off" state="true" x_coordinate="189" y_coordinate="63" barcolor="#002040" width="70" draw3deffect="true"/>
+  <Eve_Slider_T rightcolor="#002040" height="10" range="100" name="eveBrightnessSlider" id="0" knobcolor="#ffffff" leftcolor="#003870" x_coordinate="154" value="50" y_coordinate="28" width="153" draw3deffect="true"/>
+  <Eve_Text_T label="Brightness" resizeable="false" font="28" valign="center" halign="center" name="Eve Text" id="0" x_coordinate="70" y_coordinate="33" color="#ffffff" radius="7"/>
+ </Eve_Screen_T>
+ <Eve_Screen_T name="SETCLOCK" color="#000000">
+  <Eve_Line_T linewidth="29" name="Line" id="0" y2_coordinate="28" x_coordinate="0" x2_coordinate="320" y_coordinate="28" color="#003870"/>
+  <Eve_Text_T label="SET CLOCK" resizeable="false" font="29" valign="center" halign="center" name="Eve Text" id="0" x_coordinate="154" y_coordinate="14" color="#ffffff" radius="7"/>
+  <Eve_Number_T padding="2" resizeable="false" font="29" valign="center" halign="center" name="Eve Number" id="0" signed="false" x_coordinate="196" value="0" y_coordinate="140" color="#ffffff" radius="7"/>
+  <Eve_Button_T label="-" font="21" height="20" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="200" gradientcolor="#ffffff" y_coordinate="154" Red="" width="23" draw3deffect="true"/>
+  <Eve_Button_T label="+" font="21" height="20" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="171" gradientcolor="#ffffff" y_coordinate="154" Red="" width="23" draw3deffect="true"/>
+  <Eve_Text_T label="SECOND" resizeable="false" font="27" valign="center" halign="center" name="Eve Text" id="0" x_coordinate="196" y_coordinate="119" color="#ffffff" radius="7"/>
+  <Eve_Number_T padding="2" resizeable="false" font="29" valign="center" halign="center" name="Eve Number" id="0" signed="false" x_coordinate="102" value="0" y_coordinate="140" color="#ffffff" radius="7"/>
+  <Eve_Button_T label="-" font="21" height="20" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="106" gradientcolor="#ffffff" y_coordinate="154" Red="" width="23" draw3deffect="true"/>
+  <Eve_Button_T label="+" font="21" height="20" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="77" gradientcolor="#ffffff" y_coordinate="154" Red="" width="23" draw3deffect="true"/>
+  <Eve_Text_T label="MINUTE" resizeable="false" font="27" valign="center" halign="center" name="Eve Text" id="0" x_coordinate="102" y_coordinate="119" color="#ffffff" radius="7"/>
+  <Eve_Number_T padding="2" resizeable="false" font="29" valign="center" halign="center" name="Eve Number" id="0" signed="false" x_coordinate="263" value="0" y_coordinate="63" color="#ffffff" radius="7"/>
+  <Eve_Button_T label="-" font="21" height="20" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="267" gradientcolor="#ffffff" y_coordinate="77" Red="" width="23" draw3deffect="true"/>
+  <Eve_Button_T label="+" font="21" height="20" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="238" gradientcolor="#ffffff" y_coordinate="77" Red="" width="23" draw3deffect="true"/>
+  <Eve_Text_T label="HOUR" resizeable="false" font="27" valign="center" halign="center" name="Eve Text" id="0" x_coordinate="263" y_coordinate="42" color="#ffffff" radius="7"/>
+  <Eve_Number_T padding="2" resizeable="false" font="29" valign="center" halign="center" name="Eve Number" id="0" signed="false" x_coordinate="193" value="0" y_coordinate="63" color="#ffffff" radius="7"/>
+  <Eve_Number_T padding="2" resizeable="false" font="29" valign="center" halign="center" name="Eve Number" id="0" signed="false" x_coordinate="125" value="0" y_coordinate="63" color="#ffffff" radius="7"/>
+  <Eve_Number_T padding="4" resizeable="false" font="29" valign="center" halign="center" name="Eve Number" id="0" signed="false" x_coordinate="52" value="0" y_coordinate="63" color="#ffffff" radius="7"/>
+  <Eve_Button_T label="-" font="21" height="20" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="197" gradientcolor="#ffffff" y_coordinate="77" Red="" width="23" draw3deffect="true"/>
+  <Eve_Button_T label="+" font="21" height="20" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="168" gradientcolor="#ffffff" y_coordinate="77" Red="" width="23" draw3deffect="true"/>
+  <Eve_Button_T label="-" font="21" height="20" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="126" gradientcolor="#ffffff" y_coordinate="77" Red="" width="23" draw3deffect="true"/>
+  <Eve_Button_T label="+" font="21" height="20" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="97" gradientcolor="#ffffff" y_coordinate="77" Red="" width="23" draw3deffect="true"/>
+  <Eve_Button_T label="-" font="21" height="20" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="57" gradientcolor="#ffffff" y_coordinate="77" Red="" width="23" draw3deffect="true"/>
+  <Eve_Text_T label="DAY" resizeable="false" font="27" valign="center" halign="center" name="Eve Text" id="0" x_coordinate="193" y_coordinate="42" color="#ffffff" radius="7"/>
+  <Eve_Text_T label="MONTH" resizeable="false" font="27" valign="center" halign="center" name="Eve Text" id="0" x_coordinate="125" y_coordinate="42" color="#ffffff" radius="7"/>
+  <Eve_Text_T label="YEAR" resizeable="false" font="27" valign="center" halign="center" name="Eve Text" id="0" x_coordinate="51" y_coordinate="42" color="#ffffff" radius="7"/>
+  <Eve_Button_T label="+" font="21" height="20" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="28" gradientcolor="#ffffff" y_coordinate="77" Red="" width="23" draw3deffect="true"/>
+  <Eve_Button_T label="SET" font="29" height="35" name="eveSetClockSetButton" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="180" gradientcolor="#ffffff" y_coordinate="198" Red="" width="128" draw3deffect="true"/>
+  <Eve_Button_T label="BACK" font="29" height="35" name="eveSetClockBackButton" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="7" gradientcolor="#ffffff" y_coordinate="198" Red="" width="128" draw3deffect="true"/>
+ </Eve_Screen_T>
+ <Eve_Screen_T name="HOME_FULL_GATES" color="#000000">
+  <Eve_Bitmap_T bwidth="269" y_coordinate="193" scalex="0.3" basename="custom_symbol_batt" scaley="0.3" width="99" bheight="138" angle="0" filename="custom_symbol_batt.png" name="Bitmap" height="40" format="ARGB1555" wrapx="BORDER" filteringmode="BILINEAR" wrapy="BORDER" id="0" suffix="png" bfolder="C:/Users/rcalderon/Desktop/PedOx/PedOx/MediumPressureReservoir/Software/GUI/PedOx_LPR_GUI_ConvertedImages" x_coordinate="64"/>
+  <Eve_Bitmap_T bwidth="256" y_coordinate="164" scalex="0.17" basename="Micro SD Card" scaley="0.17" width="63" bheight="256" angle="269.91455078125" filename="Micro SD Card.png" name="Bitmap" height="74" format="ARGB1555" wrapx="BORDER" filteringmode="BILINEAR" wrapy="BORDER" id="0" suffix="png" bfolder="C:/Users/rcalderon/Desktop/PedOx/PedOx/MediumPressureReservoir/Software/GUI/PedOx_LPR_GUI_ConvertedImages" x_coordinate="14"/>
+  <Eve_Text_T label="5.1" resizeable="false" font="31" valign="center" halign="right" name="slpmNum" id="0" x_coordinate="77" y_coordinate="154" color="#ffffff" radius="7"/>
+  <Eve_Text_T label="30.2" resizeable="false" font="31" valign="center" halign="right" name="psigNum" id="0" x_coordinate="203" y_coordinate="153" color="#ffffff" radius="7"/>
+  <Eve_Text_T label="25" resizeable="false" font="31" valign="center" halign="right" name="oxygenTimeRemainingNum" id="0" x_coordinate="252" y_coordinate="65" color="#ffffff" radius="7"/>
+  <Eve_Text_T label="Switch" resizeable="false" font="23" valign="center" halign="center" name="Eve Text" id="0" x_coordinate="274" y_coordinate="143" color="#ffffff" radius="7"/>
+  <Eve_Text_T label="Power" resizeable="false" font="23" valign="center" halign="center" name="Eve Text" id="0" x_coordinate="274" y_coordinate="167" color="#ffffff" radius="7"/>
+  <Eve_Point_T name="eveMainsIsConnected" id="0" Green="" Blue="" x_coordinate="225" y_coordinate="167" color="#ff0f07" Red="" point_size="144"/>
+  <Eve_Point_T name="eveMainsSwitch" id="0" Green="" Blue="" x_coordinate="225" y_coordinate="143" color="#005500" Red="" point_size="144"/>
+  <Eve_Text_T label="PSIG" resizeable="false" font="26" valign="top" halign="center" name="Eve Text" id="0" x_coordinate="162" y_coordinate="111" color="#ffffff" radius="7"/>
+  <Eve_Text_T label="SLPM" resizeable="false" font="26" valign="top" halign="center" name="Eve Text" id="0" x_coordinate="49" y_coordinate="111" color="#ffffff" radius="7"/>
+  <Eve_Button_T label="Settings" font="23" height="29" name="eveHomeSettingsButton" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="210" gradientcolor="#ffffff" y_coordinate="199" Red="" width="101" draw3deffect="true"/>
+  <Eve_Text_T label="minutes" resizeable="false" font="26" valign="top" halign="center" name="Eve Text" id="0" x_coordinate="280" y_coordinate="67" color="#ffffff" radius="7"/>
+  <Eve_Line_T linewidth="45" name="Line" id="0" y2_coordinate="184" x_coordinate="0" x2_coordinate="320" y_coordinate="184" color="#003870"/>
+  <Eve_Rects_T cornercurvature="16" name="Rectangle" id="0" y2_coordinate="179" x_coordinate="0" x2_coordinate="320" y_coordinate="126" color="#003870"/>
+  <Eve_Gauge_T radius="57" y_coordinate="65" bgcolor="#314030" value="75" color="#ffffff" range="200" major="5" draw3deffect="true" drawticks="true" name="eveOxygenRemainingGauge" minor="5" drawbackground="false" id="0" Green="" x_coordinate="105" Blue="" drawpointer="true" Red=""/>
+ </Eve_Screen_T>
+ <Eve_Screen_T name="SETTANK" color="#000000">
+  <Eve_Rects_T cornercurvature="16" name="Rectangle" id="0" y2_coordinate="194" x_coordinate="0" x2_coordinate="321" y_coordinate="190" color="#003870"/>
+  <Eve_Button_T label="." font="31" height="31" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="182" gradientcolor="#ffffff" y_coordinate="154" Red="" width="58" draw3deffect="true"/>
+  <Eve_Button_T label="0" font="31" height="44" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="259" gradientcolor="#ffffff" y_coordinate="105" Red="" width="58" draw3deffect="true"/>
+  <Eve_Button_T label="9" font="31" height="44" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="196" gradientcolor="#ffffff" y_coordinate="105" Red="" width="58" draw3deffect="true"/>
+  <Eve_Button_T label="8" font="31" height="44" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="133" gradientcolor="#ffffff" y_coordinate="105" Red="" width="58" draw3deffect="true"/>
+  <Eve_Button_T label="7" font="31" height="44" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="70" gradientcolor="#ffffff" y_coordinate="105" Red="" width="58" draw3deffect="true"/>
+  <Eve_Button_T label="6" font="31" height="44" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="5" gradientcolor="#ffffff" y_coordinate="105" Red="" width="58" draw3deffect="true"/>
+  <Eve_Button_T label="5" font="31" height="44" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="259" gradientcolor="#ffffff" y_coordinate="57" Red="" width="58" draw3deffect="true"/>
+  <Eve_Button_T label="4" font="31" height="44" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="196" gradientcolor="#ffffff" y_coordinate="57" Red="" width="58" draw3deffect="true"/>
+  <Eve_Button_T label="3" font="31" height="44" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="133" gradientcolor="#ffffff" y_coordinate="57" Red="" width="58" draw3deffect="true"/>
+  <Eve_Button_T label="2" font="31" height="44" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="70" gradientcolor="#ffffff" y_coordinate="57" Red="" width="58" draw3deffect="true"/>
+  <Eve_Button_T label="1" font="31" height="44" name="Eve Button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="5" gradientcolor="#ffffff" y_coordinate="57" Red="" width="58" draw3deffect="true"/>
+  <Eve_Button_T label="CLR" font="30" height="31" name="clr_button" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="70" gradientcolor="#ffffff" y_coordinate="154" Red="" width="85" draw3deffect="true"/>
+  <Eve_Button_T label="SET" font="29" height="35" name="eveSetClockBackButton" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="200" gradientcolor="#ffffff" y_coordinate="199" Red="" width="110" draw3deffect="true"/>
+  <Eve_Button_T label="BACK" font="29" height="35" name="eveSetClockBackButton" id="0" fgcolor="#003870" labelcolor="#ffffff" Green="" Blue="" x_coordinate="7" gradientcolor="#ffffff" y_coordinate="199" Red="" width="110" draw3deffect="true"/>
+  <Eve_Rects_T cornercurvature="16" name="Rectangle" id="0" y2_coordinate="53" x_coordinate="0" x2_coordinate="321" y_coordinate="49" color="#003870"/>
+  <Eve_Text_T label="Liters" resizeable="false" font="28" valign="center" halign="center" name="Eve Text" id="0" x_coordinate="210" y_coordinate="35" color="#ffffff" radius="7"/>
+  <Eve_Text_T label="59.7" resizeable="false" font="31" valign="center" halign="right" name="resSizeReadout" id="0" x_coordinate="175" y_coordinate="28" color="#ffffff" radius="7"/>
+ </Eve_Screen_T>
+ <Eve_Screen_T name="" color="#000000"/>
+</Eve_Project_T>

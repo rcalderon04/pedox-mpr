@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=NetJ1_2 Pin=J5-2
+Removed Pin From Net: NetName=NetJ4_2 Pin=J7-2
+Removed Pin From Net: NetName=NetJ3_2 Pin=J8-2
+Removed Member From Class: ClassName=U_Battery_Charger_bq24030 Member=J5
+Removed Member From Class: ClassName=U_Battery_Charger_bq24030 Member=J6
+Removed Member From Class: ClassName=U_Battery_Charger_bq24030 Member=J7
+Removed Member From Class: ClassName=U_Battery_Charger_bq24030 Member=J8

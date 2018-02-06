@@ -1,0 +1,6 @@
+Added Pin To Net: NetName=DGND Pin=R12-1
+Added Pin To Net: NetName=DGND Pin=R14-1
+Added Pin To Net: NetName=DGND Pin=R16-1
+Added Pin To Net: NetName=DGND Pin=R18-1
+Added Member To Class: ClassName=U_DAQ_Connectors Member=Component J8 5103309-5
+Added Member To Class: ClassName=U_SAML21_MCU Member=Component U6 TQFP64

@@ -1,0 +1,940 @@
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "0.6 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "6.3 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "Â±10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Max Thickness"; Value = "0.6 mm"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "6.3 V"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Tolerance"; Value = "Â±10%"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "MPR BREAKOUT"
+Added Component: Designator=C1(CAPC0402(1005)60_N)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "0.6 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "6.3 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "Â±10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Max Thickness"; Value = "0.6 mm"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "6.3 V"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Tolerance"; Value = "Â±10%"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "MfgPN"; Value = "00-96-UNC-PAN-250L"; VariantName = "[No Variations]"
+Added Component: Designator=HW1(4-40 Pan Head)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "MfgPN"; Value = "00-96-UNC-PAN-250L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MfgPN"; Value = "00-96-UNC-PAN-250L"; VariantName = "[No Variations]"
+Added Component: Designator=HW2(4-40 Pan Head)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "MfgPN"; Value = "00-96-UNC-PAN-250L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MfgPN"; Value = "00-96-UNC-PAN-250L"; VariantName = "[No Variations]"
+Added Component: Designator=HW3(4-40 Pan Head)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "MfgPN"; Value = "00-96-UNC-PAN-250L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MfgPN"; Value = "00-96-UNC-PAN-250L"; VariantName = "[No Variations]"
+Added Component: Designator=HW4(4-40 Pan Head)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "MfgPN"; Value = "00-96-UNC-PAN-250L"; VariantName = "[No Variations]"
+Added Component: Designator=J1(JST-ZH-4POS)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J2(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J3(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J4(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J5(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J6(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J7(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J8(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J9(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Connectors, Interconnects"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Color"; Value = "Black"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.ciiva.com/6887/pxcxxdxxn-dwg-6887593.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.ciiva.com/6887/pxcxxdxxn-dwg-6887593.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Connector Type"; Value = "Header, Unshrouded, Breakaway"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Finish"; Value = "Gold"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Finish Thickness"; Value = "10µin (0.25µm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Mating Length"; Value = "0.230" (5.84mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Type"; Value = "Male Pin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Family"; Value = "Rectangular Connectors - Headers, Male Pins"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Fastening Type"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Features"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Sullins"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "PBC07DAAN"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mating Products"; Value = "S7075-ND                                                          - CONN HEADER FMAL 14PS .1" DL TIN                                                     S7110-ND                                                          - CONN HEADER FMAL 14PS.1" DL GOLD                                                     S5560-ND                                                          - CONN FEMALE 14POSDL .1" R/A GOLD                                                     S5716-ND                                                          - CONN FMALE 14POS DL .1" GOLD SMD                                                     S5677-ND                                                          - CONN FEMALE 14POS DL .1" TIN SMD                                                     S5521-ND                                                          - CONN FEMALE 14POS DL .1" R/A TIN                                                     S4207-ND                                                          - CONN HEADER FEM 14POS .1" DL TIN                                                     S4307-ND                                                          - CONN HEADER FEM 14POS .1" DLGOLD                                                     S4420-ND                                                          - CONN FEMALE 14POS DL .1" R/A TIN                                                     S4459-ND                                                          - CONN FMALE 14POS DL .1" R/A GOLD                                                     S4576-ND                                                          - CONN FEMALE 14POS DL .1" TIN SMD                                                     S4615-ND                                                          - CONN FMALE 14POS DL .1" GOLD SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = "Through Hole"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Positions"; Value = "14"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Positions Loaded"; Value = "All"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Rows"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Online Catalog"; Value = "GxC and PxC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Other Names"; Value = "S2011E-07"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pitch"; Value = "0.100" (2.54mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=1.49, 10=1.33, 100=1.0954, 500=0.8659, 1000=0.7433, 5000=0.6781, 10000=0.652 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Row Spacing"; Value = "0.100" (2.54mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Standard Package"; Value = "1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock 1"; Value = "2029"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "S2011E-07-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Termination"; Value = "Solder"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Connectors, Interconnects"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Color"; Value = "Black"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.ciiva.com/6887/pxcxxdxxn-dwg-6887593.pdf"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.ciiva.com/6887/pxcxxdxxn-dwg-6887593.pdf"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Connector Type"; Value = "Header, Unshrouded, Breakaway"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Contact Finish"; Value = "Gold"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Contact Finish Thickness"; Value = "10µin (0.25µm)"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Contact Mating Length"; Value = "0.230" (5.84mm)"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Contact Type"; Value = "Male Pin"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Family"; Value = "Rectangular Connectors - Headers, Male Pins"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Fastening Type"; Value = "-"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Features"; Value = "-"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Sullins"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "PBC07DAAN"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Mating Products"; Value = "S7075-ND                                                          - CONN HEADER FMAL 14PS .1" DL TIN                                                     S7110-ND                                                          - CONN HEADER FMAL 14PS.1" DL GOLD                                                     S5560-ND                                                          - CONN FEMALE 14POSDL .1" R/A GOLD                                                     S5716-ND                                                          - CONN FMALE 14POS DL .1" GOLD SMD                                                     S5677-ND                                                          - CONN FEMALE 14POS DL .1" TIN SMD                                                     S5521-ND                                                          - CONN FEMALE 14POS DL .1" R/A TIN                                                     S4207-ND                                                          - CONN HEADER FEM 14POS .1" DL TIN                                                     S4307-ND                                                          - CONN HEADER FEM 14POS .1" DLGOLD                                                     S4420-ND                                                          - CONN FEMALE 14POS DL .1" R/A TIN                                                     S4459-ND                                                          - CONN FMALE 14POS DL .1" R/A GOLD                                                     S4576-ND                                                          - CONN FEMALE 14POS DL .1" TIN SMD                                                     S4615-ND                                                          - CONN FMALE 14POS DL .1" GOLD SMD"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Mounting Type"; Value = "Through Hole"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Number of Positions"; Value = "14"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Number of Positions Loaded"; Value = "All"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Number of Rows"; Value = "2"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Online Catalog"; Value = "GxC and PxC"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Other Names"; Value = "S2011E-07"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Pitch"; Value = "0.100" (2.54mm)"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=1.49, 10=1.33, 100=1.0954, 500=0.8659, 1000=0.7433, 5000=0.6781, 10000=0.652 (USD)"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Row Spacing"; Value = "0.100" (2.54mm)"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Series"; Value = "-"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Standard Package"; Value = "1"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Stock 1"; Value = "2029"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "S2011E-07-ND"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Termination"; Value = "Solder"; VariantName = "ENVISION BREAKOUT"
+Added Component: Designator=J10(CONN RA .1 FML)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Category"; Value = "Connectors, Interconnects"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Color"; Value = "Black"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.ciiva.com/6887/pxcxxdxxn-dwg-6887593.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.ciiva.com/6887/pxcxxdxxn-dwg-6887593.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Connector Type"; Value = "Header, Unshrouded, Breakaway"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Finish"; Value = "Gold"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Finish Thickness"; Value = "10µin (0.25µm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Mating Length"; Value = "0.230" (5.84mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Type"; Value = "Male Pin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Family"; Value = "Rectangular Connectors - Headers, Male Pins"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Fastening Type"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Features"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Sullins"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "PBC07DAAN"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mating Products"; Value = "S7075-ND                                                          - CONN HEADER FMAL 14PS .1" DL TIN                                                     S7110-ND                                                          - CONN HEADER FMAL 14PS.1" DL GOLD                                                     S5560-ND                                                          - CONN FEMALE 14POSDL .1" R/A GOLD                                                     S5716-ND                                                          - CONN FMALE 14POS DL .1" GOLD SMD                                                     S5677-ND                                                          - CONN FEMALE 14POS DL .1" TIN SMD                                                     S5521-ND                                                          - CONN FEMALE 14POS DL .1" R/A TIN                                                     S4207-ND                                                          - CONN HEADER FEM 14POS .1" DL TIN                                                     S4307-ND                                                          - CONN HEADER FEM 14POS .1" DLGOLD                                                     S4420-ND                                                          - CONN FEMALE 14POS DL .1" R/A TIN                                                     S4459-ND                                                          - CONN FMALE 14POS DL .1" R/A GOLD                                                     S4576-ND                                                          - CONN FEMALE 14POS DL .1" TIN SMD                                                     S4615-ND                                                          - CONN FMALE 14POS DL .1" GOLD SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = "Through Hole"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Positions"; Value = "14"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Positions Loaded"; Value = "All"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Rows"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Online Catalog"; Value = "GxC and PxC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Other Names"; Value = "S2011E-07"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pitch"; Value = "0.100" (2.54mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=1.49, 10=1.33, 100=1.0954, 500=0.8659, 1000=0.7433, 5000=0.6781, 10000=0.652 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Row Spacing"; Value = "0.100" (2.54mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Standard Package"; Value = "1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock 1"; Value = "2029"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "S2011E-07-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Termination"; Value = "Solder"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Connectors, Interconnects"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Color"; Value = "Black"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.ciiva.com/6887/pxcxxdxxn-dwg-6887593.pdf"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.ciiva.com/6887/pxcxxdxxn-dwg-6887593.pdf"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Connector Type"; Value = "Header, Unshrouded, Breakaway"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Contact Finish"; Value = "Gold"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Contact Finish Thickness"; Value = "10µin (0.25µm)"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Contact Mating Length"; Value = "0.230" (5.84mm)"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Contact Type"; Value = "Male Pin"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Family"; Value = "Rectangular Connectors - Headers, Male Pins"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Fastening Type"; Value = "-"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Features"; Value = "-"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Sullins"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "PBC07DAAN"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Mating Products"; Value = "S7075-ND                                                          - CONN HEADER FMAL 14PS .1" DL TIN                                                     S7110-ND                                                          - CONN HEADER FMAL 14PS.1" DL GOLD                                                     S5560-ND                                                          - CONN FEMALE 14POSDL .1" R/A GOLD                                                     S5716-ND                                                          - CONN FMALE 14POS DL .1" GOLD SMD                                                     S5677-ND                                                          - CONN FEMALE 14POS DL .1" TIN SMD                                                     S5521-ND                                                          - CONN FEMALE 14POS DL .1" R/A TIN                                                     S4207-ND                                                          - CONN HEADER FEM 14POS .1" DL TIN                                                     S4307-ND                                                          - CONN HEADER FEM 14POS .1" DLGOLD                                                     S4420-ND                                                          - CONN FEMALE 14POS DL .1" R/A TIN                                                     S4459-ND                                                          - CONN FMALE 14POS DL .1" R/A GOLD                                                     S4576-ND                                                          - CONN FEMALE 14POS DL .1" TIN SMD                                                     S4615-ND                                                          - CONN FMALE 14POS DL .1" GOLD SMD"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Mounting Type"; Value = "Through Hole"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Number of Positions"; Value = "14"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Number of Positions Loaded"; Value = "All"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Number of Rows"; Value = "2"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Online Catalog"; Value = "GxC and PxC"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Other Names"; Value = "S2011E-07"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Pitch"; Value = "0.100" (2.54mm)"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=1.49, 10=1.33, 100=1.0954, 500=0.8659, 1000=0.7433, 5000=0.6781, 10000=0.652 (USD)"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Row Spacing"; Value = "0.100" (2.54mm)"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Series"; Value = "-"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Standard Package"; Value = "1"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Stock 1"; Value = "2029"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "S2011E-07-ND"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "Termination"; Value = "Solder"; VariantName = "ENVISION BREAKOUT"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J11(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J12(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J13(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J14(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J15(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J16(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J17(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J18(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J19(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J20(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J21(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J22(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J23(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J24(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J25(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J26(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J27(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J28(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J29(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J30(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J31(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J32(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J33(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J34(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J35(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J36(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J37(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Added Component: Designator=J38(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Body Orientation"; Value = "Straight"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.ciiva.com/16410/a-2014-1-4-n-t-r-16410256.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.ciiva.com/16410/a-2014-1-4-n-t-r-16410256.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "https://datasheet.ciiva.com/685/a-2014-1-4-n-t-r-685820.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://datasheet.ciiva.com/685/a-2014-1-4-n-t-r-685820.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "https://datasheet.ciiva.com/30114/a-2014-1-4-n-t-r-30114878.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "https://datasheet.ciiva.com/30114/a-2014-1-4-n-t-r-30114878.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension"; Value = "13.46 x 16.38 x 16.5 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Family"; Value = "A-2014-1-4-N-T-R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Gender"; Value = "F"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Assmann"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "A-2014-1-4-N-T-R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Maximum Current Rating"; Value = "1.5 A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Maximum Voltage Rating"; Value = "120 VAC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting"; Value = "Through Hole"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Contacts"; Value = "6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature"; Value = "-40 to 85 C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part No"; Value = "A-2014-1-4-N-T-R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pitch"; Value = "2.54 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=0.65, 10=0.612, 50=0.4896, 100=0.4692, 250=0.4284, 500=0.408, 1000=0.3366, 2500=0.306 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock 1"; Value = "66624"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "AE10395-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Telephone/Telecom"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Body Orientation"; Value = "Straight"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.ciiva.com/16410/a-2014-1-4-n-t-r-16410256.pdf"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.ciiva.com/16410/a-2014-1-4-n-t-r-16410256.pdf"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "https://datasheet.ciiva.com/685/a-2014-1-4-n-t-r-685820.pdf"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://datasheet.ciiva.com/685/a-2014-1-4-n-t-r-685820.pdf"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "https://datasheet.ciiva.com/30114/a-2014-1-4-n-t-r-30114878.pdf"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "https://datasheet.ciiva.com/30114/a-2014-1-4-n-t-r-30114878.pdf"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Dimension"; Value = "13.46 x 16.38 x 16.5 mm"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Family"; Value = "A-2014-1-4-N-T-R"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Gender"; Value = "F"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Assmann"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "A-2014-1-4-N-T-R"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Maximum Current Rating"; Value = "1.5 A"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Maximum Voltage Rating"; Value = "120 VAC"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Mounting"; Value = "Through Hole"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Number of Contacts"; Value = "6"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Operating Temperature"; Value = "-40 to 85 C"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Part No"; Value = "A-2014-1-4-N-T-R"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Pitch"; Value = "2.54 mm"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=0.65, 10=0.612, 50=0.4896, 100=0.4692, 250=0.4284, 500=0.408, 1000=0.3366, 2500=0.306 (USD)"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "RoHS"; Value = "Yes"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Stock 1"; Value = "66624"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "AE10395-ND"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Type"; Value = "Telephone/Telecom"; VariantName = "MPR BREAKOUT"
+Added Component: Designator=J39(CONN MOD JACK 6P6C)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Body Orientation"; Value = "Straight"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.ciiva.com/16410/a-2014-1-4-n-t-r-16410256.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.ciiva.com/16410/a-2014-1-4-n-t-r-16410256.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "https://datasheet.ciiva.com/685/a-2014-1-4-n-t-r-685820.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://datasheet.ciiva.com/685/a-2014-1-4-n-t-r-685820.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "https://datasheet.ciiva.com/30114/a-2014-1-4-n-t-r-30114878.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "https://datasheet.ciiva.com/30114/a-2014-1-4-n-t-r-30114878.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension"; Value = "13.46 x 16.38 x 16.5 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Family"; Value = "A-2014-1-4-N-T-R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Gender"; Value = "F"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Assmann"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "A-2014-1-4-N-T-R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Maximum Current Rating"; Value = "1.5 A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Maximum Voltage Rating"; Value = "120 VAC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting"; Value = "Through Hole"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Contacts"; Value = "6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature"; Value = "-40 to 85 C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part No"; Value = "A-2014-1-4-N-T-R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pitch"; Value = "2.54 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=0.65, 10=0.612, 50=0.4896, 100=0.4692, 250=0.4284, 500=0.408, 1000=0.3366, 2500=0.306 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock 1"; Value = "66624"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "AE10395-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Telephone/Telecom"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Body Orientation"; Value = "Straight"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.ciiva.com/16410/a-2014-1-4-n-t-r-16410256.pdf"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.ciiva.com/16410/a-2014-1-4-n-t-r-16410256.pdf"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "https://datasheet.ciiva.com/685/a-2014-1-4-n-t-r-685820.pdf"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://datasheet.ciiva.com/685/a-2014-1-4-n-t-r-685820.pdf"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "https://datasheet.ciiva.com/30114/a-2014-1-4-n-t-r-30114878.pdf"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "https://datasheet.ciiva.com/30114/a-2014-1-4-n-t-r-30114878.pdf"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Dimension"; Value = "13.46 x 16.38 x 16.5 mm"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Family"; Value = "A-2014-1-4-N-T-R"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Gender"; Value = "F"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Assmann"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "A-2014-1-4-N-T-R"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Maximum Current Rating"; Value = "1.5 A"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Maximum Voltage Rating"; Value = "120 VAC"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Mounting"; Value = "Through Hole"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Number of Contacts"; Value = "6"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Operating Temperature"; Value = "-40 to 85 C"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Part No"; Value = "A-2014-1-4-N-T-R"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Pitch"; Value = "2.54 mm"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=0.65, 10=0.612, 50=0.4896, 100=0.4692, 250=0.4284, 500=0.408, 1000=0.3366, 2500=0.306 (USD)"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "RoHS"; Value = "Yes"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Stock 1"; Value = "66624"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "AE10395-ND"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Type"; Value = "Telephone/Telecom"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "MPR BREAKOUT"
+Added Component: Designator=J40(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "MPR BREAKOUT"
+Added Component: Designator=J41(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "MPR BREAKOUT"
+Added Component: Designator=J42(AP9-00044)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A09-0783"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Value"; Value = "SMD-STRAP_0603_CLOSED"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100000.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Value"; Value = "100000.00 Ohm"; VariantName = "MPR BREAKOUT"
+Added Component: Designator=R1(RESC0402(1005)_M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100000.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "MPR BREAKOUT"
+Add component (AddParameter): Name = "Value"; Value = "100000.00 Ohm"; VariantName = "MPR BREAKOUT"
+Added Component: Designator=U1(PARTICLE)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=3V3 Pin=C1-2
+Added Pin To Net: NetName=3V3 Pin=J10-13
+Added Pin To Net: NetName=3V3 Pin=J37-2
+Added Pin To Net: NetName=3V3 Pin=R1-2
+Added Net: Name=3V3
+Added Pin To Net: NetName=A0 Pin=J26-1
+Added Net: Name=A0
+Added Pin To Net: NetName=A1 Pin=J24-1
+Added Net: Name=A1
+Added Pin To Net: NetName=A2 Pin=J22-1
+Added Pin To Net: NetName=A2 Pin=R1-1
+Added Net: Name=A2
+Added Pin To Net: NetName=A3 Pin=J20-1
+Added Net: Name=A3
+Added Pin To Net: NetName=A4 Pin=J18-1
+Added Net: Name=A4
+Added Pin To Net: NetName=A5 Pin=J16-1
+Added Net: Name=A5
+Added Pin To Net: NetName=AGND Pin=J10-7
+Added Net: Name=AGND
+Added Pin To Net: NetName=B0 Pin=J38-1
+Added Net: Name=B0
+Added Pin To Net: NetName=B1 Pin=J36-1
+Added Net: Name=B1
+Added Pin To Net: NetName=B2 Pin=J34-1
+Added Net: Name=B2
+Added Pin To Net: NetName=B3 Pin=J32-1
+Added Net: Name=B3
+Added Pin To Net: NetName=B4 Pin=J30-1
+Added Net: Name=B4
+Added Pin To Net: NetName=B5 Pin=J28-1
+Added Net: Name=B5
+Added Pin To Net: NetName=C0 Pin=J2-2
+Added Net: Name=C0
+Added Pin To Net: NetName=C1 Pin=J4-2
+Added Net: Name=C1
+Added Pin To Net: NetName=C2 Pin=J6-2
+Added Net: Name=C2
+Added Pin To Net: NetName=C3 Pin=J8-2
+Added Net: Name=C3
+Added Pin To Net: NetName=C4 Pin=J11-2
+Added Net: Name=C4
+Added Pin To Net: NetName=C5 Pin=J13-2
+Added Net: Name=C5
+Added Pin To Net: NetName=D0 Pin=J15-2
+Added Net: Name=D0
+Added Pin To Net: NetName=D1 Pin=J17-2
+Added Net: Name=D1
+Added Pin To Net: NetName=D2 Pin=J19-2
+Added Net: Name=D2
+Added Pin To Net: NetName=D3 Pin=J21-2
+Added Net: Name=D3
+Added Pin To Net: NetName=D4 Pin=J23-2
+Added Net: Name=D4
+Added Pin To Net: NetName=D5 Pin=J25-2
+Added Net: Name=D5
+Added Pin To Net: NetName=D6 Pin=J27-2
+Added Net: Name=D6
+Added Pin To Net: NetName=D7 Pin=J29-2
+Added Net: Name=D7
+Added Pin To Net: NetName=DAC Pin=J14-1
+Added Net: Name=DAC
+Added Pin To Net: NetName=ENV_GND Pin=J39-6
+Added Pin To Net: NetName=ENV_GND Pin=J42-1
+Added Net: Name=ENV_GND
+Added Pin To Net: NetName=ENV_RX Pin=J39-3
+Added Pin To Net: NetName=ENV_RX Pin=J41-1
+Added Net: Name=ENV_RX
+Added Pin To Net: NetName=ENV_TX Pin=J39-1
+Added Pin To Net: NetName=ENV_TX Pin=J40-1
+Added Net: Name=ENV_TX
+Added Pin To Net: NetName=GND Pin=C1-1
+Added Pin To Net: NetName=GND Pin=J1-4
+Added Pin To Net: NetName=GND Pin=J5-1
+Added Pin To Net: NetName=GND Pin=J10-1
+Added Pin To Net: NetName=GND Pin=J10-9
+Added Pin To Net: NetName=GND Pin=J31-2
+Added Pin To Net: NetName=GND Pin=J42-2
+Added Net: Name=GND
+Added Pin To Net: NetName=GPIO1 Pin=J10-12
+Added Net: Name=GPIO1
+Added Pin To Net: NetName=GPIO2 Pin=J10-14
+Added Net: Name=GPIO2
+Added Pin To Net: NetName=NetJ2_1 Pin=J2-1
+Added Pin To Net: NetName=NetJ2_1 Pin=U1-1
+Added Net: Name=NetJ2_1
+Added Pin To Net: NetName=NetJ3_2 Pin=J3-2
+Added Pin To Net: NetName=NetJ3_2 Pin=U1-19
+Added Net: Name=NetJ3_2
+Added Pin To Net: NetName=NetJ4_1 Pin=J4-1
+Added Pin To Net: NetName=NetJ4_1 Pin=U1-2
+Added Net: Name=NetJ4_1
+Added Pin To Net: NetName=NetJ5_2 Pin=J5-2
+Added Pin To Net: NetName=NetJ5_2 Pin=U1-20
+Added Net: Name=NetJ5_2
+Added Pin To Net: NetName=NetJ6_1 Pin=J6-1
+Added Pin To Net: NetName=NetJ6_1 Pin=U1-3
+Added Net: Name=NetJ6_1
+Added Pin To Net: NetName=NetJ7_2 Pin=J7-2
+Added Pin To Net: NetName=NetJ7_2 Pin=U1-21
+Added Net: Name=NetJ7_2
+Added Pin To Net: NetName=NetJ8_1 Pin=J8-1
+Added Pin To Net: NetName=NetJ8_1 Pin=U1-4
+Added Net: Name=NetJ8_1
+Added Pin To Net: NetName=NetJ9_2 Pin=J9-2
+Added Pin To Net: NetName=NetJ9_2 Pin=U1-22
+Added Net: Name=NetJ9_2
+Added Pin To Net: NetName=NetJ11_1 Pin=J11-1
+Added Pin To Net: NetName=NetJ11_1 Pin=U1-5
+Added Net: Name=NetJ11_1
+Added Pin To Net: NetName=NetJ12_2 Pin=J12-2
+Added Pin To Net: NetName=NetJ12_2 Pin=U1-23
+Added Net: Name=NetJ12_2
+Added Pin To Net: NetName=NetJ13_1 Pin=J13-1
+Added Pin To Net: NetName=NetJ13_1 Pin=U1-6
+Added Net: Name=NetJ13_1
+Added Pin To Net: NetName=NetJ14_2 Pin=J14-2
+Added Pin To Net: NetName=NetJ14_2 Pin=U1-24
+Added Net: Name=NetJ14_2
+Added Pin To Net: NetName=NetJ15_1 Pin=J15-1
+Added Pin To Net: NetName=NetJ15_1 Pin=U1-7
+Added Net: Name=NetJ15_1
+Added Pin To Net: NetName=NetJ16_2 Pin=J16-2
+Added Pin To Net: NetName=NetJ16_2 Pin=U1-25
+Added Net: Name=NetJ16_2
+Added Pin To Net: NetName=NetJ17_1 Pin=J17-1
+Added Pin To Net: NetName=NetJ17_1 Pin=U1-8
+Added Net: Name=NetJ17_1
+Added Pin To Net: NetName=NetJ18_2 Pin=J18-2
+Added Pin To Net: NetName=NetJ18_2 Pin=U1-26
+Added Net: Name=NetJ18_2
+Added Pin To Net: NetName=NetJ19_1 Pin=J19-1
+Added Pin To Net: NetName=NetJ19_1 Pin=U1-9
+Added Net: Name=NetJ19_1
+Added Pin To Net: NetName=NetJ20_2 Pin=J20-2
+Added Pin To Net: NetName=NetJ20_2 Pin=U1-27
+Added Net: Name=NetJ20_2
+Added Pin To Net: NetName=NetJ21_1 Pin=J21-1
+Added Pin To Net: NetName=NetJ21_1 Pin=U1-10
+Added Net: Name=NetJ21_1
+Added Pin To Net: NetName=NetJ22_2 Pin=J22-2
+Added Pin To Net: NetName=NetJ22_2 Pin=U1-28
+Added Net: Name=NetJ22_2
+Added Pin To Net: NetName=NetJ23_1 Pin=J23-1
+Added Pin To Net: NetName=NetJ23_1 Pin=U1-11
+Added Net: Name=NetJ23_1
+Added Pin To Net: NetName=NetJ24_2 Pin=J24-2
+Added Pin To Net: NetName=NetJ24_2 Pin=U1-29
+Added Net: Name=NetJ24_2
+Added Pin To Net: NetName=NetJ25_1 Pin=J25-1
+Added Pin To Net: NetName=NetJ25_1 Pin=U1-12
+Added Net: Name=NetJ25_1
+Added Pin To Net: NetName=NetJ26_2 Pin=J26-2
+Added Pin To Net: NetName=NetJ26_2 Pin=U1-30
+Added Net: Name=NetJ26_2
+Added Pin To Net: NetName=NetJ27_1 Pin=J27-1
+Added Pin To Net: NetName=NetJ27_1 Pin=U1-13
+Added Net: Name=NetJ27_1
+Added Pin To Net: NetName=NetJ28_2 Pin=J28-2
+Added Pin To Net: NetName=NetJ28_2 Pin=U1-31
+Added Net: Name=NetJ28_2
+Added Pin To Net: NetName=NetJ29_1 Pin=J29-1
+Added Pin To Net: NetName=NetJ29_1 Pin=U1-14
+Added Net: Name=NetJ29_1
+Added Pin To Net: NetName=NetJ30_2 Pin=J30-2
+Added Pin To Net: NetName=NetJ30_2 Pin=U1-32
+Added Net: Name=NetJ30_2
+Added Pin To Net: NetName=NetJ31_1 Pin=J31-1
+Added Pin To Net: NetName=NetJ31_1 Pin=U1-15
+Added Net: Name=NetJ31_1
+Added Pin To Net: NetName=NetJ32_2 Pin=J32-2
+Added Pin To Net: NetName=NetJ32_2 Pin=U1-33
+Added Net: Name=NetJ32_2
+Added Pin To Net: NetName=NetJ33_1 Pin=J33-1
+Added Pin To Net: NetName=NetJ33_1 Pin=U1-16
+Added Net: Name=NetJ33_1
+Added Pin To Net: NetName=NetJ34_2 Pin=J34-2
+Added Pin To Net: NetName=NetJ34_2 Pin=U1-34
+Added Net: Name=NetJ34_2
+Added Pin To Net: NetName=NetJ35_1 Pin=J35-1
+Added Pin To Net: NetName=NetJ35_1 Pin=U1-17
+Added Net: Name=NetJ35_1
+Added Pin To Net: NetName=NetJ36_2 Pin=J36-2
+Added Pin To Net: NetName=NetJ36_2 Pin=U1-35
+Added Net: Name=NetJ36_2
+Added Pin To Net: NetName=NetJ37_1 Pin=J37-1
+Added Pin To Net: NetName=NetJ37_1 Pin=U1-18
+Added Net: Name=NetJ37_1
+Added Pin To Net: NetName=NetJ38_2 Pin=J38-2
+Added Pin To Net: NetName=NetJ38_2 Pin=U1-36
+Added Net: Name=NetJ38_2
+Added Pin To Net: NetName=P0 Pin=J10-5
+Added Net: Name=P0
+Added Pin To Net: NetName=P1 Pin=J10-6
+Added Net: Name=P1
+Added Pin To Net: NetName=P2 Pin=J10-8
+Added Net: Name=P2
+Added Pin To Net: NetName=P3 Pin=J10-10
+Added Net: Name=P3
+Added Pin To Net: NetName=RST Pin=J35-2
+Added Net: Name=RST
+Added Pin To Net: NetName=RX Pin=J1-2
+Added Pin To Net: NetName=RX Pin=J9-1
+Added Pin To Net: NetName=RX Pin=J10-2
+Added Pin To Net: NetName=RX Pin=J40-2
+Added Net: Name=RX
+Added Pin To Net: NetName=TX Pin=J1-3
+Added Pin To Net: NetName=TX Pin=J7-1
+Added Pin To Net: NetName=TX Pin=J10-4
+Added Pin To Net: NetName=TX Pin=J41-2
+Added Net: Name=TX
+Added Pin To Net: NetName=VBAT Pin=J33-2
+Added Net: Name=VBAT
+Added Pin To Net: NetName=VCC_TARGET_P5V0 Pin=J1-1
+Added Pin To Net: NetName=VCC_TARGET_P5V0 Pin=J3-1
+Added Net: Name=VCC_TARGET_P5V0
+Added Pin To Net: NetName=WKP Pin=J12-1
+Added Net: Name=WKP
+Added Class: Name=U_EXT_MicroSD
+Added Class: Name=WIRELESS - TOP
+Added Room: Name=U_EXT_MicroSD
+Added Room: Name=WIRELESS - TOP

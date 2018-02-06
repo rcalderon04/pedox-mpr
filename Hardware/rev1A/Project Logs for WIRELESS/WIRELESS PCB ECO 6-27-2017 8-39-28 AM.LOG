@@ -1,0 +1,53 @@
+Removed Pin From Net: NetName=ENV_RX Pin=J39-3
+Added Pin To Net: NetName=ENV_RX Pin=J39-2
+Added Member To Class: ClassName=U_EXT_MicroSD Member=Component C1 CAP 100nF 6.3V 0402(1005)
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component D1 MBRM130LT3G
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component HW1 00-96-UNC-PAN-250L
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component HW2 00-96-UNC-PAN-250L
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component HW3 00-96-UNC-PAN-250L
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component HW4 00-96-UNC-PAN-250L
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J1 B4B-ZR-SM4-TF
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J2 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J3 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J4 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J5 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J6 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J7 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J8 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J9 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J10 PBC07DAAN
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J11 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J12 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J13 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J14 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J15 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J16 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J17 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J18 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J19 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J20 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J21 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J22 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J23 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J24 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J25 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J26 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J27 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J28 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J29 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J30 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J31 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J32 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J33 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J34 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J35 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J36 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J37 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J38 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J39 A-2014-1-4-N-T-R
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J40 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J41 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component J42 SMD-STRAP_CLOSED
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component P1 Header 2
+Added Member To Class: ClassName=U_EXT_MicroSD Member=Component R1 100K 1% 0402(1005)
+Added Member To Class: ClassName=WIRELESS - TOP Member=Component U1 Particle Electron

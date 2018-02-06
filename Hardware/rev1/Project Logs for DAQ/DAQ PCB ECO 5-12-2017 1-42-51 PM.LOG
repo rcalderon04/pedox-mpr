@@ -1,0 +1,22 @@
+Add component (AddParameter): Name = "AN"; Value = "A08-1416"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Added Component: Designator=J33(AP9-00078)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A08-1416"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AN"; Value = "A08-1416"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Added Component: Designator=J35(AP9-00078)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "AN"; Value = "A08-1416"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartGroup"; Value = "Mechanical devices,PCB implemented components"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetJ33_1 Pin=J33-1
+Added Pin To Net: NetName=VIN Pin=J33-2
+Added Pin To Net: NetName=EN Pin=J35-1
+Added Pin To Net: NetName=NetJ35_2 Pin=J35-2
+Added Member To Class: ClassName=U_5V_NON_ISO_POL_PS Member=Component J33 Open Link
+Added Member To Class: ClassName=U_5V_NON_ISO_POL_PS Member=Component J35 Open Link

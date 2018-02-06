@@ -1,0 +1,7 @@
+DRC Rules Export File for PCB: C:\Users\rcalderon\Desktop\PedOx\PedOx\MediumPressureReservoir\Hardware\MPR\POWER DISTRIBUTION.PcbDoc
+RuleKind=MinimumAnnularRing|RuleName=MinimumAnnularRing~Sunstone Circuits|Scope=Board|Minimum=7.00
+RuleKind=ShortCircuit|RuleName=ShortCircuit~Sunstone Circuits|Scope=Board|Allowed=0
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion~Sunstone Circuits|Scope=Board|Minimum=3.00
+RuleKind=Width|RuleName=Width~Sunstone Circuits|Scope=Board|Minimum=6.00
+RuleKind=Clearance|RuleName=Clearance~Sunstone Circuits|Scope=Board|Minimum=6.00
+RuleKind=Clearance|RuleName=Schematic Clearance Constraint_12|Scope=Board|Minimum=161.42

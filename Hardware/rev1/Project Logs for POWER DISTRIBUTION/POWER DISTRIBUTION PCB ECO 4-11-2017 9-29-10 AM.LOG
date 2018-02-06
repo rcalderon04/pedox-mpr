@@ -1,0 +1,296 @@
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MS-012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=DRV103&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.ti.com/litv/pdf/mpds092e"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SBVS029A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "High Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(mA)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(Max)(mA)"; Value = "0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Side"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current(Min)(A)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "8-Pin PowerPAD(TM) Plastic Small Outline, Body 4.9 x 3.9 mm, Pitch 1.27 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DDA0008D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "4202561/F, 12/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "DRV103H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "rDS(on)(Ohms)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Voltage(Max)(V)"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switching Frequency (Single-Ended)(kHz)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thermal Shutdown"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Max)(V)"; Value = "32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Min)(V)"; Value = "8"; VariantName = "[No Variations]"
+Added Component: Designator=U20_U_DRV1033(DDA0008D_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MS-012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=DRV103&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.ti.com/litv/pdf/mpds092e"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SBVS029A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "High Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(mA)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(Max)(mA)"; Value = "0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Side"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current(Min)(A)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "8-Pin PowerPAD(TM) Plastic Small Outline, Body 4.9 x 3.9 mm, Pitch 1.27 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DDA0008D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "4202561/F, 12/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "DRV103H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "rDS(on)(Ohms)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Voltage(Max)(V)"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switching Frequency (Single-Ended)(kHz)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thermal Shutdown"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Max)(V)"; Value = "32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Min)(V)"; Value = "8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MS-012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=DRV103&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.ti.com/litv/pdf/mpds092e"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SBVS029A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "High Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(mA)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(Max)(mA)"; Value = "0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Side"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current(Min)(A)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "8-Pin PowerPAD(TM) Plastic Small Outline, Body 4.9 x 3.9 mm, Pitch 1.27 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DDA0008D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "4202561/F, 12/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "DRV103H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "rDS(on)(Ohms)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Voltage(Max)(V)"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switching Frequency (Single-Ended)(kHz)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thermal Shutdown"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Max)(V)"; Value = "32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Min)(V)"; Value = "8"; VariantName = "[No Variations]"
+Added Component: Designator=U20_U_DRV1034(DDA0008D_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MS-012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=DRV103&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.ti.com/litv/pdf/mpds092e"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SBVS029A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "High Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(mA)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(Max)(mA)"; Value = "0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Side"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current(Min)(A)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "8-Pin PowerPAD(TM) Plastic Small Outline, Body 4.9 x 3.9 mm, Pitch 1.27 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DDA0008D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "4202561/F, 12/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "DRV103H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "rDS(on)(Ohms)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Voltage(Max)(V)"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switching Frequency (Single-Ended)(kHz)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thermal Shutdown"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Max)(V)"; Value = "32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Min)(V)"; Value = "8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MS-012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=DRV103&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.ti.com/litv/pdf/mpds092e"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SBVS029A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "High Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(mA)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(Max)(mA)"; Value = "0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Side"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current(Min)(A)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "8-Pin PowerPAD(TM) Plastic Small Outline, Body 4.9 x 3.9 mm, Pitch 1.27 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DDA0008D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "4202561/F, 12/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "DRV103H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "rDS(on)(Ohms)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Voltage(Max)(V)"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switching Frequency (Single-Ended)(kHz)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thermal Shutdown"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Max)(V)"; Value = "32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Min)(V)"; Value = "8"; VariantName = "[No Variations]"
+Added Component: Designator=U20_U_DRV1035(DDA0008D_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MS-012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=DRV103&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.ti.com/litv/pdf/mpds092e"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SBVS029A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "High Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(mA)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(Max)(mA)"; Value = "0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Side"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current(Min)(A)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "8-Pin PowerPAD(TM) Plastic Small Outline, Body 4.9 x 3.9 mm, Pitch 1.27 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DDA0008D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "4202561/F, 12/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "DRV103H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "rDS(on)(Ohms)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Voltage(Max)(V)"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switching Frequency (Single-Ended)(kHz)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thermal Shutdown"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Max)(V)"; Value = "32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Min)(V)"; Value = "8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MS-012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=DRV103&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.ti.com/litv/pdf/mpds092e"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SBVS029A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "High Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(mA)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(Max)(mA)"; Value = "0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Side"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current(Min)(A)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "8-Pin PowerPAD(TM) Plastic Small Outline, Body 4.9 x 3.9 mm, Pitch 1.27 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DDA0008D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "4202561/F, 12/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "DRV103H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "rDS(on)(Ohms)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Voltage(Max)(V)"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switching Frequency (Single-Ended)(kHz)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thermal Shutdown"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Max)(V)"; Value = "32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Min)(V)"; Value = "8"; VariantName = "[No Variations]"
+Added Component: Designator=U20_U_DRV1036(DDA0008D_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MS-012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=DRV103&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.ti.com/litv/pdf/mpds092e"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SBVS029A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "High Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(mA)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(Max)(mA)"; Value = "0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Side"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current(Min)(A)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "8-Pin PowerPAD(TM) Plastic Small Outline, Body 4.9 x 3.9 mm, Pitch 1.27 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DDA0008D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "4202561/F, 12/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "DRV103H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "rDS(on)(Ohms)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Voltage(Max)(V)"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switching Frequency (Single-Ended)(kHz)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thermal Shutdown"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Max)(V)"; Value = "32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Min)(V)"; Value = "8"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetR61_U_DRV1033_1 Pin=U20_U_DRV1033-1
+Added Pin To Net: NetName=NetC23_U_DRV1033_1 Pin=U20_U_DRV1033-2
+Added Pin To Net: NetName=NetR60_U_DRV1033_1 Pin=U20_U_DRV1033-3
+Added Pin To Net: NetName=GND_PWR Pin=U20_U_DRV1033-4
+Added Pin To Net: NetName=NetD5_U_DRV1033_2 Pin=U20_U_DRV1033-5
+Added Pin To Net: NetName=VCC_12V Pin=U20_U_DRV1033-6
+Added Pin To Net: NetName=NetU20_U_DRV1033_7 Pin=U20_U_DRV1033-7
+Added Pin To Net: NetName=NetJ39_1 Pin=U20_U_DRV1033-8
+Added Pin To Net: NetName=GND_PWR Pin=U20_U_DRV1033-9
+Added Pin To Net: NetName=NetR61_U_DRV1034_1 Pin=U20_U_DRV1034-1
+Added Pin To Net: NetName=NetC23_U_DRV1034_1 Pin=U20_U_DRV1034-2
+Added Pin To Net: NetName=NetR60_U_DRV1034_1 Pin=U20_U_DRV1034-3
+Added Pin To Net: NetName=GND_PWR Pin=U20_U_DRV1034-4
+Added Pin To Net: NetName=NetD5_U_DRV1034_2 Pin=U20_U_DRV1034-5
+Added Pin To Net: NetName=VCC_12V Pin=U20_U_DRV1034-6
+Added Pin To Net: NetName=NetU20_U_DRV1034_7 Pin=U20_U_DRV1034-7
+Added Pin To Net: NetName=NetJ38_1 Pin=U20_U_DRV1034-8
+Added Pin To Net: NetName=GND_PWR Pin=U20_U_DRV1034-9
+Added Pin To Net: NetName=NetR61_U_DRV1035_1 Pin=U20_U_DRV1035-1
+Added Pin To Net: NetName=NetC23_U_DRV1035_1 Pin=U20_U_DRV1035-2
+Added Pin To Net: NetName=NetR60_U_DRV1035_1 Pin=U20_U_DRV1035-3
+Added Pin To Net: NetName=GND_PWR Pin=U20_U_DRV1035-4
+Added Pin To Net: NetName=NetD5_U_DRV1035_2 Pin=U20_U_DRV1035-5
+Added Pin To Net: NetName=VCC_12V Pin=U20_U_DRV1035-6
+Added Pin To Net: NetName=NetU20_U_DRV1035_7 Pin=U20_U_DRV1035-7
+Added Pin To Net: NetName=NetJ37_1 Pin=U20_U_DRV1035-8
+Added Pin To Net: NetName=GND_PWR Pin=U20_U_DRV1035-9
+Added Pin To Net: NetName=NetR61_U_DRV1036_1 Pin=U20_U_DRV1036-1
+Added Pin To Net: NetName=NetC23_U_DRV1036_1 Pin=U20_U_DRV1036-2
+Added Pin To Net: NetName=NetR60_U_DRV1036_1 Pin=U20_U_DRV1036-3
+Added Pin To Net: NetName=GND_PWR Pin=U20_U_DRV1036-4
+Added Pin To Net: NetName=NetD5_U_DRV1036_2 Pin=U20_U_DRV1036-5
+Added Pin To Net: NetName=VCC_12V Pin=U20_U_DRV1036-6
+Added Pin To Net: NetName=NetU20_U_DRV1036_7 Pin=U20_U_DRV1036-7
+Added Pin To Net: NetName=NetJ36_1 Pin=U20_U_DRV1036-8
+Added Pin To Net: NetName=GND_PWR Pin=U20_U_DRV1036-9
+Added Member To Class: ClassName=U_DRV1033 Member=Component U20_U_DRV1033 (U20) DRV103H
+Added Member To Class: ClassName=U_DRV1034 Member=Component U20_U_DRV1034 (U20) DRV103H
+Added Member To Class: ClassName=U_DRV1035 Member=Component U20_U_DRV1035 (U20) DRV103H
+Added Member To Class: ClassName=U_DRV1036 Member=Component U20_U_DRV1036 (U20) DRV103H
+Added Rule: Name=Schematic Clearance Constraint_1
+Added Rule: Name=Schematic Clearance Constraint_2
+Added Rule: Name=Schematic Clearance Constraint_3
+Added Rule: Name=Schematic Clearance Constraint_4
+Added Rule: Name=Schematic Clearance Constraint_5
+Added Rule: Name=Schematic Clearance Constraint_6
+Added Rule: Name=Schematic Clearance Constraint_7
+Added Rule: Name=Schematic Clearance Constraint_8
+Added Rule: Name=Schematic Clearance Constraint_9
+Added Rule: Name=Schematic Clearance Constraint_10
+Added Rule: Name=Schematic Polygon Connect Style
+Added Rule: Name=Schematic Polygon Connect Style_1
+Added Rule: Name=Schematic Polygon Connect Style_2
+Added Rule: Name=Schematic Polygon Connect Style_4
+Added Rule: Name=Schematic Polygon Connect Style_5
+Added Rule: Name=Schematic Polygon Connect Style_6
+Added Rule: Name=Schematic Polygon Connect Style_7
+Added Rule: Name=Schematic Polygon Connect Style_8
+Added Rule: Name=Schematic Polygon Connect Style_9
+Added Rule: Name=Schematic Polygon Connect Style_10
+Added Rule: Name=Schematic Power Plane Clearance_1
+Added Rule: Name=Schematic Power Plane Clearance_2
+Added Rule: Name=Schematic Power Plane Clearance_3
+Added Rule: Name=Schematic Power Plane Clearance_4
+Added Rule: Name=Schematic Power Plane Clearance_5
+Added Rule: Name=Schematic Power Plane Clearance_6
+Added Rule: Name=Schematic Power Plane Clearance_7
+Added Rule: Name=Schematic Power Plane Clearance_8
+Added Rule: Name=Schematic Power Plane Clearance_9
+Added Rule: Name=Schematic Power Plane Clearance_10
+Added Rule: Name=Schematic Power Plane Connect Style
+Added Rule: Name=Schematic Power Plane Connect Style_1
+Added Rule: Name=Schematic Power Plane Connect Style_3
+Added Rule: Name=Schematic Power Plane Connect Style_4
+Added Rule: Name=Schematic Power Plane Connect Style_5
+Added Rule: Name=Schematic Power Plane Connect Style_6
+Added Rule: Name=Schematic Power Plane Connect Style_7
+Added Rule: Name=Schematic Power Plane Connect Style_8
+Added Rule: Name=Schematic Power Plane Connect Style_9
+Added Rule: Name=Schematic Power Plane Connect Style_10

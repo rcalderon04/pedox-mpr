@@ -1,0 +1,11 @@
+Change Component Footprint: Designator=R3 Old Footprint=RESC0603(1608)_N New Footprint=RESC0603(1608)_M
+Change Component Footprint: Designator=R5 Old Footprint=RESC0603(1608)_N New Footprint=RESC0603(1608)_M
+Change Component Footprint: Designator=R7 Old Footprint=RESC0603(1608)_N New Footprint=RESC0603(1608)_M
+Change Component Footprint: Designator=R9 Old Footprint=RESC0603(1608)_N New Footprint=RESC0603(1608)_M
+Change Component Footprint: Designator=R11 Old Footprint=RESC0603(1608)_N New Footprint=RESC0603(1608)_M
+Change Component Footprint: Designator=R13 Old Footprint=RESC0603(1608)_N New Footprint=RESC0603(1608)_M
+Change Component Footprint: Designator=R15 Old Footprint=RESC0603(1608)_N New Footprint=RESC0603(1608)_M
+Change Component Footprint: Designator=R17 Old Footprint=RESC0603(1608)_N New Footprint=RESC0603(1608)_M
+Added Room: Name=DAQ - TOP
+Added Room: Name=U_DAQ_POWER_PATH
+Added Room: Name=U_EXT_MicroSD

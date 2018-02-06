@@ -1,0 +1,10 @@
+Change Component Footprint: Designator=J5 Old Footprint=B6B SM4 Top Entry New Footprint=B6B SM4 Top Entry
+Change Component Footprint: Designator=J12 Old Footprint=B6B SM4 Top Entry New Footprint=B6B SM4 Top Entry
+Change Component Footprint: Designator=R30 Old Footprint=RESC0402(1005)_L New Footprint=RESC0402(1005)_M
+Added Pin To Net: NetName=NetC300_1 Pin=C300-1
+Added Pin To Net: NetName=NetC300_1 Pin=FB300-1
+Added Pin To Net: NetName=NetC300_1 Pin=J11-2
+Added Pin To Net: NetName=NetC300_1 Pin=J25-1
+Added Pin To Net: NetName=NetC300_1 Pin=R31-2
+Added Pin To Net: NetName=NetC300_1 Pin=U5-6
+Added Net: Name=NetC300_1

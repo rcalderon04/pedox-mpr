@@ -1,0 +1,35 @@
+# -*- coding: utf-8 -*-
+"""
+Created on Thu Jan  5 16:28:59 2017
+
+@author: rcalderon
+"""
+from urllib.parse import urlparse
+
+import os
+import psycopg2
+import datetime
+import re
+
+database_url = "postgres://pffhnojboyyawm:yQx0szHk4XSzLuka7huXQVBkGD@ec2-54-227-250-80.compute-1.amazonaws.com:5432/d48n88jfenehu6"
+
+urlparse.uses_netloc.append("postgres")
+url = urlparse.urlparse(os.environ["DATABASE_URL"])
+
+def get_PEDOX_data(time_str,MF,sensors,mod=1):
+    conn = psycopg2.connect(
+    database=url.path[1:],
+    user=url.username,
+    password=url.password,
+    host=url.hostname,
+    port=url.port
+    )
+    
+    
+def MFOX_to_dataframe_power(mfoxlist):
+    
+
+
+
+if __name__=='__main__':
+    

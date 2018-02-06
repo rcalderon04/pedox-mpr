@@ -1,0 +1,66 @@
+{
+    "content": [
+    ],
+    "coprocessor": [
+        "CLEAR(1, 1, 1)",
+        "cmd_dlstart();",
+        "CLEAR_COLOR_RGB(0,0,0);",
+        "CLEAR(1,1,1);",
+        "SAVE_CONTEXT();",
+        "COLOR_RGB(255,255,255);",
+        "cmd_text(70,33,28, 1536, \"Brightness\");",
+        "RESTORE_CONTEXT();",
+        "SAVE_CONTEXT();",
+        "COLOR_RGB(0,56,112);",
+        "cmd_fgcolor(0xffffff);",
+        "cmd_bgcolor(0x002040);",
+        "TAG(0)",
+        "CMD_TRACK(151, 19, 163, 29, 1)",
+        "CMD_SLIDER(154, 28, 153, 10, 0, 38, 100)",
+        "RESTORE_CONTEXT();",
+        "SAVE_CONTEXT();",
+        "COLOR_RGB(255,255,255);",
+        "cmd_fgcolor(0x003870);",
+        "cmd_bgcolor(0x002040);",
+        "TAG(0)",
+        "cmd_toggle(189,63,70,27,0,0,\"On�Off\");",
+        "RESTORE_CONTEXT();",
+        "SAVE_CONTEXT();",
+        "COLOR_RGB(255,255,255);",
+        "cmd_text(70,70,28, 1536, \"Show Details\");",
+        "RESTORE_CONTEXT();",
+        "SAVE_CONTEXT();",
+        "COLOR_RGB(255,255,255);",
+        "cmd_fgcolor(0x003870);",
+        "cmd_gradcolor(0xffffff);",
+        "TAG(0)",
+        "cmd_button(180,189, 128,45, 29,0, \"Set Clock\");",
+        "RESTORE_CONTEXT();",
+        "SAVE_CONTEXT();",
+        "COLOR_RGB(255,255,255);",
+        "cmd_fgcolor(0x003870);",
+        "cmd_gradcolor(0xffffff);",
+        "TAG(0)",
+        "cmd_button(18,189, 128,45, 29,0, \"BACK\");",
+        "RESTORE_CONTEXT();",
+        "SAVE_CONTEXT();",
+        "COLOR_RGB(255,255,255);",
+        "cmd_fgcolor(0x003870);",
+        "cmd_gradcolor(0xffffff);",
+        "TAG(0)",
+        "cmd_button(180,133, 128,45, 29,0, \"Calibrate\");",
+        "RESTORE_CONTEXT();",
+        "DISPLAY();",
+        "cmd_swap();"
+    ],
+    "displayList": [
+        ""
+    ],
+    "registers": {
+        "hSize": 320,
+        "macro": [
+            ""
+        ],
+        "vSize": 240
+    }
+}

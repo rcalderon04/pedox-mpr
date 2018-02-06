@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=3V3 Pin=J10-13
+Added Pin To Net: NetName=VCC_TARGET_P5V0 Pin=J10-11
+Added Room: Name=U_EXT_MicroSD
+Added Room: Name=WIRELESS - TOP

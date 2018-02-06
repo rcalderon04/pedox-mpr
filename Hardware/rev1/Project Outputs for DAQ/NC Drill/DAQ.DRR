@@ -1,0 +1,21 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: DAQ.PcbDoc   5/16/2017  3:39:14 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : DAQ.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      10mil (0.249mm)                                           Round             2         PTH        0.03inch (0.80mm)
+T2      16mil (0.406mm)                                           Round             233       PTH        39.98inch (1015.42mm)
+T3      26mil (0.65mm)                                            Round             10        PTH        0.61inch (15.40mm)
+T4      35mil (0.889mm)                                           Round             20        PTH        2.02inch (51.40mm)
+T5      39mil (1.001mm)                                           Round             20        PTH        5.54inch (140.75mm)
+T6      40mil (1.016mm)                                           Round             3         PTH        0.20inch (5.08mm)
+T7      45mil (1.143mm)                                           Round             14        PTH        1.30inch (33.02mm)
+T8      120mil (3.048mm)                                          Round             4         PTH        7.01inch (178.14mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              306
+
+Total Processing Time (hh:mm:ss) : 00:00:00

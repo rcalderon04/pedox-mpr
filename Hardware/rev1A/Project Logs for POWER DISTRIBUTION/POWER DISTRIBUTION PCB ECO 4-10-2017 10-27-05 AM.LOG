@@ -1,0 +1,70 @@
+Change Component Footprint: Designator=R48 Old Footprint=RESC0603(1608)_L New Footprint=RESC0603(1608)_M
+Change Component Footprint: Designator=R49 Old Footprint=RESC0603(1608)_L New Footprint=RESC0603(1608)_M
+Change Component Footprint: Designator=R50 Old Footprint=RESC0603(1608)_L New Footprint=RESC0603(1608)_M
+Change Component Footprint: Designator=R51 Old Footprint=RESC0603(1608)_L New Footprint=RESC0603(1608)_M
+Change Component Footprint: Designator=R52 Old Footprint=RESC0603(1608)_L New Footprint=RESC0603(1608)_M
+Change Component Footprint: Designator=R53 Old Footprint=RESC0603(1608)_L New Footprint=RESC0603(1608)_M
+Change Component Footprint: Designator=R54 Old Footprint=RESC0603(1608)_L New Footprint=RESC0603(1608)_M
+Change Component Footprint: Designator=R55 Old Footprint=RESC0603(1608)_L New Footprint=RESC0603(1608)_M
+Change Component Footprint: Designator=R56 Old Footprint=RESC0603(1608)_L New Footprint=RESC0603(1608)_M
+Change Component Footprint: Designator=R57 Old Footprint=RESC0603(1608)_L New Footprint=RESC0603(1608)_M
+Change Component Footprint: Designator=R58 Old Footprint=RESC0603(1608)_L New Footprint=RESC0603(1608)_M
+Change Component Footprint: Designator=R59 Old Footprint=RESC0603(1608)_L New Footprint=RESC0603(1608)_M
+Change Component Footprint: Designator=R34 Old Footprint=RESC0603(1608)_L New Footprint=RESC0603(1608)_N
+Change Component Footprint: Designator=R35 Old Footprint=RESC0603(1608)_L New Footprint=RESC0603(1608)_N
+Change Component Footprint: Designator=R37 Old Footprint=RESC0603(1608)_L New Footprint=RESC0603(1608)_N
+Change Component Footprint: Designator=R39 Old Footprint=RESC0603(1608)_L New Footprint=RESC0603(1608)_N
+Added Member To Class: ClassName=U_Connectors Member=Component J26 5103309-5
+Added Member To Class: ClassName=Power Distribution - TOP Member=Component U12 F01P015S05L
+Added Rule: Name=Schematic Clearance Constraint_4
+Added Rule: Name=Schematic Clearance Constraint_5
+Added Rule: Name=Schematic Clearance Constraint_6
+Added Rule: Name=Schematic Clearance Constraint_7
+Added Rule: Name=Schematic Clearance Constraint_8
+Added Rule: Name=Schematic Clearance Constraint_9
+Added Rule: Name=Schematic Clearance Constraint_10
+Added Rule: Name=Schematic Clearance Constraint_11
+Added Rule: Name=Schematic Clearance Constraint_12
+Added Rule: Name=Schematic Clearance Constraint_13
+Added Rule: Name=Schematic Clearance Constraint_14
+Added Rule: Name=Schematic Clearance Constraint_15
+Added Rule: Name=Schematic Clearance Constraint_16
+Added Rule: Name=Schematic Polygon Connect Style_13
+Added Rule: Name=Schematic Polygon Connect Style_14
+Added Rule: Name=Schematic Polygon Connect Style_15
+Added Rule: Name=Schematic Polygon Connect Style_16
+Added Rule: Name=Schematic Polygon Connect Style_17
+Added Rule: Name=Schematic Polygon Connect Style_18
+Added Rule: Name=Schematic Polygon Connect Style_19
+Added Rule: Name=Schematic Polygon Connect Style_20
+Added Rule: Name=Schematic Polygon Connect Style_21
+Added Rule: Name=Schematic Polygon Connect Style_22
+Added Rule: Name=Schematic Polygon Connect Style_23
+Added Rule: Name=Schematic Polygon Connect Style_24
+Added Rule: Name=Schematic Polygon Connect Style_25
+Added Rule: Name=Schematic Power Plane Clearance_13
+Added Rule: Name=Schematic Power Plane Clearance_14
+Added Rule: Name=Schematic Power Plane Clearance_15
+Added Rule: Name=Schematic Power Plane Clearance_16
+Added Rule: Name=Schematic Power Plane Clearance_17
+Added Rule: Name=Schematic Power Plane Clearance_18
+Added Rule: Name=Schematic Power Plane Clearance_19
+Added Rule: Name=Schematic Power Plane Clearance_20
+Added Rule: Name=Schematic Power Plane Clearance_21
+Added Rule: Name=Schematic Power Plane Clearance_22
+Added Rule: Name=Schematic Power Plane Clearance_23
+Added Rule: Name=Schematic Power Plane Clearance_24
+Added Rule: Name=Schematic Power Plane Clearance_25
+Added Rule: Name=Schematic Power Plane Connect Style_13
+Added Rule: Name=Schematic Power Plane Connect Style_14
+Added Rule: Name=Schematic Power Plane Connect Style_15
+Added Rule: Name=Schematic Power Plane Connect Style_16
+Added Rule: Name=Schematic Power Plane Connect Style_17
+Added Rule: Name=Schematic Power Plane Connect Style_18
+Added Rule: Name=Schematic Power Plane Connect Style_19
+Added Rule: Name=Schematic Power Plane Connect Style_20
+Added Rule: Name=Schematic Power Plane Connect Style_21
+Added Rule: Name=Schematic Power Plane Connect Style_22
+Added Rule: Name=Schematic Power Plane Connect Style_23
+Added Rule: Name=Schematic Power Plane Connect Style_24
+Added Rule: Name=Schematic Power Plane Connect Style_25

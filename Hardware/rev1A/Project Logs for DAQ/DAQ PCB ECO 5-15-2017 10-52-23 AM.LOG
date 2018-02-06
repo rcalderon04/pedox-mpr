@@ -1,0 +1,11 @@
+Removed Pin From Net: NetName=VCC_DS_RTC Pin=P1-1
+Removed Pin From Net: NetName=VCC_TARGET_P5V0 Pin=P1-2
+Removed Pin From Net: NetName=AGND Pin=P1-3
+Removed Pin From Net: NetName=DGND Pin=P1-4
+Removed Pin From Net: NetName=EXT_S1_P0 Pin=P1-5
+Removed Pin From Net: NetName=EXT_S1_P1 Pin=P1-6
+Removed Pin From Net: NetName=EXT_S1_P2 Pin=P1-7
+Removed Pin From Net: NetName=EXT_S1_P3 Pin=P1-8
+Removed Pin From Net: NetName=EXT_PA12 Pin=P1-9
+Removed Pin From Net: NetName=EXT_PA13 Pin=P1-10
+Removed Member From Class: ClassName=U_DAQ_Connectors Member=P1

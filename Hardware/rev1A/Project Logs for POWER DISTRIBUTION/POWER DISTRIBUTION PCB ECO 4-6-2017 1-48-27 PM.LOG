@@ -1,0 +1,1249 @@
+Removed Member From Class: ClassName=U_Battery_Charger_bq24030 Member=C5
+Removed Member From Class: ClassName=U_Boost_12V Member=C9
+Removed Member From Class: ClassName=U_Boost_12V Member=C13
+Removed Member From Class: ClassName=U_AC Mains Detect Member=C25
+Removed Member From Class: ClassName=U_Battery_Charger_bq24030 Member=C25
+Removed Member From Class: ClassName=U_Battery_Charger_bq24030 Member=C27
+Removed Member From Class: ClassName=U_Connectors Member=J5
+Removed Member From Class: ClassName=U_Connectors Member=J6
+Removed Member From Class: ClassName=U_Connectors Member=J7
+Removed Member From Class: ClassName=U_Solenoid Interface Member=J32
+Removed Member From Class: ClassName=U_Solenoid Interface Member=J33
+Removed Member From Class: ClassName=U_Solenoid Interface Member=J34
+Removed Member From Class: ClassName=U_Solenoid Interface Member=J35
+Change Component Footprint: Designator=Q1 Old Footprint=DIOD-SOT23-3_A_V New Footprint=ONSC-SOT-23-3-318-08_V
+Change Component Footprint: Designator=Q2 Old Footprint=DIOD-SOT23-3_A_V New Footprint=ONSC-SOT-23-3-318-08_V
+Change Component Footprint: Designator=Q3 Old Footprint=DIOD-SOT23-3_A_V New Footprint=ONSC-SOT-23-3-318-08_V
+Change Component Footprint: Designator=Q4 Old Footprint=DIOD-SOT23-3_A_V New Footprint=ONSC-SOT-23-3-318-08_V
+Change Component Footprint: Designator=R33 Old Footprint=RESC0603(1608)_N New Footprint=RESC0603(1608)_L
+Change Component Footprint: Designator=R35 Old Footprint=RESC0603(1608)_N New Footprint=RESC0603(1608)_L
+Change Component Footprint: Designator=R51 Old Footprint=RESC0603(1608)_N New Footprint=RESC0603(1608)_L
+Change Component Footprint: Designator=R53 Old Footprint=RESC0603(1608)_N New Footprint=RESC0603(1608)_L
+Change Component Footprint: Designator=R57 Old Footprint=RESC0603(1608)_N New Footprint=RESC0603(1608)_L
+Change Component Footprint: Designator=R59 Old Footprint=RESC0603(1608)_N New Footprint=RESC0603(1608)_L
+Change Component Footprint: Designator=R54 Old Footprint=RESC0603(1608)_N New Footprint=RESC0805(2012)_M
+Change Component Footprint: Designator=R56 Old Footprint=RESC0603(1608)_N New Footprint=RESC0805(2012)_M
+Change Component Footprint: Designator=R60 Old Footprint=RESC0603(1608)_N New Footprint=RESC0805(2012)_M
+Change Component Footprint: Designator=R62 Old Footprint=RESC0603(1608)_N New Footprint=RESC0805(2012)_M
+Change Component Footprint: Designator=R55 Old Footprint=RESC0805(2012)_M New Footprint=RESC0603(1608)_L
+Change Component Footprint: Designator=R61 Old Footprint=RESC0805(2012)_M New Footprint=RESC0603(1608)_L
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "10 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1uF"; VariantName = "[No Variations]"
+Added Component: Designator=C33_U_DRV1031(CAPC0603(1608)100_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "10 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "10 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1uF"; VariantName = "[No Variations]"
+Added Component: Designator=C33_U_DRV1032(CAPC0603(1608)100_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "10 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "10 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1uF"; VariantName = "[No Variations]"
+Added Component: Designator=C33_U_DRV1033(CAPC0603(1608)100_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "10 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "10 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1uF"; VariantName = "[No Variations]"
+Added Component: Designator=C33_U_DRV1034(CAPC0603(1608)100_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "10 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "10 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1uF"; VariantName = "[No Variations]"
+Added Component: Designator=C33_U_DRV1035(CAPC0603(1608)100_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "10 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "10 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1uF"; VariantName = "[No Variations]"
+Added Component: Designator=C33_U_DRV1036(CAPC0603(1608)100_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "10 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "3216"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1.9 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "25 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C34_U_DRV1031(CAPC1206(3216)190_M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "3216"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1.9 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "25 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "3216"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1.9 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "25 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C34_U_DRV1032(CAPC1206(3216)190_M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "3216"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1.9 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "25 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "3216"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1.9 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "25 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C34_U_DRV1033(CAPC1206(3216)190_M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "3216"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1.9 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "25 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "3216"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1.9 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "25 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C34_U_DRV1034(CAPC1206(3216)190_M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "3216"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1.9 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "25 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "3216"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1.9 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "25 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C34_U_DRV1035(CAPC1206(3216)190_M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "3216"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1.9 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "25 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "3216"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1.9 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "25 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C34_U_DRV1036(CAPC1206(3216)190_M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "3216"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Thickness"; Value = "1.9 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage"; Value = "25 V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "499.00 Ohm"; VariantName = "[No Variations]"
+Added Component: Designator=R36(RESC0603(1608)_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "499.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2000.00 Ohm"; VariantName = "[No Variations]"
+Added Component: Designator=R37(RESC0603(1608)_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2000.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "499.00 Ohm"; VariantName = "[No Variations]"
+Added Component: Designator=R38(RESC0603(1608)_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "499.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2000.00 Ohm"; VariantName = "[No Variations]"
+Added Component: Designator=R39(RESC0603(1608)_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2000.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100000.00 Ohm"; VariantName = "[No Variations]"
+Added Component: Designator=R65_U_DRV1031(RESC0402(1005)_M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100000.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100000.00 Ohm"; VariantName = "[No Variations]"
+Added Component: Designator=R65_U_DRV1032(RESC0402(1005)_M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100000.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100000.00 Ohm"; VariantName = "[No Variations]"
+Added Component: Designator=R65_U_DRV1033(RESC0402(1005)_M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100000.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100000.00 Ohm"; VariantName = "[No Variations]"
+Added Component: Designator=R65_U_DRV1034(RESC0402(1005)_M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100000.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100000.00 Ohm"; VariantName = "[No Variations]"
+Added Component: Designator=R65_U_DRV1035(RESC0402(1005)_M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100000.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100000.00 Ohm"; VariantName = "[No Variations]"
+Added Component: Designator=R65_U_DRV1036(RESC0402(1005)_M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100000.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "60400.00 Ohm"; VariantName = "[No Variations]"
+Added Component: Designator=R66_U_DRV1031(RESC0402(1005)_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "60400.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "60400.00 Ohm"; VariantName = "[No Variations]"
+Added Component: Designator=R66_U_DRV1032(RESC0402(1005)_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "60400.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "60400.00 Ohm"; VariantName = "[No Variations]"
+Added Component: Designator=R66_U_DRV1033(RESC0402(1005)_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "60400.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "60400.00 Ohm"; VariantName = "[No Variations]"
+Added Component: Designator=R66_U_DRV1034(RESC0402(1005)_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "60400.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "60400.00 Ohm"; VariantName = "[No Variations]"
+Added Component: Designator=R66_U_DRV1035(RESC0402(1005)_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "60400.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "60400.00 Ohm"; VariantName = "[No Variations]"
+Added Component: Designator=R66_U_DRV1036(RESC0402(1005)_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.063 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "60400.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ambient Temperature Range"; Value = "-55 to 100 degC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Capacitance"; Value = "13 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Capacitance"; Value = "5.2 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Leakage Current"; Value = "5 nA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.vishay.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Forward Voltage"; Value = "1.25 V Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "IC / IF"; Value = "160% to 320%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "4-Pin SMD, Body 6.645 x 4.69 mm, Pitch 2.54 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "SFH6156-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "SFH6156-4T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Current"; Value = "0.01 uA Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VISO"; Value = "5300 VRMS"; VariantName = "[No Variations]"
+Added Component: Designator=U17(VISH-SFH6156-4_V)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Ambient Temperature Range"; Value = "-55 to 100 degC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Capacitance"; Value = "13 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Capacitance"; Value = "5.2 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Leakage Current"; Value = "5 nA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.vishay.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Forward Voltage"; Value = "1.25 V Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "IC / IF"; Value = "160% to 320%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "4-Pin SMD, Body 6.645 x 4.69 mm, Pitch 2.54 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "SFH6156-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "SFH6156-4T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Current"; Value = "0.01 uA Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VISO"; Value = "5300 VRMS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ambient Temperature Range"; Value = "-55 to 100 degC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Capacitance"; Value = "13 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Capacitance"; Value = "5.2 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Leakage Current"; Value = "5 nA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.vishay.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Forward Voltage"; Value = "1.25 V Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "IC / IF"; Value = "160% to 320%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "4-Pin SMD, Body 6.645 x 4.69 mm, Pitch 2.54 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "SFH6156-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "SFH6156-4T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Current"; Value = "0.01 uA Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VISO"; Value = "5300 VRMS"; VariantName = "[No Variations]"
+Added Component: Designator=U18(VISH-SFH6156-4_V)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Ambient Temperature Range"; Value = "-55 to 100 degC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Capacitance"; Value = "13 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Capacitance"; Value = "5.2 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Leakage Current"; Value = "5 nA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.vishay.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Forward Voltage"; Value = "1.25 V Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "IC / IF"; Value = "160% to 320%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "4-Pin SMD, Body 6.645 x 4.69 mm, Pitch 2.54 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "SFH6156-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "SFH6156-4T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Current"; Value = "0.01 uA Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VISO"; Value = "5300 VRMS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ambient Temperature Range"; Value = "-55 to 100 degC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Capacitance"; Value = "13 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Capacitance"; Value = "5.2 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Leakage Current"; Value = "5 nA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.vishay.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Forward Voltage"; Value = "1.25 V Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "IC / IF"; Value = "160% to 320%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "4-Pin SMD, Body 6.645 x 4.69 mm, Pitch 2.54 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "SFH6156-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "SFH6156-4T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Current"; Value = "0.01 uA Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VISO"; Value = "5300 VRMS"; VariantName = "[No Variations]"
+Added Component: Designator=U19(VISH-SFH6156-4_V)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Ambient Temperature Range"; Value = "-55 to 100 degC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Capacitance"; Value = "13 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Capacitance"; Value = "5.2 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Leakage Current"; Value = "5 nA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.vishay.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Forward Voltage"; Value = "1.25 V Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "IC / IF"; Value = "160% to 320%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "4-Pin SMD, Body 6.645 x 4.69 mm, Pitch 2.54 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "SFH6156-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "SFH6156-4T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Current"; Value = "0.01 uA Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VISO"; Value = "5300 VRMS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ambient Temperature Range"; Value = "-55 to 100 degC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Capacitance"; Value = "13 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Capacitance"; Value = "5.2 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Leakage Current"; Value = "5 nA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.vishay.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Forward Voltage"; Value = "1.25 V Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "IC / IF"; Value = "160% to 320%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "4-Pin SMD, Body 6.645 x 4.69 mm, Pitch 2.54 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "SFH6156-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "SFH6156-4T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Current"; Value = "0.01 uA Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VISO"; Value = "5300 VRMS"; VariantName = "[No Variations]"
+Added Component: Designator=U20(VISH-SFH6156-4_V)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Ambient Temperature Range"; Value = "-55 to 100 degC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Capacitance"; Value = "13 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Capacitance"; Value = "5.2 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Leakage Current"; Value = "5 nA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.vishay.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Forward Voltage"; Value = "1.25 V Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "IC / IF"; Value = "160% to 320%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "4-Pin SMD, Body 6.645 x 4.69 mm, Pitch 2.54 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "SFH6156-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "SFH6156-4T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Current"; Value = "0.01 uA Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VISO"; Value = "5300 VRMS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ambient Temperature Range"; Value = "-55 to 100 degC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Capacitance"; Value = "13 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Capacitance"; Value = "5.2 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Leakage Current"; Value = "5 nA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.vishay.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Forward Voltage"; Value = "1.25 V Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "IC / IF"; Value = "160% to 320%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "4-Pin SMD, Body 6.645 x 4.69 mm, Pitch 2.54 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "SFH6156-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "SFH6156-4T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Current"; Value = "0.01 uA Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VISO"; Value = "5300 VRMS"; VariantName = "[No Variations]"
+Added Component: Designator=U21(VISH-SFH6156-4_V)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Ambient Temperature Range"; Value = "-55 to 100 degC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Capacitance"; Value = "13 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Capacitance"; Value = "5.2 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Leakage Current"; Value = "5 nA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.vishay.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Forward Voltage"; Value = "1.25 V Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "IC / IF"; Value = "160% to 320%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "4-Pin SMD, Body 6.645 x 4.69 mm, Pitch 2.54 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "SFH6156-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "SFH6156-4T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Current"; Value = "0.01 uA Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VISO"; Value = "5300 VRMS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ambient Temperature Range"; Value = "-55 to 100 degC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Capacitance"; Value = "13 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Capacitance"; Value = "5.2 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Leakage Current"; Value = "5 nA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.vishay.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Forward Voltage"; Value = "1.25 V Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "IC / IF"; Value = "160% to 320%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "4-Pin SMD, Body 6.645 x 4.69 mm, Pitch 2.54 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "SFH6156-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "SFH6156-4T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Current"; Value = "0.01 uA Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VISO"; Value = "5300 VRMS"; VariantName = "[No Variations]"
+Added Component: Designator=U22(VISH-SFH6156-4_V)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Ambient Temperature Range"; Value = "-55 to 100 degC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Capacitance"; Value = "13 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Capacitance"; Value = "5.2 pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Collector Emitter Leakage Current"; Value = "5 nA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.vishay.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.vishay.com/docs/83671/sfh615a.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Forward Voltage"; Value = "1.25 V Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "IC / IF"; Value = "160% to 320%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "4-Pin SMD, Body 6.645 x 4.69 mm, Pitch 2.54 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "SFH6156-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "Rev. 2.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "SFH6156-4T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Current"; Value = "0.01 uA Typ."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VISO"; Value = "5300 VRMS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MS-012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=DRV103&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.ti.com/litv/pdf/mpds092e"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SBVS029A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "High Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(mA)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(Max)(mA)"; Value = "0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Side"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current(Min)(A)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "8-Pin PowerPAD(TM) Plastic Small Outline, Body 4.9 x 3.9 mm, Pitch 1.27 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DDA0008D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "4202561/F, 12/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "DRV103H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "rDS(on)(Ohms)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Voltage(Max)(V)"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switching Frequency (Single-Ended)(kHz)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thermal Shutdown"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Max)(V)"; Value = "32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Min)(V)"; Value = "8"; VariantName = "[No Variations]"
+Added Component: Designator=U24_U_DRV1031(DDA0008D_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MS-012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=DRV103&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.ti.com/litv/pdf/mpds092e"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SBVS029A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "High Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(mA)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(Max)(mA)"; Value = "0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Side"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current(Min)(A)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "8-Pin PowerPAD(TM) Plastic Small Outline, Body 4.9 x 3.9 mm, Pitch 1.27 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DDA0008D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "4202561/F, 12/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "DRV103H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "rDS(on)(Ohms)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Voltage(Max)(V)"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switching Frequency (Single-Ended)(kHz)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thermal Shutdown"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Max)(V)"; Value = "32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Min)(V)"; Value = "8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MS-012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=DRV103&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.ti.com/litv/pdf/mpds092e"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SBVS029A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "High Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(mA)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(Max)(mA)"; Value = "0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Side"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current(Min)(A)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "8-Pin PowerPAD(TM) Plastic Small Outline, Body 4.9 x 3.9 mm, Pitch 1.27 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DDA0008D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "4202561/F, 12/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "DRV103H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "rDS(on)(Ohms)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Voltage(Max)(V)"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switching Frequency (Single-Ended)(kHz)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thermal Shutdown"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Max)(V)"; Value = "32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Min)(V)"; Value = "8"; VariantName = "[No Variations]"
+Added Component: Designator=U24_U_DRV1032(DDA0008D_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MS-012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=DRV103&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.ti.com/litv/pdf/mpds092e"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SBVS029A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "High Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(mA)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(Max)(mA)"; Value = "0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Side"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current(Min)(A)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "8-Pin PowerPAD(TM) Plastic Small Outline, Body 4.9 x 3.9 mm, Pitch 1.27 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DDA0008D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "4202561/F, 12/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "DRV103H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "rDS(on)(Ohms)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Voltage(Max)(V)"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switching Frequency (Single-Ended)(kHz)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thermal Shutdown"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Max)(V)"; Value = "32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Min)(V)"; Value = "8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MS-012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=DRV103&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.ti.com/litv/pdf/mpds092e"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SBVS029A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "High Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(mA)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(Max)(mA)"; Value = "0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Side"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current(Min)(A)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "8-Pin PowerPAD(TM) Plastic Small Outline, Body 4.9 x 3.9 mm, Pitch 1.27 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DDA0008D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "4202561/F, 12/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "DRV103H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "rDS(on)(Ohms)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Voltage(Max)(V)"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switching Frequency (Single-Ended)(kHz)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thermal Shutdown"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Max)(V)"; Value = "32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Min)(V)"; Value = "8"; VariantName = "[No Variations]"
+Added Component: Designator=U24_U_DRV1033(DDA0008D_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MS-012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=DRV103&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.ti.com/litv/pdf/mpds092e"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SBVS029A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "High Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(mA)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(Max)(mA)"; Value = "0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Side"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current(Min)(A)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "8-Pin PowerPAD(TM) Plastic Small Outline, Body 4.9 x 3.9 mm, Pitch 1.27 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DDA0008D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "4202561/F, 12/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "DRV103H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "rDS(on)(Ohms)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Voltage(Max)(V)"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switching Frequency (Single-Ended)(kHz)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thermal Shutdown"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Max)(V)"; Value = "32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Min)(V)"; Value = "8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MS-012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=DRV103&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.ti.com/litv/pdf/mpds092e"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SBVS029A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "High Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(mA)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(Max)(mA)"; Value = "0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Side"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current(Min)(A)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "8-Pin PowerPAD(TM) Plastic Small Outline, Body 4.9 x 3.9 mm, Pitch 1.27 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DDA0008D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "4202561/F, 12/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "DRV103H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "rDS(on)(Ohms)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Voltage(Max)(V)"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switching Frequency (Single-Ended)(kHz)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thermal Shutdown"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Max)(V)"; Value = "32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Min)(V)"; Value = "8"; VariantName = "[No Variations]"
+Added Component: Designator=U24_U_DRV1034(DDA0008D_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MS-012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=DRV103&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.ti.com/litv/pdf/mpds092e"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SBVS029A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "High Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(mA)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(Max)(mA)"; Value = "0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Side"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current(Min)(A)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "8-Pin PowerPAD(TM) Plastic Small Outline, Body 4.9 x 3.9 mm, Pitch 1.27 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DDA0008D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "4202561/F, 12/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "DRV103H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "rDS(on)(Ohms)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Voltage(Max)(V)"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switching Frequency (Single-Ended)(kHz)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thermal Shutdown"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Max)(V)"; Value = "32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Min)(V)"; Value = "8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MS-012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=DRV103&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.ti.com/litv/pdf/mpds092e"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SBVS029A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "High Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(mA)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(Max)(mA)"; Value = "0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Side"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current(Min)(A)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "8-Pin PowerPAD(TM) Plastic Small Outline, Body 4.9 x 3.9 mm, Pitch 1.27 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DDA0008D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "4202561/F, 12/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "DRV103H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "rDS(on)(Ohms)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Voltage(Max)(V)"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switching Frequency (Single-Ended)(kHz)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thermal Shutdown"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Max)(V)"; Value = "32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Min)(V)"; Value = "8"; VariantName = "[No Variations]"
+Added Component: Designator=U24_U_DRV1035(DDA0008D_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MS-012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=DRV103&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.ti.com/litv/pdf/mpds092e"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SBVS029A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "High Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(mA)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(Max)(mA)"; Value = "0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Side"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current(Min)(A)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "8-Pin PowerPAD(TM) Plastic Small Outline, Body 4.9 x 3.9 mm, Pitch 1.27 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DDA0008D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "4202561/F, 12/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "DRV103H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "rDS(on)(Ohms)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Voltage(Max)(V)"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switching Frequency (Single-Ended)(kHz)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thermal Shutdown"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Max)(V)"; Value = "32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Min)(V)"; Value = "8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MS-012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=DRV103&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.ti.com/litv/pdf/mpds092e"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SBVS029A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "High Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(mA)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(Max)(mA)"; Value = "0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Side"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current(Min)(A)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "8-Pin PowerPAD(TM) Plastic Small Outline, Body 4.9 x 3.9 mm, Pitch 1.27 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DDA0008D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "4202561/F, 12/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "DRV103H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "rDS(on)(Ohms)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Voltage(Max)(V)"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switching Frequency (Single-Ended)(kHz)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thermal Shutdown"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Max)(V)"; Value = "32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Min)(V)"; Value = "8"; VariantName = "[No Variations]"
+Added Component: Designator=U24_U_DRV1036(DDA0008D_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MS-012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=DRV103&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.ti.com/litv/pdf/mpds092e"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SBVS029A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "High Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(mA)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Iq(Max)(mA)"; Value = "0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Side"; Value = "TRUE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current(Min)(A)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "8-Pin PowerPAD(TM) Plastic Small Outline, Body 4.9 x 3.9 mm, Pitch 1.27 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DDA0008D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "4202561/F, 12/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "DRV103H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "rDS(on)(Ohms)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Saturation Voltage(Max)(V)"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switching Frequency (Single-Ended)(kHz)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thermal Shutdown"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Max)(V)"; Value = "32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vs(Min)(V)"; Value = "8"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetC33_U_DRV1031_1 Pin=C33_U_DRV1031-1
+Added Pin To Net: NetName=GND_PWR Pin=C33_U_DRV1031-2
+Added Pin To Net: NetName=NetC33_U_DRV1032_1 Pin=C33_U_DRV1032-1
+Added Pin To Net: NetName=GND_PWR Pin=C33_U_DRV1032-2
+Added Pin To Net: NetName=NetC33_U_DRV1033_1 Pin=C33_U_DRV1033-1
+Added Pin To Net: NetName=GND_PWR Pin=C33_U_DRV1033-2
+Added Pin To Net: NetName=NetC33_U_DRV1034_1 Pin=C33_U_DRV1034-1
+Added Pin To Net: NetName=GND_PWR Pin=C33_U_DRV1034-2
+Added Pin To Net: NetName=NetC33_U_DRV1035_1 Pin=C33_U_DRV1035-1
+Added Pin To Net: NetName=GND_PWR Pin=C33_U_DRV1035-2
+Added Pin To Net: NetName=NetC33_U_DRV1036_1 Pin=C33_U_DRV1036-1
+Added Pin To Net: NetName=GND_PWR Pin=C33_U_DRV1036-2
+Added Pin To Net: NetName=VCC_12V Pin=C34_U_DRV1031-1
+Added Pin To Net: NetName=GND_PWR Pin=C34_U_DRV1031-2
+Added Pin To Net: NetName=VCC_12V Pin=C34_U_DRV1032-1
+Added Pin To Net: NetName=GND_PWR Pin=C34_U_DRV1032-2
+Added Pin To Net: NetName=VCC_12V Pin=C34_U_DRV1033-1
+Added Pin To Net: NetName=GND_PWR Pin=C34_U_DRV1033-2
+Added Pin To Net: NetName=VCC_12V Pin=C34_U_DRV1034-1
+Added Pin To Net: NetName=GND_PWR Pin=C34_U_DRV1034-2
+Added Pin To Net: NetName=VCC_12V Pin=C34_U_DRV1035-1
+Added Pin To Net: NetName=GND_PWR Pin=C34_U_DRV1035-2
+Added Pin To Net: NetName=VCC_12V Pin=C34_U_DRV1036-1
+Added Pin To Net: NetName=GND_PWR Pin=C34_U_DRV1036-2
+Added Pin To Net: NetName=VCC Pin=R36-2
+Added Pin To Net: NetName=S\S\R\_\C\H\3\ Pin=R37-1
+Added Pin To Net: NetName=NetQ3_1 Pin=R37-2
+Added Pin To Net: NetName=VCC Pin=R38-2
+Added Pin To Net: NetName=S\S\R\_\C\H\1\ Pin=R39-1
+Added Pin To Net: NetName=NetQ4_1 Pin=R39-2
+Added Pin To Net: NetName=NetR65_U_DRV1031_1 Pin=R65_U_DRV1031-1
+Added Pin To Net: NetName=GND_PWR Pin=R65_U_DRV1031-2
+Added Pin To Net: NetName=NetR65_U_DRV1032_1 Pin=R65_U_DRV1032-1
+Added Pin To Net: NetName=GND_PWR Pin=R65_U_DRV1032-2
+Added Pin To Net: NetName=NetR65_U_DRV1033_1 Pin=R65_U_DRV1033-1
+Added Pin To Net: NetName=GND_PWR Pin=R65_U_DRV1033-2
+Added Pin To Net: NetName=NetR65_U_DRV1034_1 Pin=R65_U_DRV1034-1
+Added Pin To Net: NetName=GND_PWR Pin=R65_U_DRV1034-2
+Added Pin To Net: NetName=NetR65_U_DRV1035_1 Pin=R65_U_DRV1035-1
+Added Pin To Net: NetName=GND_PWR Pin=R65_U_DRV1035-2
+Added Pin To Net: NetName=NetR65_U_DRV1036_1 Pin=R65_U_DRV1036-1
+Added Pin To Net: NetName=GND_PWR Pin=R65_U_DRV1036-2
+Added Pin To Net: NetName=NetR66_U_DRV1031_1 Pin=R66_U_DRV1031-1
+Added Pin To Net: NetName=GND_PWR Pin=R66_U_DRV1031-2
+Added Pin To Net: NetName=NetR66_U_DRV1032_1 Pin=R66_U_DRV1032-1
+Added Pin To Net: NetName=GND_PWR Pin=R66_U_DRV1032-2
+Added Pin To Net: NetName=NetR66_U_DRV1033_1 Pin=R66_U_DRV1033-1
+Added Pin To Net: NetName=GND_PWR Pin=R66_U_DRV1033-2
+Added Pin To Net: NetName=NetR66_U_DRV1034_1 Pin=R66_U_DRV1034-1
+Added Pin To Net: NetName=GND_PWR Pin=R66_U_DRV1034-2
+Added Pin To Net: NetName=NetR66_U_DRV1035_1 Pin=R66_U_DRV1035-1
+Added Pin To Net: NetName=GND_PWR Pin=R66_U_DRV1035-2
+Added Pin To Net: NetName=NetR66_U_DRV1036_1 Pin=R66_U_DRV1036-1
+Added Pin To Net: NetName=GND_PWR Pin=R66_U_DRV1036-2
+Added Pin To Net: NetName=NetR51_2 Pin=U17-1
+Added Pin To Net: NetName=GND Pin=U17-2
+Added Pin To Net: NetName=NetJ36_1 Pin=U17-3
+Added Pin To Net: NetName=VCC_DRV_EN Pin=U17-4
+Added Pin To Net: NetName=NetR53_2 Pin=U18-1
+Added Pin To Net: NetName=GND Pin=U18-2
+Added Pin To Net: NetName=NetJ37_1 Pin=U18-3
+Added Pin To Net: NetName=VCC_DRV_EN Pin=U18-4
+Added Pin To Net: NetName=NetR55_2 Pin=U19-1
+Added Pin To Net: NetName=GND Pin=U19-2
+Added Pin To Net: NetName=NetJ38_1 Pin=U19-3
+Added Pin To Net: NetName=VCC_DRV_EN Pin=U19-4
+Added Pin To Net: NetName=NetR57_2 Pin=U20-1
+Added Pin To Net: NetName=GND Pin=U20-2
+Added Pin To Net: NetName=NetJ39_1 Pin=U20-3
+Added Pin To Net: NetName=VCC_DRV_EN Pin=U20-4
+Added Pin To Net: NetName=NetR59_2 Pin=U21-1
+Added Pin To Net: NetName=GND Pin=U21-2
+Added Pin To Net: NetName=NetJ40_1 Pin=U21-3
+Added Pin To Net: NetName=VCC_DRV_EN Pin=U21-4
+Added Pin To Net: NetName=NetR61_2 Pin=U22-1
+Added Pin To Net: NetName=GND Pin=U22-2
+Added Pin To Net: NetName=NetJ41_1 Pin=U22-3
+Added Pin To Net: NetName=VCC_DRV_EN Pin=U22-4
+Added Pin To Net: NetName=NetR66_U_DRV1031_1 Pin=U24_U_DRV1031-1
+Added Pin To Net: NetName=NetC33_U_DRV1031_1 Pin=U24_U_DRV1031-2
+Added Pin To Net: NetName=NetR65_U_DRV1031_1 Pin=U24_U_DRV1031-3
+Added Pin To Net: NetName=GND_PWR Pin=U24_U_DRV1031-4
+Added Pin To Net: NetName=NetD6_U_DRV1031_2 Pin=U24_U_DRV1031-5
+Added Pin To Net: NetName=VCC_12V Pin=U24_U_DRV1031-6
+Added Pin To Net: NetName=NetU24_U_DRV1031_7 Pin=U24_U_DRV1031-7
+Added Pin To Net: NetName=NetJ41_1 Pin=U24_U_DRV1031-8
+Added Pin To Net: NetName=GND_PWR Pin=U24_U_DRV1031-9
+Added Pin To Net: NetName=NetR66_U_DRV1032_1 Pin=U24_U_DRV1032-1
+Added Pin To Net: NetName=NetC33_U_DRV1032_1 Pin=U24_U_DRV1032-2
+Added Pin To Net: NetName=NetR65_U_DRV1032_1 Pin=U24_U_DRV1032-3
+Added Pin To Net: NetName=GND_PWR Pin=U24_U_DRV1032-4
+Added Pin To Net: NetName=NetD6_U_DRV1032_2 Pin=U24_U_DRV1032-5
+Added Pin To Net: NetName=VCC_12V Pin=U24_U_DRV1032-6
+Added Pin To Net: NetName=NetU24_U_DRV1032_7 Pin=U24_U_DRV1032-7
+Added Pin To Net: NetName=NetJ40_1 Pin=U24_U_DRV1032-8
+Added Pin To Net: NetName=GND_PWR Pin=U24_U_DRV1032-9
+Added Pin To Net: NetName=NetR66_U_DRV1033_1 Pin=U24_U_DRV1033-1
+Added Pin To Net: NetName=NetC33_U_DRV1033_1 Pin=U24_U_DRV1033-2
+Added Pin To Net: NetName=NetR65_U_DRV1033_1 Pin=U24_U_DRV1033-3
+Added Pin To Net: NetName=GND_PWR Pin=U24_U_DRV1033-4
+Added Pin To Net: NetName=NetD6_U_DRV1033_2 Pin=U24_U_DRV1033-5
+Added Pin To Net: NetName=VCC_12V Pin=U24_U_DRV1033-6
+Added Pin To Net: NetName=NetU24_U_DRV1033_7 Pin=U24_U_DRV1033-7
+Added Pin To Net: NetName=NetJ39_1 Pin=U24_U_DRV1033-8
+Added Pin To Net: NetName=GND_PWR Pin=U24_U_DRV1033-9
+Added Pin To Net: NetName=NetR66_U_DRV1034_1 Pin=U24_U_DRV1034-1
+Added Pin To Net: NetName=NetC33_U_DRV1034_1 Pin=U24_U_DRV1034-2
+Added Pin To Net: NetName=NetR65_U_DRV1034_1 Pin=U24_U_DRV1034-3
+Added Pin To Net: NetName=GND_PWR Pin=U24_U_DRV1034-4
+Added Pin To Net: NetName=NetD6_U_DRV1034_2 Pin=U24_U_DRV1034-5
+Added Pin To Net: NetName=VCC_12V Pin=U24_U_DRV1034-6
+Added Pin To Net: NetName=NetU24_U_DRV1034_7 Pin=U24_U_DRV1034-7
+Added Pin To Net: NetName=NetJ38_1 Pin=U24_U_DRV1034-8
+Added Pin To Net: NetName=GND_PWR Pin=U24_U_DRV1034-9
+Added Pin To Net: NetName=NetR66_U_DRV1035_1 Pin=U24_U_DRV1035-1
+Added Pin To Net: NetName=NetC33_U_DRV1035_1 Pin=U24_U_DRV1035-2
+Added Pin To Net: NetName=NetR65_U_DRV1035_1 Pin=U24_U_DRV1035-3
+Added Pin To Net: NetName=GND_PWR Pin=U24_U_DRV1035-4
+Added Pin To Net: NetName=NetD6_U_DRV1035_2 Pin=U24_U_DRV1035-5
+Added Pin To Net: NetName=VCC_12V Pin=U24_U_DRV1035-6
+Added Pin To Net: NetName=NetU24_U_DRV1035_7 Pin=U24_U_DRV1035-7
+Added Pin To Net: NetName=NetJ37_1 Pin=U24_U_DRV1035-8
+Added Pin To Net: NetName=GND_PWR Pin=U24_U_DRV1035-9
+Added Pin To Net: NetName=NetR66_U_DRV1036_1 Pin=U24_U_DRV1036-1
+Added Pin To Net: NetName=NetC33_U_DRV1036_1 Pin=U24_U_DRV1036-2
+Added Pin To Net: NetName=NetR65_U_DRV1036_1 Pin=U24_U_DRV1036-3
+Added Pin To Net: NetName=GND_PWR Pin=U24_U_DRV1036-4
+Added Pin To Net: NetName=NetD6_U_DRV1036_2 Pin=U24_U_DRV1036-5
+Added Pin To Net: NetName=VCC_12V Pin=U24_U_DRV1036-6
+Added Pin To Net: NetName=NetU24_U_DRV1036_7 Pin=U24_U_DRV1036-7
+Added Pin To Net: NetName=NetJ36_1 Pin=U24_U_DRV1036-8
+Added Pin To Net: NetName=GND_PWR Pin=U24_U_DRV1036-9
+Added Member To Class: ClassName=U_AC Mains Detect Member=Component C4 CAP 4.7nF 10V 0402(1005)
+Added Member To Class: ClassName=U_Battery_Charger_bq24030 Member=Component C6 CAP 10uF 25V 0805(2012)
+Added Member To Class: ClassName=U_Battery_Charger_bq24030 Member=Component C7 CAP 100nF 25V 0805(2012)
+Added Member To Class: ClassName=U_Battery_Charger_bq24030 Member=Component C8 CAP 100nF 10V 0603(1608)
+Added Member To Class: ClassName=U_Boost_12V Member=Component C15 CAP 10uF 16V 0805(2012)
+Added Member To Class: ClassName=U_Boost_12V Member=Component C16 CAP 100nF 16V 0805(2012)
+Added Member To Class: ClassName=U_DRV1031 Member=Component C33_U_DRV1031 (C33) CAP 1uF 10V 0603(1608)
+Added Member To Class: ClassName=U_DRV1032 Member=Component C33_U_DRV1032 (C33) CAP 1uF 10V 0603(1608)
+Added Member To Class: ClassName=U_DRV1033 Member=Component C33_U_DRV1033 (C33) CAP 1uF 10V 0603(1608)
+Added Member To Class: ClassName=U_DRV1034 Member=Component C33_U_DRV1034 (C33) CAP 1uF 10V 0603(1608)
+Added Member To Class: ClassName=U_DRV1035 Member=Component C33_U_DRV1035 (C33) CAP 1uF 10V 0603(1608)
+Added Member To Class: ClassName=U_DRV1036 Member=Component C33_U_DRV1036 (C33) CAP 1uF 10V 0603(1608)
+Added Member To Class: ClassName=U_DRV1031 Member=Component C34_U_DRV1031 (C34) CAP 22uF 25V 1206(3216)
+Added Member To Class: ClassName=U_DRV1032 Member=Component C34_U_DRV1032 (C34) CAP 22uF 25V 1206(3216)
+Added Member To Class: ClassName=U_DRV1033 Member=Component C34_U_DRV1033 (C34) CAP 22uF 25V 1206(3216)
+Added Member To Class: ClassName=U_DRV1034 Member=Component C34_U_DRV1034 (C34) CAP 22uF 25V 1206(3216)
+Added Member To Class: ClassName=U_DRV1035 Member=Component C34_U_DRV1035 (C34) CAP 22uF 25V 1206(3216)
+Added Member To Class: ClassName=U_DRV1036 Member=Component C34_U_DRV1036 (C34) CAP 22uF 25V 1206(3216)
+Added Member To Class: ClassName=U_Connectors Member=Component J9 OSTTJ025153
+Added Member To Class: ClassName=U_Connectors Member=Component J10 OSTOQ025450
+Added Member To Class: ClassName=U_Connectors Member=Component J11 OSTTJ025153
+Added Member To Class: ClassName=U_Solenoid Interface Member=Component J36 Open Link
+Added Member To Class: ClassName=U_Solenoid Interface Member=Component J37 Open Link
+Added Member To Class: ClassName=U_Solenoid Interface Member=Component J38 Open Link
+Added Member To Class: ClassName=U_Solenoid Interface Member=Component J39 Open Link
+Added Member To Class: ClassName=U_Battery_Charger_bq24030 Member=Component R24 5K1 5% 0603(1608)
+Added Member To Class: ClassName=U_Battery_Charger_bq24030 Member=Component R26 60K4 1% 0805(2012)
+Added Member To Class: ClassName=U_Boost_12V Member=Component R28 86K6 1% 0402(1005)
+Added Member To Class: ClassName=U_Boost_12V Member=Component R29 715R 1% 0402(1005)
+Added Member To Class: ClassName=U_Boost_12V Member=Component R30 10K 1% 0402(1005)
+Added Member To Class: ClassName=U_Boost_12V Member=Component R31 60K4 1% 0402(1005)
+Added Member To Class: ClassName=U_Load Interface Member=Component R36 499R 1% 0603(1608)
+Added Member To Class: ClassName=U_Load Interface Member=Component R37 2K 1% 0603(1608)
+Added Member To Class: ClassName=U_Load Interface Member=Component R38 499R 1% 0603(1608)
+Added Member To Class: ClassName=U_Load Interface Member=Component R39 2K 1% 0603(1608)
+Added Member To Class: ClassName=Power Distribution - TOP Member=Component R47 100K 1% 0603(1608)
+Added Member To Class: ClassName=U_DRV1031 Member=Component R65_U_DRV1031 (R65) 100K 1% 0402(1005)
+Added Member To Class: ClassName=U_DRV1032 Member=Component R65_U_DRV1032 (R65) 100K 1% 0402(1005)
+Added Member To Class: ClassName=U_DRV1033 Member=Component R65_U_DRV1033 (R65) 100K 1% 0402(1005)
+Added Member To Class: ClassName=U_DRV1034 Member=Component R65_U_DRV1034 (R65) 100K 1% 0402(1005)
+Added Member To Class: ClassName=U_DRV1035 Member=Component R65_U_DRV1035 (R65) 100K 1% 0402(1005)
+Added Member To Class: ClassName=U_DRV1036 Member=Component R65_U_DRV1036 (R65) 100K 1% 0402(1005)
+Added Member To Class: ClassName=U_DRV1031 Member=Component R66_U_DRV1031 (R66) 60K4 1% 0402(1005)
+Added Member To Class: ClassName=U_DRV1032 Member=Component R66_U_DRV1032 (R66) 60K4 1% 0402(1005)
+Added Member To Class: ClassName=U_DRV1033 Member=Component R66_U_DRV1033 (R66) 60K4 1% 0402(1005)
+Added Member To Class: ClassName=U_DRV1034 Member=Component R66_U_DRV1034 (R66) 60K4 1% 0402(1005)
+Added Member To Class: ClassName=U_DRV1035 Member=Component R66_U_DRV1035 (R66) 60K4 1% 0402(1005)
+Added Member To Class: ClassName=U_DRV1036 Member=Component R66_U_DRV1036 (R66) 60K4 1% 0402(1005)
+Added Member To Class: ClassName=U_Solenoid Interface Member=Component U17 SFH6156-4T
+Added Member To Class: ClassName=U_Solenoid Interface Member=Component U18 SFH6156-4T
+Added Member To Class: ClassName=U_Solenoid Interface Member=Component U19 SFH6156-4T
+Added Member To Class: ClassName=U_Solenoid Interface Member=Component U20 SFH6156-4T
+Added Member To Class: ClassName=U_Solenoid Interface Member=Component U21 SFH6156-4T
+Added Member To Class: ClassName=U_Solenoid Interface Member=Component U22 SFH6156-4T
+Added Member To Class: ClassName=U_DRV1031 Member=Component U24_U_DRV1031 (U24) DRV103H
+Added Member To Class: ClassName=U_DRV1032 Member=Component U24_U_DRV1032 (U24) DRV103H
+Added Member To Class: ClassName=U_DRV1033 Member=Component U24_U_DRV1033 (U24) DRV103H
+Added Member To Class: ClassName=U_DRV1034 Member=Component U24_U_DRV1034 (U24) DRV103H
+Added Member To Class: ClassName=U_DRV1035 Member=Component U24_U_DRV1035 (U24) DRV103H
+Added Member To Class: ClassName=U_DRV1036 Member=Component U24_U_DRV1036 (U24) DRV103H

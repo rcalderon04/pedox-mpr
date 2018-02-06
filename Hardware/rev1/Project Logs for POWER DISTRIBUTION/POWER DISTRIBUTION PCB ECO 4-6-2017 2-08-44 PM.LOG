@@ -1,0 +1,117 @@
+Removed Pin From Net: NetName=NetJ36_2 Pin=R52-1
+Removed Pin From Net: NetName=NetDS10_1 Pin=R52-2
+Removed Pin From Net: NetName=NetJ37_2 Pin=R54-1
+Removed Pin From Net: NetName=NetDS11_1 Pin=R54-2
+Removed Pin From Net: NetName=NetJ38_2 Pin=R56-1
+Removed Pin From Net: NetName=NetDS12_1 Pin=R56-2
+Removed Pin From Net: NetName=NetJ39_2 Pin=R58-1
+Removed Pin From Net: NetName=NetDS13_1 Pin=R58-2
+Removed Pin From Net: NetName=NetJ40_2 Pin=R60-1
+Removed Pin From Net: NetName=NetDS14_1 Pin=R60-2
+Removed Pin From Net: NetName=NetJ41_2 Pin=R62-1
+Removed Pin From Net: NetName=NetDS15_1 Pin=R62-2
+Removed Member From Class: ClassName=U_Solenoid Interface Member=R58
+Removed Member From Class: ClassName=U_Solenoid Interface Member=R60
+Removed Member From Class: ClassName=U_Solenoid Interface Member=R62
+Change Component Footprint: Designator=R52 Old Footprint=RESC0805(2012)_M New Footprint=RESC0603(1608)_L
+Change Component Footprint: Designator=R54 Old Footprint=RESC0805(2012)_M New Footprint=RESC0603(1608)_L
+Change Component Footprint: Designator=R56 Old Footprint=RESC0805(2012)_M New Footprint=RESC0603(1608)_L
+Change Component Comment : Designator=R52 Old Comment=1K5 1% 0805(2012) New Comment=1K5 5% 0603(1608)
+Change Component Comment : Designator=R54 Old Comment=1K5 1% 0805(2012) New Comment=1K5 5% 0603(1608)
+Change Component Comment : Designator=R56 Old Comment=1K5 1% 0805(2012) New Comment=1K5 5% 0603(1608)
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "5 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1500.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "5 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1500.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "5 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1500.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "5 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1500.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "5 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1500.00 Ohm"; VariantName = "[No Variations]"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "5 %"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1500.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "5 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1500.00 Ohm"; VariantName = "[No Variations]"
+Added Component: Designator=R48(RESC0603(1608)_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "5 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1500.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "5 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1500.00 Ohm"; VariantName = "[No Variations]"
+Added Component: Designator=R49(RESC0603(1608)_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "5 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1500.00 Ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "5 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1500.00 Ohm"; VariantName = "[No Variations]"
+Added Component: Designator=R50(RESC0603(1608)_L)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Case-EIA"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case-Metric"; Value = "1608"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1 W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "5 %"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1500.00 Ohm"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetJ36_2 Pin=R48-1
+Added Pin To Net: NetName=NetDS10_1 Pin=R48-2
+Added Pin To Net: NetName=NetJ37_2 Pin=R49-1
+Added Pin To Net: NetName=NetDS11_1 Pin=R49-2
+Added Pin To Net: NetName=NetJ38_2 Pin=R50-1
+Added Pin To Net: NetName=NetDS12_1 Pin=R50-2
+Added Pin To Net: NetName=NetJ39_2 Pin=R52-1
+Added Pin To Net: NetName=NetDS13_1 Pin=R52-2
+Added Pin To Net: NetName=NetJ40_2 Pin=R54-1
+Added Pin To Net: NetName=NetDS14_1 Pin=R54-2
+Added Pin To Net: NetName=NetJ41_2 Pin=R56-1
+Added Pin To Net: NetName=NetDS15_1 Pin=R56-2
+Added Member To Class: ClassName=U_Solenoid Interface Member=Component R48 1K5 5% 0603(1608)
+Added Member To Class: ClassName=U_Solenoid Interface Member=Component R49 1K5 5% 0603(1608)
+Added Member To Class: ClassName=U_Solenoid Interface Member=Component R50 1K5 5% 0603(1608)
