@@ -47,6 +47,7 @@
 extern DS3232RTC dsRTC;
 
 extern SHT31 sht;
+extern SHT31 compressor_enviro;
 
 //extern L21_ADC adc19;
 extern L21_ADC adc;
@@ -71,7 +72,12 @@ extern EXT_COMM cdc_uart;
 //};
 //void (*touchscreenTagReceiver) (uint8_t tag);
 
+#if (MPR_VERSION_CONFIG == 111)
+uint8_t check_for_technical_alarms();
+uint8_t check_for_warning_alarms();
+uint8_t create_user_notification();
 
+#endif 
 
 
 void init_app();
@@ -87,15 +93,20 @@ uint8_t parseConfigFile(char *filePath, char *key,char (&buf)[50]);
 
 void set_alarm_state(enum alarm_state);
 
+void buzzer_ctrl(int divisor);
+
 void set_airsep_alarm_state(enum alarm_state);
 
-void set_lpr_info(float resVolume);
+void set_reservoir_size(float resVolume);
 
 void test_rtc_callback();
 void rtc_alarm_callback();
 
 void config_adc(void);
+
 float read_adc(uint8_t ch);
+float read_adc_current(uint8_t ch);
+
 uint8_t check_for_alarms();
 void checkVAC(void);
 void vacLogicCallback(void);
@@ -130,8 +141,13 @@ void write_csv(char *dataArray);
 
 float conv_adc_to_p(float adc_val, float conv_factor);
 float conv_adc_to_o2(float adc_val,float conv_factor);
+float conv_adc_to_batt(float adc_val, float conv_factor);
+float conv_adc_to_amps(float adc_val, float conv_factor);
+
 float running_average(float val);
 bool fill_rate_calc(float M,bool refresh);
 float fill_slope_calc(float M,uint8_t cmd);
+
+
 
 #endif /* API_H_ */

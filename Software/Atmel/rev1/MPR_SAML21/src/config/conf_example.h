@@ -47,6 +47,7 @@
 #ifndef CONF_EXAMPLE_H_INCLUDED
 #define CONF_EXAMPLE_H_INCLUDED
 
+/*
 #include "conf_pinout.h"
 
 #ifdef XPLAINED_SETUP
@@ -115,5 +116,6 @@
 #define PARTICLE_BAUDRATE			9600
 
 #endif
+*/
 
 #endif /* CONF_EXAMPLE_H_INCLUDED */

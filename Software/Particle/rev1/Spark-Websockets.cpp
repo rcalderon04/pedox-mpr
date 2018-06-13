@@ -455,7 +455,7 @@ void WebSocketClient::monitor () {
 		#ifdef DEBUGGING
 			Serial.print(".");
 		#endif
-	    _client.write(0x8A);//_client.write(0x09);//0x0A; - pong
+      _client.write(0x8A);//_client.write(0x09);//0x0A; - pong
         _client.write(byte(0x00));
 
         if (_onMessage != NULL ) {

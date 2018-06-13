@@ -202,7 +202,11 @@ void L21_ADC::setAverging(uint8_t accum) {
 	}
 }
 
-float L21_ADC::getValue() {
+float L21_ADC::getValue() 
+/*
+	RETURN: (float) - average value of result buffer
+*/
+{
 	float sum = 0;
 	float res = 0;
 	for (int i = 0; i < adcNumSamples; i++) {
@@ -213,6 +217,12 @@ float L21_ADC::getValue() {
 	// convert to voltage
 	// bit reading / total bits * reference
 	return (res / pow(2,adc_conv.resolution)) * adc_conv.reference;
+}
+
+void L21_ADC::getValueArray(float * valueHolder) {
+	for (int i = 0; i < adcNumSamples; i++) {
+		valueHolder[i] = ((float)adc_result_buffer[i] / pow(2,adc_conv.resolution)) * adc_conv.reference;
+	}
 }
 
 
@@ -227,5 +237,19 @@ void L21_ADC::read_asyc(void)
 	if (this->adcNumSamples > ADC_SAMPLES_MAX) {
 		this->adcNumSamples = ADC_SAMPLES_MAX;
 	}
+	adc_read_buffer_job(&this->adc_instance, adc_result_buffer, adcNumSamples);
+}
+
+void L21_ADC::read_asyc(uint16_t adcSamples)
+{
+	L21_ADC::adc_read_done = false;
+	memset(adc_result_buffer,0, sizeof(adc_result_buffer));
+	
+	if (this->adcNumSamples > adcSamples) {
+		this->adcNumSamples = ADC_SAMPLES_MAX;
+	} else {
+		this->adcNumSamples = adcSamples;
+	}
+	
 	adc_read_buffer_job(&this->adc_instance, adc_result_buffer, adcNumSamples);
 }

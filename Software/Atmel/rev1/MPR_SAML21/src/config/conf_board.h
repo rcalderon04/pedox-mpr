@@ -47,30 +47,55 @@
 #ifndef CONF_BOARD_H_INCLUDED
 #define CONF_BOARD_H_INCLUDED
 
+// SELECT ARCHITECTURE
 #define		MPR_SYSTEM_ARCHITECTURE
 //#define		LPR_SYSTEM_ARCHITECUTRE
 
+// SELECT VERSION CONFIG
+//#define MPR_VERSION_CONFIG				100
+//#define MPR_VERSION_CONFIG				110
+#define MPR_VERSION_CONFIG				111
 
+/*****************************/
+// MAKE SURE TO CONFIGURE PINOUT conf_pinout.h
+/*****************************/
+
+#if (MPR_VERSION_CONFIG == 100)
 /* Deployed
 	* oxygen sensor disabled
 	* lower pressure settings
+	* max pressure: 100psig
+	* hysteresis: 90psig
 */
 
 #define		MPR_VERSION					"1.0.0"
 #define		SYSTEM_CONFIG				"IVL"
 #define		OXGYEN_SENSOR_CONFIG		false
-#define		MPR_VERSION_100
-/*	Deployed system
-	* max pressure: 100psig
-	* hysteresis: 90psig
-*/
+//#define		MPR_VERSION_CONFIG			100
+#define		COMPRESSOR_OP_TEST			true		// true - disable minimum tank fill rate
 
-/*
+#elif (MPR_VERSION_CONFIG == 110)
+	/*
 	* Philips build
-*/
-//#define		MPR_VERSION					"1.1.0"
-//#define		SYSTEM_CONFIG				"PHILIPS"
-//#define		OXGYEN_SENSOR_CONFIG		true
-//#define		MPR_VERSION_110
+	*/
+#define		MPR_VERSION					"1.1.0"
+#define		SYSTEM_CONFIG				"PHILIPS"
+#define		OXGYEN_SENSOR_CONFIG		true
+//#define		MPR_VERSION_CONFIG			110
+
+#elif (MPR_VERSION_CONFIG == 111)
+
+#define		MPR_VERSION					"1.1.1"
+#define		SYSTEM_CONFIG				"PHILIPS"
+#define		OXGYEN_SENSOR_CONFIG		false
+//#define		MPR_VERSION_CONFIG			111
+
+#else
+
+#endif
+
+
+
+
 
 #endif /* CONF_BOARD_H_INCLUDED */

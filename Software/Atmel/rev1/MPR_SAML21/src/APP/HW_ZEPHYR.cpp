@@ -138,7 +138,7 @@ float HW_ZEPHYR::readFlow()
 		
 		if (useLinearFit) {
 			// linear fit specific to 93% oxygen
-			flowApplied = 1.133 * flowApplied + 0.1815;
+			flowApplied = 1.1377 * flowApplied + 0.129;
 		}else{
 			flowApplied = flowApplied * gasConversion;
 		}

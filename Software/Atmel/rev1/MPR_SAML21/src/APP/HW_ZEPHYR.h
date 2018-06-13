@@ -96,7 +96,7 @@ private:
 	uint16_t hw_zephyr_read(uint8_t reg_size);
 	uint32_t serialNumber;
 	float gasConversion;
-	bool useLinearFit = false;
+	bool useLinearFit = true;
 	
 	struct GAS_CONVERSION {
 		float AIR			= 1;	// default calibration gas

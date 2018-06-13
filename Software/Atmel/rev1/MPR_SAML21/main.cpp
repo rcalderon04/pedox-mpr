@@ -133,6 +133,23 @@ static void configure_tcc(void)
 	status_code res = tcc_init(&tcc_inst, TCC2, &config_tcc);
 	tcc_enable(&tcc_inst);
 	#endif
+	
+	#ifdef PEDOX_V4_SETUP
+	// CONFIG BUZZER control
+	tcc_get_config_defaults(&config_tcc, TCC2);
+	config_tcc.counter.clock_prescaler = TCC_CLOCK_PRESCALER_DIV256;
+	config_tcc.counter.period = 0xFFFF;
+	config_tcc.compare.wave_generation = TCC_WAVE_GENERATION_SINGLE_SLOPE_PWM;
+	
+	config_tcc.compare.match[CONF_PWM_CHANNEL_0] = (0xFFFF / 2);	// ALWAYS HIGH (0x0000)
+	config_tcc.counter.oneshot = false;
+	config_tcc.compare.wave_polarity[CONF_PWM_CHANNEL_0] = TCC_WAVE_POLARITY_0; // invert waveform, active HIGH TCC_WAVE_POLARITY_1
+	config_tcc.pins.enable_wave_out_pin[CONF_PWM_OUTPUT] = true;
+	config_tcc.pins.wave_out_pin[CONF_PWM_OUTPUT]        = BUZZER_CTRL_PIN;//CONF_PWM_OUT_PIN;//PIN_PA12F_TCC0_WO6;//BUZZER_CTRL_PIN;
+	config_tcc.pins.wave_out_pin_mux[CONF_PWM_OUTPUT]    = CONF_BUZZ_OUT_MUX;//CONF_PWM_OUT_MUX;//MUX_PA12F_TCC0_WO6;//CONF_BUZZ_OUT_MUX;
+	status_code res = tcc_init(&tcc_inst, TCC2, &config_tcc);
+	tcc_enable(&tcc_inst);
+	#endif
 }
 
 void configure_tc() {

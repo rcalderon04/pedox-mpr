@@ -46,6 +46,7 @@
 
 #ifndef CONF_SD_MMC_H_INCLUDED
 #define CONF_SD_MMC_H_INCLUDED
+
 #include "conf_pinout.h"
 
 /* Define to enable the SPI mode instead of Multimedia Card interface mode */
@@ -60,6 +61,7 @@
 /* Define to memory count */
 #define SD_MMC_SPI_MEM_CNT          1
 
+/*
 #ifdef XPLAINED_SETUP 
 
 #ifdef EXT2_SPI_MODULE
@@ -76,8 +78,8 @@
 #  define SD_MMC_0_CD_DETECT_VALUE   0
 
 #else
-/* Select the SPI module SD/MMC is connected to */
-#ifdef EXT1_SPI_MODULE /* Default configuration for Xplained Pro kit */
+// Select the SPI module SD/MMC is connected to 
+#ifdef EXT1_SPI_MODULE // Default configuration for Xplained Pro kit 
 #  define SD_MMC_SPI                 EXT1_SPI_MODULE
 #  define SD_MMC_SPI_PINMUX_SETTING  EXT1_SPI_SERCOM_MUX_SETTING
 #  define SD_MMC_SPI_PINMUX_PAD0     EXT1_SPI_SERCOM_PINMUX_PAD0
@@ -89,7 +91,7 @@
 
 #  define SD_MMC_0_CD_GPIO           (EXT1_PIN_10)
 #  define SD_MMC_0_CD_DETECT_VALUE   0
-#else /* Dummy configuration */
+#else // Dummy configuration 
 #  define SD_MMC_SPI                 0
 #  define SD_MMC_SPI_PINMUX_SETTING  0
 #  define SD_MMC_SPI_PINMUX_PAD0     0
@@ -104,10 +106,10 @@
 #endif	// EXT1
 #endif	// EXT2
 
-/* Define the SPI clock source */
+// Define the SPI clock source 
 #define SD_MMC_SPI_SOURCE_CLOCK    GCLK_GENERATOR_0
 
-/* Define the SPI max clock */
+// Define the SPI max clock 
 #define SD_MMC_SPI_MAX_CLOCK       4000000
 
 #endif	// XPLANINED_SETUP
@@ -125,10 +127,10 @@
 #  define SD_MMC_0_CD_GPIO           PIN_PB13
 #  define SD_MMC_0_CD_DETECT_VALUE   0
 
-/* Define the SPI clock source */
+// Define the SPI clock source 
 #define SD_MMC_SPI_SOURCE_CLOCK    GCLK_GENERATOR_0
 
-/* Define the SPI max clock */
+// Define the SPI max clock 
 #define SD_MMC_SPI_MAX_CLOCK       4000000
 
 #endif	// PEDOX_V1_SETUP
@@ -147,10 +149,10 @@
 #  define SD_MMC_0_CD_GPIO           (EXT3_PIN_8)
 #  define SD_MMC_0_CD_DETECT_VALUE   0
 
-/* Define the SPI clock source */
+// Define the SPI clock source 
 #define SD_MMC_SPI_SOURCE_CLOCK    GCLK_GENERATOR_0
 
-/* Define the SPI max clock */
+// Define the SPI max clock 
 #define SD_MMC_SPI_MAX_CLOCK       4000000
 
 #endif	// PEDOX_V1_SETUP
@@ -169,14 +171,14 @@
 #  define SD_MMC_0_CD_GPIO           (EXT1_PIN_6)
 #  define SD_MMC_0_CD_DETECT_VALUE   0
 
-/* Define the SPI clock source */
+// Define the SPI clock source 
 #define SD_MMC_SPI_SOURCE_CLOCK    GCLK_GENERATOR_0
 
-/* Define the SPI max clock */
+// Define the SPI max clock 
 #define SD_MMC_SPI_MAX_CLOCK       4000000
 
 #endif
 
-
+*/
 #endif /* CONF_SD_MMC_H_INCLUDED */
 

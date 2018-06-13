@@ -46,8 +46,10 @@
 #ifndef CONF_EXTINT_H_INCLUDED
 #define CONF_EXTINT_H_INCLUDED
 
+/*
 #include "conf_pinout.h"
 #include "conf_ft800.h"
+
 
 #ifdef XPLAINED_SETUP
 
@@ -145,6 +147,8 @@
 
 
 #endif
+*/
+
 
 /** 
  * Define which clock type is used to clock EIC peripheral:

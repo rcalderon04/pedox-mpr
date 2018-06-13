@@ -48,6 +48,7 @@
 #include <string.h>
 #include "conf_board.h"
 #include "conf_sd_mmc.h"
+#include "conf_gpio.h"
 #include "sd_mmc_protocol.h"
 #include "sd_mmc_spi.h"
 

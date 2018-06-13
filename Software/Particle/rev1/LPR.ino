@@ -46,7 +46,7 @@ void socketMessageHandler(WebSocketClient client, char* message) {
     //deviceSendFlag = true;
     lastPing = millis();
     RGB.color(128,128,0);
-    Serial.println("got PING");
+    Serial.println("got PONG");
   }
 
   if (strcmp(message, PING) == 0){

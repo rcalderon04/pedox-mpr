@@ -10,6 +10,7 @@
 #define __L21_ADC_H__
 
 #include "ADC_INSTANCE.h"
+#include "string.h"
 
 // From module: ADC - Analog-to-Digital Converter (Callback APIs)
 #include <adc.h>
@@ -64,6 +65,8 @@ class L21_ADC
 	void setAverging(uint8_t accum);
 	void setOffsetCorrection(int16_t offset);
 	void read_asyc(void);
+	void read_asyc(uint16_t adcSamples);
+	void getValueArray(float * valueHolder);
 	
 	float getValue();
 	

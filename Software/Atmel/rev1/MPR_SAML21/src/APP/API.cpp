@@ -12,7 +12,6 @@
 #include "rtc_calendar.h"
 #include "delay.h"
 
-
 void (*touchscreenTagReceiver)(uint8_t) = touchScreenHandler;
 
 #define LPR_HEADER "Start LPR"
@@ -30,6 +29,8 @@ SD_DATA_LOGGER logger = SD_DATA_LOGGER();
 
 // Temperature/Humidity sensor
 SHT31 sht = SHT31();
+SHT31 compressor_enviro = SHT31();
+
 
 // ADC interface
 //L21_ADC adc19 = L21_ADC(19);	// used in main.cpp
@@ -59,6 +60,8 @@ std::vector<uint8_t> rxBuff;				// vector for USART parsing
 APP_DATA data;								// global data structure
 APP_HEADERS dHeaders;						// global data header, for SD
 flags_t flags;								// global flag structure
+
+AC_LOAD ac_rms;								// AC load structure
 
 void rtcCallback(){
 	flags.flagDataCollection = true;
@@ -125,6 +128,78 @@ float psi_to_pascals(float psi)
 	return (psi  * 6894.76f);
 }
 
+#if (MPR_VERSION_CONFIG == 111)
+float get_gas_time_remaining(APP_DATA &appData)
+/*
+ *	HELPER FUNCTION, stores O2 gas volume and time time remaining (based on flow rate)
+ *	these functions are only useful when TANK constants are properly set
+ *	NOTE: gas time remaining is a piecewise function as the system has a pressure regulator. Thus time remaining is linear
+ *		until pressure regulator minimum backpressure and SQRT (mass flow) after. Operating region is based on TANK PRESSURE
+ *		and pressure regulator
+ *
+ *	(IN)		appData - structure to application data
+ *	(RETURN)	float	- O2 time remaining (minutes)
+ */
+{
+	float time_linear_region = 0;
+	float oxyMass = 0;
+	float oxyDensity = 0;
+	float massFlow = 0;
+	float linearVolume = 0;
+	float expVolume = 0;
+	
+	// Change a few lines so EMPTY can be different than 1ATM
+	// MPR_EMPTY_OFFSET
+	// need to check accuracy
+	
+	float expRegionPressure = (appData.psig_pressure_0 + STP_PSIA);
+	// removed 1ATM so we don't use residual oxygen ATM, which cannot be removed
+	
+	//if (appData.psig_pressure_0 >= (MPR_BACKPRESSURE_MIN - STP_PSIA)) {
+	if (appData.psig_pressure_0 >= MPR_BACKPRESSURE_MIN) {
+		// use linear region calculation
+		
+		// Linear region threshold is PRESSURE REGULATOR BACKPRESSURE
+		//linearVolume = get_gas_volume_remaining(&appData,(appData.psig_pressure_0 + STP_PSIA) - MPR_BACKPRESSURE_MIN);
+		linearVolume = get_gas_volume_remaining(&appData,(appData.psig_pressure_0 - MPR_BACKPRESSURE_MIN));
+		
+		// Standard Liters / SLPM
+		time_linear_region = linearVolume / appData.slpm_flow_rate;
+		
+		// liters
+		//expVolume = get_gas_volume_remaining(&appData,MPR_BACKPRESSURE_MIN - STP_PSIA);
+		expVolume = get_gas_volume_remaining(&appData,MPR_BACKPRESSURE_MIN - MPR_EMPTY_OFFSET);
+		
+		expRegionPressure = MPR_BACKPRESSURE_MIN + STP_PSIA;
+	} else {
+		// liters
+		//expVolume = get_gas_volume_remaining(&appData,(appData.psig_pressure_0 + STP_PSIA) - STP_PSIA);
+		expVolume = get_gas_volume_remaining(&appData,(appData.psig_pressure_0 - MPR_EMPTY_OFFSET));
+	}
+
+	// SQRT REGION
+	
+	// kg
+	oxyMass = get_oxygen_mass(&appData,psi_to_pascals(expRegionPressure));
+	// kg/m^3
+	oxyDensity = oxyMass / (appData.total_reservoir_volume / 1000.0f);
+	// kg/s
+	massFlow = get_discharge_mass_flow(oxyDensity,psi_to_pascals(expRegionPressure));
+	
+	
+	// liters
+	appData.o2_volume_remaining = linearVolume + expVolume;
+	// L/s
+	float volFlowRate = (massFlow / oxyDensity) * 1000.0f;
+	// minutes
+	float expTimeRemaining = (expVolume / volFlowRate) / 60.0f;
+	// minutes
+	appData.o2_time_remaining = (expTimeRemaining + time_linear_region);
+	return appData.o2_time_remaining;
+}
+#endif 
+
+#if (MPR_VERSION_CONFIG == 110 || MPR_VERSION_CONFIG == 100)
 float get_gas_time_remaining(APP_DATA &appData)
 /*
  *	HELPER FUNCTION, stores O2 gas volume and time time remaining (based on flow rate)
@@ -206,43 +281,21 @@ float get_gas_time_remaining(APP_DATA &appData)
 	appData.o2_time_remaining = (expTimeRemaining + time_linear_region);
 	return appData.o2_time_remaining;
 }
+#endif
 
-//void set_lpr_info(uint8_t numRes)
-///*
- //* Set LPR information, specifically KEG information
- //* (IN)	numRes - number of reservoirs (aka. kegs)
- //*/
-//{
-	//// number of kegs
-	//data.number_of_kegs = numRes;
-	//
-	//// total keg volume (system can be daisy chained)
-	//data.total_keg_volume = KEG_VOLUME * (float)data.number_of_kegs;
-	//
-	//// maximum volume, used in GAUGE display
-	//data.lpr_volume_max = DEVILBISS_LPR_PRESSURE_MAX * data.total_keg_volume / STP_PSIA;
-	//
-//}
 
-void set_lpr_info(float resVolume)
+void set_reservoir_size(float resVolume) 
 /*
- * Set LPR information, specifically LPR information
+ * Set Oxygen Storage reservoir size
  * (IN)	resVolume - volume of reservoir [Liters]
  */
 {
-	// total keg volume (system can be daisy chained)
+	// total volume (system can be daisy chained)
 	data.total_reservoir_volume = resVolume;
 	
-	#ifdef PEDOX_V1_SETUP
-	// maximum volume, used in GAUGE display
-	data.res_volume_max = AIRSEP_LPR_PRESSURE_MAX * data.total_reservoir_volume / STP_PSIA;
-	#endif
-	
-	#ifdef MPR_SYSTEM_ARCHITECTURE
 	data.res_volume_max = MPR_MAX_TANK_PRESSURE * data.total_reservoir_volume / STP_PSIA;
-	#endif
-
 }
+
 
 void write_csv(char *dataArray)
 {
@@ -354,6 +407,7 @@ int write_csv(char * buff, char * head) {
 	return res;
 }
 
+#if (MPR_VERSION_CONFIG == 100)
 int write_csv(APP_DATA d)
 {
 	char buff[100];
@@ -429,6 +483,8 @@ int write_csv(APP_DATA d)
 	return res;
 }
 
+#endif
+
 #ifdef PEDOX_V1_SETUP
 
 void init_rtc()
@@ -482,6 +538,7 @@ void init_ds_rtc(){
 	dsRTC.clearAlarm(API_LOG_INTERVAL_ALARM);
 }
 
+#if (MPR_VERSION_CONFIG == 111)
 void set_alarm_state(alarm_state as) {
 	static enum alarm_state prev_state = ALARM_NONE;
 	if (as != ALARM_SILENCE) {
@@ -490,35 +547,20 @@ void set_alarm_state(alarm_state as) {
 			data.alarm_status = static_cast<uint8_t>(as);
 			switch (as) {
 				case (ALARM_NONE):
-					tcc_disable(&tcc_instance);
-					config_tcc.compare.match[CONF_PWM_CHANNEL_0] = (0x0000);		// PULL LOW
-					config_tcc.counter.oneshot = false;
-					tcc_init(&tcc_instance, CONF_PWM_MODULE_2, &config_tcc);
-					tcc_enable(&tcc_instance);
+					buzzer_ctrl(NONE_ALARM_DIVISOR);
 					break;
 				case (ALARM_LOW_02_QUAL):
-					tcc_disable(&tcc_instance);
-					config_tcc.compare.match[CONF_PWM_CHANNEL_0] = (0xFFFF / 16);	// duty cycle 1/16
-					config_tcc.counter.oneshot = false;
-					//config_tcc.pins.enable_wave_out_pin[6] = true;
-					tcc_init(&tcc_instance, CONF_PWM_MODULE_2, &config_tcc);
-					tcc_enable(&tcc_instance);
+					buzzer_ctrl(LOW_O2_QUAL_ALARM_DIVISOR);
 					break;
 				case (ALARM_POWER_FAILURE_LOW_O2):
 					// CREATE CONTINIUOUS ALARM
-					tcc_disable(&tcc_instance);
-					config_tcc.compare.match[CONF_PWM_CHANNEL_0] = (0xFFFF);		// PULL HIGH
-					config_tcc.counter.oneshot = false;
-					tcc_init(&tcc_instance, CONF_PWM_MODULE_2, &config_tcc);
-					tcc_enable(&tcc_instance);
+					buzzer_ctrl(LOW_O2_ALARM_DIVISOR);
+					break;
+				case (ALARM_BATTERY_DEPLETION):
+					buzzer_ctrl(LOW_BATTERY_ALARM_DIVISOR);
 					break;
 				case (ALARM_POWER_FAILURE_LOW_O2_YIELD):
-					// 
-					tcc_disable(&tcc_instance);
-					config_tcc.compare.match[CONF_PWM_CHANNEL_0] = (0xFFFF / 8);		// PULL HIGH
-					config_tcc.counter.oneshot = false;
-					tcc_init(&tcc_instance, CONF_PWM_MODULE_2, &config_tcc);
-					tcc_enable(&tcc_instance);
+					// downgraded to WARNING
 					break;
 				default:
 				break;
@@ -535,6 +577,101 @@ void set_alarm_state(alarm_state as) {
 		printf("ALARM SILENCED\r\n");
 	}
 }
+#endif
+
+#if (MPR_VERSION_CONFIG == 100 || MPR_VERSION_CONFIG == 110)
+void set_alarm_state(alarm_state as) {
+	static enum alarm_state prev_state = ALARM_NONE;
+	if (as != ALARM_SILENCE) {
+		if (as != prev_state) {
+		prev_state = as;
+			data.alarm_status = static_cast<uint8_t>(as);
+			switch (as) {
+				case (ALARM_NONE):
+					buzzer_ctrl(NONE_ALARM_DIVISOR);
+					/*
+					tcc_disable(&tcc_instance);
+					config_tcc.compare.match[CONF_PWM_CHANNEL_0] = (0x0000);		// PULL LOW
+					config_tcc.counter.oneshot = false;
+					tcc_init(&tcc_instance, CONF_PWM_MODULE_2, &config_tcc);
+					tcc_enable(&tcc_instance);
+					*/
+					break;
+				case (ALARM_LOW_02_QUAL):
+					buzzer_ctrl(LOW_O2_QUAL_ALARM_DIVISOR);
+					/*
+					tcc_disable(&tcc_instance);
+					config_tcc.compare.match[CONF_PWM_CHANNEL_0] = (0xFFFF / 16);	// duty cycle 1/16
+					config_tcc.counter.oneshot = false;
+					//config_tcc.pins.enable_wave_out_pin[6] = true;
+					tcc_init(&tcc_instance, CONF_PWM_MODULE_2, &config_tcc);
+					tcc_enable(&tcc_instance);
+					*/
+					break;
+				case (ALARM_POWER_FAILURE_LOW_O2):
+					// CREATE CONTINIUOUS ALARM
+					buzzer_ctrl(LOW_O2_ALARM_DIVISOR);
+					/*
+					tcc_disable(&tcc_instance);
+					config_tcc.compare.match[CONF_PWM_CHANNEL_0] = (0xFFFF);		// PULL HIGH
+					config_tcc.counter.oneshot = false;
+					tcc_init(&tcc_instance, CONF_PWM_MODULE_2, &config_tcc);
+					tcc_enable(&tcc_instance);
+					*/
+					break;
+				case (ALARM_POWER_FAILURE_LOW_O2_YIELD):
+					buzzer_ctrl(LOW_O2_YIELD_ALARM_DIVISOR);
+					/*
+					tcc_disable(&tcc_instance);
+					config_tcc.compare.match[CONF_PWM_CHANNEL_0] = (0xFFFF / 8);		// PULL HIGH 1/8
+					config_tcc.counter.oneshot = false;
+					tcc_init(&tcc_instance, CONF_PWM_MODULE_2, &config_tcc);
+					tcc_enable(&tcc_instance);
+					*/
+					break;
+				default:
+				break;
+			}
+		}
+	} else {
+		// SILENCE
+		// disable buzzer, keep data status of alarm
+		tcc_disable(&tcc_instance);
+		//config_tcc.compare.match[CONF_PWM_CHANNEL_0] = (0xFFFF);		// PULL LOW
+		//config_tcc.counter.oneshot = false;
+		//tcc_init(&tcc_instance, CONF_PWM_MODULE_2, &config_tcc);
+		//tcc_enable(&tcc_instance);
+		printf("ALARM SILENCED\r\n");
+	}
+}
+#endif
+
+void buzzer_ctrl(int divisor)
+/*
+ * Set buzzer state - duty cycle control via PWM GPIO
+ *	(IN)		divisor: divide 32bit counter by DIVISOR - Result is TIME ON
+ *	(RETURN)	Void
+*/
+{
+	tcc_disable(&tcc_instance);
+	
+	if (divisor) {
+		
+		config_tcc.compare.match[CONF_PWM_CHANNEL_0] = (0xFFFF / divisor);	// 1/divisor = duty cycle  
+		
+		//config_tcc.pins.enable_wave_out_pin[6] = true;
+		
+	} else {
+		
+		config_tcc.compare.match[CONF_PWM_CHANNEL_0] = (0x0000);		// PULL LOW
+		
+	}
+	
+	config_tcc.counter.oneshot = false;
+	tcc_init(&tcc_instance, CONF_PWM_MODULE_2, &config_tcc);
+	tcc_enable(&tcc_instance);
+}
+
 
 #ifdef LPR_SYSTEM_ARCHITECTURE
 // PEDOX_V1_SETUP for control of AIRSEP device alarms
@@ -648,6 +785,7 @@ void set_L21_rtc_alarm()
 }
 #endif
 
+#if (MPR_VERSION_CONFIG == 111)
 void eval_state(){
 /*
  *	PRIMARY STATE LOGIC
@@ -671,12 +809,19 @@ void eval_state(){
 		tank pressure is low (<12 @10lpm). So, no need to turn compressor ON prior, thus lowering compressor runtime
 		*/
 		if (data.avg_tank_pressure < pressure_threshold && data.psig_pressure_0 > MPR_COMP_START_PRESSURE_MIN){
-			if (fill_rate_calc(data.avg_tank_pressure,false)){
+			
+			#ifdef COMPRESSOR_OP_TEST
 				set_state(FILL);
-				pressure_threshold = MPR_MAX_TANK_PRESSURE;
-			} else {
-				set_state(BYPASS);
-			}
+				fill_rate_calc(data.avg_tank_pressure,false)
+			#else
+				if (fill_rate_calc(data.avg_tank_pressure,false)){
+					set_state(FILL);
+					pressure_threshold = MPR_MAX_TANK_PRESSURE;
+				} else {
+					set_state(BYPASS);
+				}
+			#endif
+
 		} else if( data.alarm_status == ALARM_LOW_02_QUAL) {
 			// do not fill tank with poor quality O2
 			//set_state(BYPASS);
@@ -686,6 +831,54 @@ void eval_state(){
 		}
 	}
 }
+#endif
+
+#if (MPR_VERSION_CONFIG == 100 || MPR_VERSION_CONFIG == 110)
+void eval_state(){
+/*
+ *	PRIMARY STATE LOGIC
+ *	defines system state based on input sensors
+ */
+	
+	//data.ac_line_status 
+	static float pressure_threshold = MPR_MAX_TANK_PRESSURE;
+	if (!(data.ac_switch_status && data.ac_line_status)) {
+		set_state(DRAIN);
+	}else{
+		/*
+		Want to minimize Compressor switching, either use a window average or use a 
+		hysteresis system (max pressure, min turn on)
+		*/
+		//if (data.psig_pressure_0 < MPR_MAX_TANK_PRESSURE) {
+		printf("avg_p: %.2f\r\n",data.avg_tank_pressure);
+		/*
+		PRESSURE_THRESHOLD - HYSTERESIS set to limit compressor switching
+		MPR_COMP_START_PRESSURE_MIN - input oxygen from concentrator will FILL tank (through compressor) while 
+		tank pressure is low (<12 @10lpm). So, no need to turn compressor ON prior, thus lowering compressor runtime
+		*/
+		if (data.avg_tank_pressure < pressure_threshold && data.psig_pressure_0 > MPR_COMP_START_PRESSURE_MIN){
+			
+			#ifdef COMPRESSOR_OP_TEST
+				set_state(FILL);
+			#else
+				if (fill_rate_calc(data.avg_tank_pressure,false)){
+					set_state(FILL);
+					pressure_threshold = MPR_MAX_TANK_PRESSURE;
+				} else {
+					set_state(BYPASS);
+				}
+			#endif
+
+		} else if( data.alarm_status == ALARM_LOW_02_QUAL) {
+			// do not fill tank with poor quality O2
+			//set_state(BYPASS);
+		}else{
+			set_state(BYPASS);
+			pressure_threshold = MPR_HYSTERESIS_RESTART_PRESSURE;
+		}
+	}
+}
+#endif
 
 void set_state(state_machine_t mpr_state) {
 /*
@@ -700,10 +893,13 @@ void set_state(state_machine_t mpr_state) {
 			case (DRAIN):
 				printf("STATE: DRAIN\r\n");
 				// shut off all loads
-				port_pin_set_output_level(SSR0,false);
-				port_pin_set_output_level(SSR1,false);
-				port_pin_set_output_level(SSR2,false);
-				port_pin_set_output_level(SSR3,false);
+				for (uint8_t i = 0; i < 4; i++) {
+					port_pin_set_output_level(ac_loads_array[i],false);
+				}
+				//port_pin_set_output_level(SSR0,false);
+				//port_pin_set_output_level(SSR1,false);
+				//port_pin_set_output_level(SSR2,false);
+				//port_pin_set_output_level(SSR3,false);
 				
 				// reset FILL buffer for logic
 				fill_rate_calc(0,true);
@@ -715,31 +911,31 @@ void set_state(state_machine_t mpr_state) {
 				// start concentrators
 				// block tank
 				
-				port_pin_set_output_level(SOL0,true);
+				port_pin_set_output_level(SOL_HIGH_PRESSURE_RELIEF,true);
 				delay(500);
-				port_pin_set_output_level(SSR1,true);
-				port_pin_set_output_level(SOL0,false);
+				port_pin_set_output_level(COMPRESSOR_CTRL,true);
+				port_pin_set_output_level(SOL_HIGH_PRESSURE_RELIEF,false);
 				
 				
-				port_pin_set_output_level(SSR0,true);
+				port_pin_set_output_level(CONCENTRATOR_CTRL_1,true);
 				delay_ms(500);
-				port_pin_set_output_level(SSR2,true);
+				port_pin_set_output_level(CONCENTRATOR_CTRL_2,true);
 				delay_ms(500);
 				delay(1000);
 				//open tank solenoid
-				port_pin_set_output_level(SSR3,false);
+				port_pin_set_output_level(SOL_RESERVOIR_ISOLATION,false);
 				break;
 			case (BYPASS):
 				printf("STATE: BYPASS\r\n");
 				//disable compressor
-				port_pin_set_output_level(SSR1,false);
+				port_pin_set_output_level(COMPRESSOR_CTRL,false);
 				//close tank solenoid
-				port_pin_set_output_level(SSR3,true);
+				port_pin_set_output_level(SOL_RESERVOIR_ISOLATION,true);
 				
 				// Turn ON Concentrator
-				port_pin_set_output_level(SSR0,true);
+				port_pin_set_output_level(CONCENTRATOR_CTRL_1,true);
 				delay_ms(500);
-				port_pin_set_output_level(SSR2,true);
+				port_pin_set_output_level(CONCENTRATOR_CTRL_2,true);
 				delay_ms(500);
 				
 				// reset FILL buffer for logic
@@ -749,6 +945,71 @@ void set_state(state_machine_t mpr_state) {
 		}
 	}
 }
+
+//#if (MPR_VERSION_CONFIG < 111)
+//void set_state(state_machine_t mpr_state) {
+///*
+ //*	sets system peripherals based on determined system state
+ //*/
+//
+	//static enum state_machine_t prev_state = DRAIN;
+	//if (mpr_state != prev_state) {
+		//prev_state = mpr_state;
+		//data.mpr_state = static_cast<uint8_t>(mpr_state);
+		//switch (mpr_state) {
+			//case (DRAIN):
+				//printf("STATE: DRAIN\r\n");
+				//// shut off all loads
+				//port_pin_set_output_level(SSR0,false);
+				//port_pin_set_output_level(SSR1,false);
+				//port_pin_set_output_level(SSR2,false);
+				//port_pin_set_output_level(SSR3,false);
+				//
+				//// reset FILL buffer for logic
+				//fill_rate_calc(0,true);
+				//break;
+			//case (FILL):
+				//printf("STATE: FILL\r\n");
+				//// bleed compressor
+				//// start compressor, while open to ambient
+				//// start concentrators
+				//// block tank
+				//
+				//port_pin_set_output_level(SOL0,true);
+				//delay(500);
+				//port_pin_set_output_level(SSR1,true);
+				//port_pin_set_output_level(SOL0,false);
+				//
+				//
+				//port_pin_set_output_level(SSR0,true);
+				//delay_ms(500);
+				//port_pin_set_output_level(SSR2,true);
+				//delay_ms(500);
+				//delay(1000);
+				////open tank solenoid
+				//port_pin_set_output_level(SSR3,false);
+				//break;
+			//case (BYPASS):
+				//printf("STATE: BYPASS\r\n");
+				////disable compressor
+				//port_pin_set_output_level(SSR1,false);
+				////close tank solenoid
+				//port_pin_set_output_level(SSR3,true);
+				//
+				//// Turn ON Concentrator
+				//port_pin_set_output_level(SSR0,true);
+				//delay_ms(500);
+				//port_pin_set_output_level(SSR2,true);
+				//delay_ms(500);
+				//
+				//// reset FILL buffer for logic
+				//fill_rate_calc(0,true);
+				//
+				//break;
+		//}
+	//}
+//}
+//#endif
 
 void updateTimestamp(tmElements_t *time)
 /*	SINGLE LOCATION, timestamp update
@@ -806,6 +1067,7 @@ uint8_t parseConfigFile(char *filePath, char *key,char (&buf)[50])
 	return 2;
 }
 
+#if (MPR_VERSION_CONFIG == 100 || MPR_VERSION_CONFIG == 110)
 void acquireLogCallback()
 /*
  * MAIN data logging callback
@@ -882,7 +1144,7 @@ void acquireLogCallback()
 			dHeaders.pressure, \
 			dHeaders.gasVolume, dHeaders.gasTime, dHeaders.mainsStatus, dHeaders.switchStatus,\
 			dHeaders.reservoirSize,dHeaders.temperature,dHeaders.humidity, \
-			dHeaders.alarmStatus, dHeaders.alarmO2Status,dHeaders.o2Voltage,dHeaders.mprStatus);
+			dHeaders.alarmStatus, dHeaders.alarmO2Status,dHeaders.o2percent,dHeaders.mprStatus);
 			
 			//if (write_csv(data))
 			if (write_csv(buff,head))
@@ -954,6 +1216,203 @@ void acquireLogCallback()
 	}
 		
 }
+#endif
+
+#if (MPR_VERSION_CONFIG == 111)
+void acquireLogCallback()
+/*
+ * MAIN data logging callback
+ * 1. gather data from EXTERNAL HARDWARE
+ * 2. LOG data to SD
+ * 3. increment ALARM
+ */
+{
+	printf("TRIGGER!\r\n");
+	
+	// reset watchdog timer
+	wdt_reset_count();
+	
+	if ( dsRTC.alarm(API_LOG_INTERVAL_ALARM) )  {
+	
+		tmElements_t time;
+		dsRTC.getTime(time);
+		
+		// check AC MAINS status
+		checkVAC();
+	
+		//get data from Hardware
+		data.slpm_flow_rate = flowMeter.readFlow();
+		
+		float t = read_adc(P0_ADC_CH);
+		data.psig_pressure_0 = conv_adc_to_p(t,P0_CONV);
+			
+		t = read_adc(P1_ADC_CH);
+		data.psig_pressure_1 = conv_adc_to_p(t,P1_CONV);
+			
+		t = read_adc(P2_ADC_CH);
+		data.psig_pressure_2 = conv_adc_to_p(t,P2_CONV);
+			
+		t = read_adc(O2_ADC_CH);
+		data.o2_voltage = conv_adc_to_o2(t,O2_CONV);
+		
+		t = read_adc(B0_ADC_CH);
+		data.battery_voltage = conv_adc_to_batt(t,BATT_CONV);
+	
+		if (data.ac_line_status) {	
+			// AC load invalid when AC Mains OFF
+			data.ac_load_0 = read_adc_current(L0_ADC_CH);
+			data.ac_load_1 = read_adc_current(L1_ADC_CH);
+			data.ac_load_2 = read_adc_current(L2_ADC_CH);
+			data.ac_load_3 = read_adc_current(L3_ADC_CH);
+			
+		} else { 
+			data.ac_load_0 = 0;
+			data.ac_load_1 = 0;
+			data.ac_load_2 = 0;
+			data.ac_load_3 = 0;
+		}
+
+		data.avg_tank_pressure = running_average(data.psig_pressure_0);
+		
+		updateTimestamp(&time);
+		//sprintf(data.timestamp,"%04d%02d%02dT%02d%02d%02d",time.Month,time.Day,tmYearToCalendar(time.Year),time.Hour,time.Minute,time.Second);
+	
+		// read on-board SHT3x
+		data.system_temperature = sht.readTemperature();
+		data.system_humidity = sht.readHumidity();
+		
+		// compressor chamber
+		data.compressor_temperature = compressor_enviro.readTemperature();
+		
+	
+		// compute oxygen time remaining
+		get_gas_time_remaining(data);
+		
+		// check for critical alarms
+		check_for_alarms();
+		
+		// check for technical alarms
+		check_for_technical_alarms();
+		
+		// check for warning alarms
+		check_for_warning_alarms();
+		
+		// combine alarms into user notification
+		create_user_notification();
+		
+		// Control operational state
+		eval_state();
+		
+		//////////////////////////////////////////////////////////////////////////
+		// SD LOGGING
+		/*
+		char buff[150]; 
+		
+		sprintf(buff,"%s,%.3f,%.3f,%.3f,%.3f,%.3f,%d,%d,%.2f,%.2f,%.2f,%d,%d,%.2f,%d\n",data.timestamp,data.slpm_flow_rate,data.psig_pressure_0, \
+		data.psig_pressure_1, \
+		data.o2_volume_remaining, data.o2_time_remaining, data.ac_line_status, data.ac_switch_status, \
+		data.total_reservoir_volume,data.system_temperature,data.system_humidity,\
+		data.alarm_status, data.alarm_o2,data.o2_voltage,data.mpr_state);
+		*/
+		 
+		char buff[350];	// make sure this is large enough
+		sprintf(buff,"%s,%.3f,%.3f,%.3f,%.3f,%.3f,%.3f,%d,%d,%.2f,%.2f,%.2f,%.2f,%.2f,%.2f,%.2f,%.2f,%.2f,%.2f,%d,%d,%d,%d\n",data.timestamp,data.slpm_flow_rate,data.psig_pressure_0, \
+		data.psig_pressure_1, data.psig_pressure_2, data.o2_volume_remaining, data.o2_time_remaining, data.ac_line_status, data.ac_switch_status, \ 
+		data.total_reservoir_volume,data.system_temperature,data.system_humidity, data.compressor_temperature, data.o2_voltage, data.battery_voltage, \
+		data.ac_load_0, data.ac_load_1, data.ac_load_2, data.ac_load_3, data.mpr_state, data.alarm_status, data.technical_alarm_status, \
+		data.warning_alarm_status);
+		
+		if (logger.SD_isConnected())
+		{
+			/*
+			char head[250]; // make sure this is large enough
+			sprintf(head,"%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s\n",dHeaders.timestamp,dHeaders.flowRate,dHeaders.tank_pressure, \
+			dHeaders.patient_pressure, \
+			dHeaders.gasVolume, dHeaders.gasTime, dHeaders.mainsStatus, dHeaders.switchStatus,\
+			dHeaders.reservoirSize,dHeaders.pcb_temperature,dHeaders.humidity, \
+			dHeaders.alarmStatus, dHeaders.alarmO2Status,dHeaders.o2percent,dHeaders.mprStatus);
+			*/
+			char head[250]; // make sure this is large enough
+			sprintf(head,"%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s\n",dHeaders.timestamp,dHeaders.flowRate,dHeaders.tank_pressure, \
+			dHeaders.patient_pressure, dHeaders.aux_pressure, dHeaders.gasVolume, dHeaders.gasTime, dHeaders.mainsStatus, dHeaders.switchStatus,\
+			dHeaders.reservoirSize,dHeaders.pcb_temperature,dHeaders.humidity, dHeaders.comp_temp,dHeaders.o2percent,dHeaders.batt_volt, \
+			dHeaders.ac0, dHeaders.ac1, dHeaders.ac2, dHeaders.ac3, dHeaders.mprStatus,dHeaders.alarmStatus, dHeaders.techStatus, dHeaders.warnStatus);			
+			
+			//if (write_csv(data))
+			if (write_csv(buff,head))
+			{
+				// write Error
+				port_pin_set_output_level(LED3, LED_OFF);
+				delay_ms(100);
+				port_pin_set_output_level(LED3, LED_ON);
+				delay_ms(100);
+			
+				data.sd_alarm_status = ALARM_SD_WRITE_ERROR;
+			} else {
+				// success
+				port_pin_set_output_level(LED3, LED_OFF);
+				data.sd_alarm_status = ALARM_NONE;
+			}
+		} else {
+			// alert, card not detected
+			port_pin_set_output_level(LED3, LED_ON);
+			data.sd_alarm_status = ALARM_SD_NOT_FOUND;
+		}
+		//////////////////////////////////////////////////////////////////////////
+		/*
+		// PARTICLE LOGGING
+		sprintf(buff,"%s,%.3f,%.3f,%.3f,%.3f,%.3f,%d,%d,%.2f,%.2f,%.2f,%d,%d,%d,%d,%.2f,%d\n",data.timestamp,data.slpm_flow_rate,data.psig_pressure_0, \
+		data.psig_pressure_1, \
+		data.o2_volume_remaining, data.o2_time_remaining, data.ac_line_status, data.ac_switch_status, \
+		data.total_reservoir_volume,data.system_temperature,data.system_humidity,\
+		data.alarm_status, data.alarm_o2, data.sd_alarm_status,data.local_recording_status,data.o2_voltage,data.mpr_state);
+		*/
+		
+		// SEND data to PARTICLE
+		write_app_data_to_particle(buff);
+		/*
+		data.cellular_counter += 1;
+		if (data.cellular_counter >= API_CELLULAR_SEND_INTERVAL) {
+			
+			data.cellular_counter = 0;
+		}
+		*/
+		//////////////////////////////////////////////////////////////////////////
+		
+		/*
+		printf("%s,%.2f,%.2f,%.2f,%.2f,%.2f,%d,%d,%d,%.2f,%.2f\r\n",data.timestamp,data.slpm_flow_rate,data.psig_pressure_0, \
+			data.psig_pressure_1, data.o2_volume_remaining, data.o2_time_remaining, data.ac_line_status, data.ac_switch_status, \
+			data.number_of_kegs,data.system_temperature,data.system_humidity);
+		*/
+	
+		// Update display
+		taskResume_Display();
+	
+		//set_L21_rtc_alarm();
+		set_alarm();
+	
+		// watchdog reset
+		wdt_reset_count();
+	
+		// reset LOCAL LOGGING alarm, if triggered
+		if (dsRTC.alarm(ALARM_2)) {
+			data.local_recording_status = 1;
+			dsRTC.clearAlarm(ALARM_2);
+			printf("ALARM2 TRIGGER, LOCAL RECORDING: %d\r\n",data.local_recording_status);
+		}
+	} else if (dsRTC.alarm(ALARM_2)) {
+		// handle ALARM 2 logic
+		// system will auto start RECORDING
+		data.local_recording_status = 1;
+		dsRTC.clearAlarm(ALARM_2);
+	}
+		
+}
+
+uint32_t rms_accumulator(float adc_reading, uint32_t *value_holder, uint8_t index) {
+	
+}
+#endif
 
 void init_flowMeter()
 {
@@ -1085,6 +1544,8 @@ void init_lpr()
 	// initialize TEMP/HUMIDITY
 	sht.begin(SHT31_DEFAULT_ADDR);
 	
+	compressor_enviro.begin(SHT31_ADDR_01);
+	
 	//init_rtc();
 	
 	// init data structure
@@ -1138,7 +1599,7 @@ void init_lpr()
 		break;	
 	}
 	*/
-	set_lpr_info(resSize);
+	set_reservoir_size(resSize);
 	
 	// initialize, set callback, set alarm timer
 	init_ds_rtc();
@@ -1184,20 +1645,140 @@ void init_app()
 	
 	config_gpio();
 	
+	// Buzzer test - ON
+	buzzer_ctrl(LOW_O2_ALARM_DIVISOR);
+	
 	config_adc();
 	
 	config_wdt();
 	
 	init_lpr();
 	
+	// Buzzer test - OFF
+	buzzer_ctrl(NONE_ALARM_DIVISOR);
+	
 	while(1) {
 	}
 }
 
+#if (MPR_VERSION_CONFIG == 111)
+uint8_t check_for_alarms() 
+/*
+		Critical Alarm Section (priority)
+		*	STRUCTURE
+		*						- TANK EMPTY WITH NO POWER, ALARM
+		*						- TANK ALMOST EMPTY WITH NO POWER, ALARM
+		*						- LOW QUALITY OXYGEN, ALARM
+		*						- NO ALARM
+		
+*/
+{
+		if (!data.ac_line_status && data.psig_pressure_0 < ALARM_TANK_EMPTY_RED) {
+			// ALARM - RED ALERT - TANK EMPTY
+			set_alarm_state(ALARM_POWER_FAILURE_LOW_O2);
+		} 
+		else if (data.battery_voltage < battery_depletion)
+		{
+			set_alarm_state(ALARM_BATTERY_DEPLETION);
+		}
+
+		else if (data.o2_voltage < MPR_OXYGEN_PERCENT_MIN && data.slpm_flow_rate > minumum_o2_flow && OXGYEN_SENSOR_CONFIG) {
+			// ALARM - LOW QUALITY OXYGEN
+			set_alarm_state(ALARM_LOW_02_QUAL);
+		} 
+		else {
+			// ALARM - NONE
+			set_alarm_state(ALARM_NONE);
+			return 0;
+		}
+		return 1;
+}
+
+uint8_t check_for_technical_alarms()  
+/*
+		Technical Alarms - added in MPR V 111
+*/
+{
+	uint8_t tech_alarm = 0b0000;
+	if (data.mpr_state == FILL && (data.ac_load_0 > compressor_overcurrent || data.ac_load_0 < compressor_undercurrent || data.compressor_temperature > compressor_overtemp)){
+		// Compressor on AND (compressor outside current range OR compressor overtemp)
+		data.technical_alarm_status = ALARM_COMP_FAILURE;
+		tech_alarm |= 1 << 0;
+	} 
+	if (data.system_temperature > pcb_overtemp) {
+		data.technical_alarm_status = ALARM_PCB_OVER_TEMP;
+		tech_alarm |= 1 << 1;
+	} 
+	if (data.psig_pressure_1 > rotameter_overpressure || data.psig_pressure_1 <= roatmeter_underpressure){
+		// 
+		data.technical_alarm_status = ALARM_FLOW_CAL_ERR;
+		//tech_alarm |= 1 << 2;
+		tech_alarm |= 1 << 2;
+	} else {
+		//printf("no tech\r\n");
+	}
+	
+	// NEED TO IMPLIMENT ALARM_FLOW_LOW_PRESSURE
+	/*
+	if (data.mpr_state == FILL && data.)
+	technical_alarm_status = ALARM_FLOW_LOW_PRESSURE;
+	*/
+	
+	data.technical_alarm_status = tech_alarm;
+}
+
+uint8_t check_for_warning_alarms()
+/*
+		Warning alarm section - Added V 111
+*/
+{
+	if (data.battery_voltage <= battery_depletion_yield) {
+			data.warning_alarm_status = ALARM_BATTERY_DEPLETION_YIELD;
+	}
+	
+	else if (data.o2_time_remaining <= empty_tank_cutoff_yield_threshold && !data.ac_line_status && data.slpm_flow_rate > minumum_o2_flow) {
+		// ALARM - YEILD - TANK NEAR EMPTY
+		data.warning_alarm_status = ALARM_POWER_FAILURE_LOW_O2_YIELD;
+	}
+	else {
+		data.warning_alarm_status = ALARM_NONE;
+	}
+}
+
+uint8_t create_user_notification() 
+/*
+	Combine alarm conditions to create USER NOTIFICATION
+	
+	1 (Highest Severity): Transfer Patient to backup 
+	2: Monitor Patient, transfer if needed
+	3: Notify staff immediately
+*/
+{
+	if (data.alarm_status == ALARM_POWER_FAILURE_LOW_O2) {
+		// CASE 1
+		data.user_notification = 1;
+	}
+	else if (	data.alarm_status == ALARM_BATTERY_DEPLETION || \
+				data.alarm_status == ALARM_LOW_02_QUAL) {
+		// CASE 2				
+		data.user_notification = 2;
+	}
+	else if (	data.technical_alarm_status || \
+				data.sd_alarm_status == ALARM_SD_NOT_FOUND || \
+				data.sd_alarm_status == ALARM_SD_WRITE_ERROR) {
+		// CASE 3
+		data.user_notification = 3;
+	} else {
+		data.user_notification = 0;
+	}
+	
+}
+#endif	// V 111
+
+#if (MPR_VERSION_CONFIG == 100 || MPR_VERSION_CONFIG == 110)
 uint8_t check_for_alarms() 
 
 {
-	#ifdef MPR_SYSTEM_ARCHITECTURE
 		/*
 		 *	STRUCTURE
 		 *						- TANK EMPTY WITH NO POWER, ALARM
@@ -1222,50 +1803,8 @@ uint8_t check_for_alarms()
 			set_alarm_state(ALARM_NONE);
 			return 0;
 		}
-	#endif
-	
-	#ifdef PEDOX_V1_SETUP
-	/*
-	 *	STRUCTURE
-	 *						- AC MAINS ON, ALLOW AIRSEP TO ALARM
-	 *						- AC MAINS OFF,
-	 *							EMPTY TANK WITH NO POWER
-	 *							LOW QUALITY O2 ALARM
-	 *							ALARM OVERRIDE (NO ALARM)
-	 *
-	 */
-	
-	data.alarm_o2 = port_pin_get_input_level(AIRSEP_O2_ALARM_SENSE_PIN);
-	//data.ac_switch_status = false;
-	if (data.ac_switch_status) {
-		set_airsep_alarm_state(ALARM_ALLOW_AIRSEP_CTRL);
-		return 1;
-	} else {
-		// WHEN MAINS is OFF, the concentrator is not pumping thus we cannot reach over/under pressure
-		/*
-		if (data.psig_pressure_0 > AIRSEP_LPR_PRESSURE_MAX * overpressure_multiplier){
-			set_airsep_alarm_state(ALARM_HIGH_PRESSURE);
-			return 1;
-		}*/
-		// ALARMS should only occur during O2 flow. Ie the power can be off and SWITCH is off which closes
-		// the reservoir solenoid and shuts off o2 flow
-		//if (data.slpm_flow_rate > minumum_o2_flow) {
-			if (data.o2_time_remaining <= empty_tank_cutoff_time_remaining) {
-				set_airsep_alarm_state(ALARM_POWER_FAILURE_LOW_O2);
-				return 1;
-			}
-			
-			if (data.alarm_o2) {
-				set_airsep_alarm_state(ALARM_LOW_02_QUAL);
-				return 1;
-			}
-		//}
-		set_airsep_alarm_state(ALARM_NONE);
-		return 0;
-	}	
-	#endif
-	return 0;
 }
+#endif	// V 110
 
 void checkVAC(){
 	// check VAC state, update data structure
@@ -1273,6 +1812,7 @@ void checkVAC(){
 	data.ac_line_status = !port_pin_get_input_level(VAC_PRE_INTERRUPT_PIN);
 	data.ac_switch_status = !port_pin_get_input_level(VAC_POST_INTERRUPT_PIN);
 	
+	// change LCD backlight if on battery power
 	if (data.ac_line_status) {
 		set_power_state(FULL_POWER);
 	} else {
@@ -1432,6 +1972,7 @@ void config_gpio() {
 		tcc_enable(&tcc_instance);
 		*/
 		
+		#ifdef PEDOX_V2_SETUP
 		port_get_config_defaults(&pin_conf);
 		/* Edit config to set the pin as output */
 		//pin_conf.direction = PORT_PIN_DIR_OUTPUT;
@@ -1451,6 +1992,7 @@ void config_gpio() {
 		port_get_config_defaults(&pin_conf);
 		/* Edit config to set the pin as output */
 		pin_conf.direction = PORT_PIN_DIR_OUTPUT;
+		
 		
 		/* Set config */
 		port_pin_set_config(SOL2, &pin_conf);
@@ -1593,8 +2135,103 @@ void config_gpio() {
 		extint_register_callback(checkVAC, VAC_POST_INTERRUPT, EXTINT_CALLBACK_TYPE_DETECT);
 		extint_chan_enable_callback(VAC_POST_INTERRUPT, EXTINT_CALLBACK_TYPE_DETECT);
 		*/
+		#endif
+		
+		#ifdef PEDOX_V4_SETUP
+		port_get_config_defaults(&pin_conf);
+		/* Edit config to set the pin as output */
+		//pin_conf.direction = PORT_PIN_DIR_OUTPUT;
+		
+		/* Set config */
+		//port_pin_set_config(BUZZER_CTRL_PIN, &pin_conf);
+		//port_pin_set_output_level(BUZZER_CTRL_PIN, false);
+		
+		port_get_config_defaults(&pin_conf);
+		/* Edit config to set the pin as output */
+		pin_conf.direction = PORT_PIN_DIR_OUTPUT;
+		
+		/* Set config */
+		port_pin_set_config(SOL0, &pin_conf);
+		port_pin_set_output_level(SOL0, false);
+
+		port_get_config_defaults(&pin_conf);
+		/* Edit config to set the pin as output */
+		pin_conf.direction = PORT_PIN_DIR_OUTPUT;
+		
+		/* Set config */
+		port_pin_set_config(SOL1, &pin_conf);
+		port_pin_set_output_level(SOL1, false);
+
+		
+		port_get_config_defaults(&pin_conf);
+		/* Edit config to set the pin as output */
+		pin_conf.direction = PORT_PIN_DIR_OUTPUT;
+		
+		/* Set config */
+		port_pin_set_config(SSR0, &pin_conf);
+		port_pin_set_output_level(SSR0 ,false);
+		
+		port_get_config_defaults(&pin_conf);
+		/* Edit config to set the pin as output */
+		pin_conf.direction = PORT_PIN_DIR_OUTPUT;
+		
+		/* Set config */
+		port_pin_set_config(SSR1, &pin_conf);
+		port_pin_set_output_level(SSR1 ,false);
+		
+		port_get_config_defaults(&pin_conf);
+		/* Edit config to set the pin as output */
+		pin_conf.direction = PORT_PIN_DIR_OUTPUT;
+		
+		/* Set config */
+		port_pin_set_config(SSR2, &pin_conf);
+		port_pin_set_output_level(SSR2 ,false);
+		
+		port_get_config_defaults(&pin_conf);
+		/* Edit config to set the pin as output */
+		pin_conf.direction = PORT_PIN_DIR_OUTPUT;
+		
+		/* Set config */
+		port_pin_set_config(SSR3, &pin_conf);
+		port_pin_set_output_level(SSR3 ,false);
+		
+		
+		port_get_config_defaults(&pin_conf);
+		/* Edit config to set the pin as output */
+		pin_conf.direction = PORT_PIN_DIR_OUTPUT;
+		
+		/* Set config */
+		port_pin_set_config(FT_VM800_PWRDWN_PIN, &pin_conf);
+		port_pin_set_output_level(FT_VM800_PWRDWN_PIN, true);
+		
+		
+		port_get_config_defaults(&pin_conf);
+
+		/* Edit config to set the pin as output */
+		pin_conf.direction = PORT_PIN_DIR_INPUT;
+		pin_conf.input_pull = PORT_PIN_PULL_NONE;
+		
+		/* Set config on Slave Select pin */
+		port_pin_set_config(VAC_PRE_INTERRUPT_PIN, &pin_conf);
+		
+		
+		port_get_config_defaults(&pin_conf);
+
+		// Edit config to set the pin as output 
+		pin_conf.direction = PORT_PIN_DIR_INPUT;
+		pin_conf.input_pull = PORT_PIN_PULL_NONE;
+		
+		// Set config on Slave Select pin
+		port_pin_set_config(VAC_POST_INTERRUPT_PIN, &pin_conf);
+		
+		system_interrupt_priority_level eic_level = system_interrupt_get_priority(SYSTEM_INTERRUPT_MODULE_EIC);
+		printf("EIC Priority: %d\r\n",(int)eic_level);
+		
+		#endif
 	#endif
 }
+
+
 /*
 float read_adc(){
 	
@@ -1617,6 +2254,34 @@ float read_adc(uint8_t ch) {
 	}
 	
 	return adc.getValue();
+}
+
+float read_adc_current(uint8_t ch) 
+/*
+	INPUT:	(uint8_t) ch - ADC channel number
+	RETURN: (float) - Irms current, convert output voltage of current transformer
+*/
+{
+	
+	// read ADC channels, I dont like WAITING for read to finish
+	adc.set_positive_pin(ch);
+	adc.read_asyc();
+	
+	while (L21_ADC::adc_read_done == false) {
+	}
+	static float value[ADC_SAMPLES_MAX];
+	
+	// get ADC storage array
+	adc.getValueArray(value);
+	float sum = 0;
+	for (int i = 0; i < ADC_SAMPLES_MAX; i++) {
+		// convert according to DATASHEET
+		sum += pow(((value[i] / A_CONV - 2.5)),2);
+	}
+	sum /= (float)ADC_SAMPLES_MAX; //500.0f
+	
+	sum = sqrt(sum);
+	return (sum / 0.047f);
 }
 
 void config_adc(){
@@ -2042,6 +2707,16 @@ float conv_adc_to_o2(float adc_val,float conv_factor) {
 	return (adc_val * conv_factor) + O2_OFFSET;
 }
 
+float conv_adc_to_batt(float adc_val, float conv_factor) {
+	return (adc_val / conv_factor);
+}
+
+float conv_adc_to_amps(float adc_val, float conv_factor) {
+	// F01P15 has linear characteristic curve, compensate for slope 
+	// offset is for single-ended reading with bidirectional current
+	return (((adc_val / conv_factor) - 2.5) / 0.1416);
+}
+
 // keep track of LM_SIZE previous readings to create a WINDOW average
 // helper function
 float running_average(float M)
@@ -2116,7 +2791,19 @@ bool fill_rate_calc(float M, bool refresh){
 	}
 }
 
-float fill_slope_calc(float M,uint8_t cmd) {
+float fill_slope_calc(float M,uint8_t cmd) 
+/*
+	Needs to be reconfigured for CHECKIN tmElements_t
+	this would allow exact time elapsed calculation. Right now,
+	"count" is based on having a perfect interval of 4 seconds which does
+	not happen.
+	- approximate 4 minute COMPRESSORE SHUTOFF time, which is not based on 
+	any data. Ideally, this TIMEOUT is based on optimum compressor cycling
+	for longevity  
+	- PSIG/time change needs to incorporate different RESERVOIR volumes.
+	0.75/200s is based on 30G tank
+*/
+{
 	#define LM_SIZE 50
 	static float LM[LM_SIZE];
 	static BYTE index = 0;
@@ -2161,3 +2848,4 @@ float fill_slope_calc(float M,uint8_t cmd) {
 	
 	return logic;
 }
+

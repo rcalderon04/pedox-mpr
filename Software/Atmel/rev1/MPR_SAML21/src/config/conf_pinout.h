@@ -13,8 +13,13 @@
 
 //#define PEDOX_1A_PINOUT
 
-#define PEDOX_V2_SETUP		// MPR
-//#define PEDOX_V1_SETUP	// LPR
+/* MPR_r4 Pinout*/
+#define PEDOX_V4_SETUP		// MPR - Philips
+
+//#define PEDOX_V2_SETUP	// MPR - IVL
+
+
+//#define PEDOX_V1_SETUP	// LPR - IVL
 
 
 

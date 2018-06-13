@@ -184,7 +184,7 @@ void SCREEN_KEYPAD_SET::ProcessIncomingTouch(uint8_t tag)
 			break;
 		case (TAG_SETBUTTON):
 			// update DATA structure
-			set_lpr_info(tempholder);
+			set_reservoir_size(tempholder);
 			//data.total_reservoir_volume = tempholder;
 			// redefine TEMP ptr
 			temp_value = &data.total_reservoir_volume;

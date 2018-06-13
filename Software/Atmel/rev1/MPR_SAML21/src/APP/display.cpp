@@ -2,7 +2,7 @@
  * display.cpp
  *
  * Created: 2/9/2016 2:22:52 PM
- *  Author: sghionea
+ *  Author: rcalderon
  */ 
 
 
