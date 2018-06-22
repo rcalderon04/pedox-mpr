@@ -60,6 +60,7 @@ std::vector<uint8_t> rxBuff;				// vector for USART parsing
 APP_DATA data;								// global data structure
 APP_HEADERS dHeaders;						// global data header, for SD
 flags_t flags;								// global flag structure
+technical_alarm_struct tAlarmStruct;		// technical alarm logic holder
 
 AC_LOAD ac_rms;								// AC load structure
 
@@ -794,8 +795,11 @@ void eval_state(){
 	
 	//data.ac_line_status 
 	static float pressure_threshold = MPR_MAX_TANK_PRESSURE;
-	if (!(data.ac_switch_status && data.ac_line_status)) {
+	
+	if (!(data.ac_switch_status && data.ac_line_status) || tAlarmStruct.failure_drain_flag) {
 		set_state(DRAIN);
+	}else if (tAlarmStruct.failure_bypass_flag) {
+		set_state(BYPASS);
 	}else{
 		/*
 		Want to minimize Compressor switching, either use a window average or use a 
@@ -896,6 +900,8 @@ void set_state(state_machine_t mpr_state) {
 				for (uint8_t i = 0; i < 4; i++) {
 					port_pin_set_output_level(ac_loads_array[i],false);
 				}
+				//open tank solenoid
+				port_pin_set_output_level(SOL_RESERVOIR_ISOLATION,false);
 				//port_pin_set_output_level(SSR0,false);
 				//port_pin_set_output_level(SSR1,false);
 				//port_pin_set_output_level(SSR2,false);
@@ -1227,6 +1233,7 @@ void acquireLogCallback()
  * 3. increment ALARM
  */
 {
+		
 	printf("TRIGGER!\r\n");
 	
 	// reset watchdog timer
@@ -1293,6 +1300,32 @@ void acquireLogCallback()
 		
 		// check for technical alarms
 		check_for_technical_alarms();
+				
+		// technical alarm TIMEOUT flag - sets system timeout sequence for compressor error
+		if ((data.technical_alarm_status & 0x1) && !tAlarmStruct.failure_bypass_flag) {
+			tAlarmStruct.failure_bypass_flag = true;
+			tAlarmStruct.failure_bypass_time = time;
+		}
+		if (tAlarmStruct.failure_bypass_flag) {
+			
+			// check elapsed time
+			time_t sTime = makeTime(tAlarmStruct.failure_bypass_time);
+			time_t nTime = makeTime(time);
+			
+			unsigned long int elapsedMinutes = numberOfMinutes(nTime) - numberOfMinutes(sTime);
+			
+			// reset bypass flag when ELAPSED TIMEOUT and COMPRESSOR TEMPERATURE within operating range
+			if (elapsedMinutes >= failure_bypass_timeout && data.compressor_temperature <= compressor_overtemp) {
+				tAlarmStruct.failure_bypass_flag = false;
+			}
+		}
+		
+		// technical alarm FLAG - PCB over-temperature, switch to DRAIN mode
+		if (data.technical_alarm_status & 0x2) {
+			tAlarmStruct.failure_drain_flag = true;
+		} else {
+			tAlarmStruct.failure_drain_flag = false;
+		}
 		
 		// check for warning alarms
 		check_for_warning_alarms();
@@ -1702,16 +1735,16 @@ uint8_t check_for_technical_alarms()
 	uint8_t tech_alarm = 0b0000;
 	if (data.mpr_state == FILL && (data.ac_load_0 > compressor_overcurrent || data.ac_load_0 < compressor_undercurrent || data.compressor_temperature > compressor_overtemp)){
 		// Compressor on AND (compressor outside current range OR compressor overtemp)
-		data.technical_alarm_status = ALARM_COMP_FAILURE;
+		//data.technical_alarm_status = ALARM_COMP_FAILURE;
 		tech_alarm |= 1 << 0;
 	} 
 	if (data.system_temperature > pcb_overtemp) {
-		data.technical_alarm_status = ALARM_PCB_OVER_TEMP;
+		//data.technical_alarm_status = ALARM_PCB_OVER_TEMP;
 		tech_alarm |= 1 << 1;
 	} 
 	if (data.psig_pressure_1 > rotameter_overpressure || data.psig_pressure_1 <= roatmeter_underpressure){
 		// 
-		data.technical_alarm_status = ALARM_FLOW_CAL_ERR;
+		//data.technical_alarm_status = ALARM_FLOW_CAL_ERR;
 		//tech_alarm |= 1 << 2;
 		tech_alarm |= 1 << 2;
 	} else {
@@ -1721,7 +1754,7 @@ uint8_t check_for_technical_alarms()
 	// NEED TO IMPLIMENT ALARM_FLOW_LOW_PRESSURE
 	/*
 	if (data.mpr_state == FILL && data.)
-	technical_alarm_status = ALARM_FLOW_LOW_PRESSURE;
+	tech_alarm |= 1 << 3;
 	*/
 	
 	data.technical_alarm_status = tech_alarm;

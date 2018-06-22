@@ -59,12 +59,21 @@ const float minumum_o2_flow						= 0.4;					// LPM
 const float ALARM_TANK_EMPTY_RED				= 15;	// PSIG			//(MPR_MAX_TANK_PRESSURE * .03);
 const float compressor_overcurrent				= 5;	// amps
 const float compressor_undercurrent				= .5;	// amps
-const float compressor_overtemp					= 50;	// celcius
-const float pcb_overtemp						= 50;	// celcius
+const float compressor_overtemp					= 45;	// Celsius
+const float pcb_overtemp						= 50;	// Celsius
 const float battery_depletion_yield				= 3.5;	// volts
 const float battery_depletion					= 3.4;	// volts
 const float rotameter_overpressure				= 30;	// psig
 const float roatmeter_underpressure				= 15;	// psig
+
+#define failure_bypass_timeout			15			// minutes
+
+struct technical_alarm_struct {
+	bool failure_bypass_flag = false;
+	bool failure_drain_flag = false;
+	tmElements_t failure_bypass_time;
+};
+extern technical_alarm_struct tAlarmStruct;
 
 
 enum alarm_state {

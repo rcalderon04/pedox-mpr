@@ -87,7 +87,7 @@
 
 #define		MPR_VERSION					"1.1.1"
 #define		SYSTEM_CONFIG				"PHILIPS"
-#define		OXGYEN_SENSOR_CONFIG		false
+#define		OXGYEN_SENSOR_CONFIG		true
 //#define		MPR_VERSION_CONFIG			111
 
 #else
