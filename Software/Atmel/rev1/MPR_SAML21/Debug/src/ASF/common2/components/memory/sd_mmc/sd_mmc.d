@@ -181,7 +181,8 @@ src/ASF/common2/components/memory/sd_mmc/sd_mmc.d \
  ../src/ASF/sam0/drivers/tcc/tcc.h ../src/ASF/sam0/drivers/wdt/wdt.h \
  ../src/ASF/sam0/drivers/wdt/wdt_callback.h \
  ../src/ASF/sam0/drivers/wdt/wdt.h \
- ../src/ASF/sam0/drivers/wdt/wdt_callback.h \
+ ../src/ASF/sam0/drivers/wdt/wdt_callback.h ../src/config/conf_gpio.h \
+ ../src/config/conf_ft800.h \
  ../src/ASF/common2/components/memory/sd_mmc/sd_mmc_protocol.h \
  ../src/ASF/common2/components/memory/sd_mmc/sd_mmc.h \
  ../src/ASF/common2/components/memory/sd_mmc/sd_mmc_spi.h
@@ -563,6 +564,10 @@ c:\program\ files\ (x86)\atmel\studio\7.0\toolchain\arm\arm-gnu-toolchain\arm-no
 ../src/ASF/sam0/drivers/wdt/wdt.h:
 
 ../src/ASF/sam0/drivers/wdt/wdt_callback.h:
+
+../src/config/conf_gpio.h:
+
+../src/config/conf_ft800.h:
 
 ../src/ASF/common2/components/memory/sd_mmc/sd_mmc_protocol.h:
 

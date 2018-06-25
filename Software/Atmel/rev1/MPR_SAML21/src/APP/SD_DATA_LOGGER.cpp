@@ -48,8 +48,9 @@ bool SD_DATA_LOGGER::SD_isConnected()
 			break;
 		case SD_MMC_ERR_UNUSABLE:
 			// attempt to MOUNT
-			this->mount();
-			this->isConnected = true;
+			//this->mount();
+			//this->isConnected = true;
+			this->isConnected = false;
 			break;
 		case SD_MMC_ERR_NO_CARD:
 			// device removed, unmount
@@ -361,7 +362,9 @@ int SD_DATA_LOGGER::init()
 *		0:  card install success
 */
 {
-	sd_mmc_init();
+	sd_mmc_init();	
+	sd_mmc_spi_init();
+	
 	this->slotNumber = 0;
 	
 	delay_ms(30);

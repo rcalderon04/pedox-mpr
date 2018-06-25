@@ -159,7 +159,7 @@ PEDOX_V4_SETUP
 #define COMPRESSOR_CTRL					SSR1
 #define CONCENTRATOR_CTRL_2				SSR2
 
-const uint8_t ac_loads_array[4] = {SSR0,SSR1,SSR2,SSR3};
+static const uint8_t ac_loads_array[4] = {SSR0,SSR1,SSR2,SSR3};
 
 
 #define SOL_HIGH_PRESSURE_RELIEF		SOL0
@@ -167,9 +167,9 @@ const uint8_t ac_loads_array[4] = {SSR0,SSR1,SSR2,SSR3};
 
 
 #define EXT2_IOXPLAINED_LED				PIN_PB12
-#define LED3							PIN_PB13
-#define LED2							PIN_PB10
-#define LED1							PIN_PB12
+#define LED3							EXT2_PIN_7
+#define LED2							EXT3_PIN_8
+#define LED1							EXT3_PIN_7
 
 // Oxygen Sensor
 #define O2_ADC_CH						15
