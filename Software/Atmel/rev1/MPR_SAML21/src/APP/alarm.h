@@ -44,8 +44,8 @@ enum alarm_state {
 
 #if (MPR_VERSION_CONFIG == 111)
 
-#define LOW_O2_QUAL_ALARM_DIVISOR		16			// 1/16 duty
-#define LOW_BATTERY_ALARM_DIVISOR		16			// 1/16 duty
+#define LOW_O2_QUAL_ALARM_DIVISOR		12			// 1/16 duty
+#define LOW_BATTERY_ALARM_DIVISOR		12			// 1/16 duty
 #define LOW_O2_YIELD_ALARM_DIVISOR		8			// 1/8 duty
 #define LOW_O2_ALARM_DIVISOR			1			// CONTINIUOUS
 #define NONE_ALARM_DIVISOR				0			// OFF
@@ -56,17 +56,24 @@ const float overpressure_multiplier				= 1.2;
 const float empty_tank_cutoff_time_remaining	= 5;	// minutes
 const float empty_tank_cutoff_yield_threshold	= 15;	// minutes
 const float minumum_o2_flow						= 0.4;					// LPM
-const float ALARM_TANK_EMPTY_RED				= 15;	// PSIG			//(MPR_MAX_TANK_PRESSURE * .03);
+const float ALARM_TANK_EMPTY_RED				= 20;	// PSIG			//(MPR_MAX_TANK_PRESSURE * .03);
 const float compressor_overcurrent				= 5;	// amps
-const float compressor_undercurrent				= .5;	// amps
+const float compressor_undercurrent				= .2;	// amps
 const float compressor_overtemp					= 45;	// Celsius
 const float pcb_overtemp						= 50;	// Celsius
 const float battery_depletion_yield				= 3.5;	// volts
 const float battery_depletion					= 3.4;	// volts
+const float battery_depletion_hysteresis		= 3.5;	// volts
 const float rotameter_overpressure				= 30;	// psig
 const float roatmeter_underpressure				= 15;	// psig
 
-#define failure_bypass_timeout			15			// minutes
+#define failure_bypass_timeout			900			// seconds
+#define O2_VENT_TIMEOUT					9			// seconds, allow FANS time to vent chamber in case of O2 leak
+
+struct oxygen_vent_struct {
+	bool was_power_outage = true;
+};
+extern oxygen_vent_struct oxygenVent;
 
 struct technical_alarm_struct {
 	bool failure_bypass_flag = false;
@@ -74,7 +81,6 @@ struct technical_alarm_struct {
 	tmElements_t failure_bypass_time;
 };
 extern technical_alarm_struct tAlarmStruct;
-
 
 enum alarm_state {
 	ALARM_NONE = 0,
@@ -97,6 +103,13 @@ enum alarm_state {
 	ALARM_FLOW_LOW_PRESSURE
 };
 
+#define ALARM_POWER_FAILURE_LOW_O2_CRITICAL_MSK		1 << 0
+#define ALARM_BATTERY_DEPLETION_CRITICAL_MSK		1 << 1
+#define ALARM_LOW_02_QUAL_CRITICAL_MSK				1 << 2
+
+#define ALARM_COMP_FAILURE_TECHNICAL_MSK			1 << 0
+#define ALARM_PCB_OVER_TEMP_TECHNICAL_MSK			1 << 1
+#define ALARM_FLOW_CAL_ERR_TECHNICAL_MSK			1 << 2
 #endif
 
 #endif /* ALARM_H_ */

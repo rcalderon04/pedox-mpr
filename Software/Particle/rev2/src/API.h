@@ -8,6 +8,7 @@
 #include "Spark-Websockets.h"
 #include "state_machine.h"
 #include "CellLocate.h"
+#include "command_set.h"
 #include <vector>
 #include <string>
 #include "ArduinoJson.h"
@@ -22,7 +23,9 @@
 #define SD_CLOUD_SYNC_INTERVAL_DEFAULT  15000
 #define SD_BACKUP_INTERVAL_DEFAULT      10000
 #define ENV_READ_INTERVAL_DEFAULT       1000
-#define HEROKU_SEND_COUNT               2      // messages received before sending
+#define HEROKU_SEND_COUNT               1      // messages received before sending
+
+#define SLEEP_LENGTH                    30    // seconds
 
 #define WATCHDOG_TIMEOUT                100000
 #define PING_TIMEOUT                    60000
@@ -139,7 +142,6 @@ struct json_t {
 
 extern json_t TSjson;
 
-
 //TSjson.api_key = "blah";//"H6SBZRQMULDQ57E2";
 
 void stateHandler();
@@ -177,6 +179,7 @@ int cloudGenericRouter(String command);
 void lprSerialHandler(char *s);
 void serial_router();
 void serialRXhandler(int msg, std::vector<uint8_t> *buff);
+void notify_sleep_status();
 
 int compareTS(char* oTs);
 //void onMessage(WebSocketClient client, char* message);

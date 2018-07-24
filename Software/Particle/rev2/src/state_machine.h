@@ -8,6 +8,7 @@ enum system_state {
   TO_DFU,
   TO_SAFEMODE,
   TO_HEROKU,
+  TO_SLEEP,
 };
 
 #endif

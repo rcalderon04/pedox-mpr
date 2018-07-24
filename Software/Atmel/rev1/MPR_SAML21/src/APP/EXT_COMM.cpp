@@ -88,6 +88,19 @@ void EXT_COMM::configure_usart_callbacks(usart_callback_t (write_callback), usar
 	usart_enable_callback(&usart_instance, USART_CALLBACK_BUFFER_RECEIVED);
 	//! [setup_enable_callbacks]
 }
+/*
+void EXT_COMM::write(std::string str) {
+	//uint8_t string[] = "Hello World!\r\n";
+	// figure out SIZEOF for proper amount to send
+	this->write(str.c_str());
+	//const uint8_t * cbuff = static_cast<const uint8_t *>(str.c_str());
+	//usart_write_buffer_wait(&usart_instance, cbuff, sizeof(cbuff));
+}*/
+
+void EXT_COMM::write(const char *string) { 
+	// figure out SIZEOF for proper amount to send
+	usart_write_buffer_wait(&usart_instance, (const uint8_t*)string, strlen(string));
+}
 
 void EXT_COMM::write(char *string) {
 	//uint8_t string[] = "Hello World!\r\n";

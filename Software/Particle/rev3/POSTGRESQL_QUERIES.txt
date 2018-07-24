@@ -1,0 +1,19 @@
+
+
+SELECT id, data FROM "public"."DataReadings" WHERE data is not null Order By Id
+
+SELECT id,data FROM "public"."DataReadings" WHERE id > 200 AND data is not null Order By Id
+
+
+// filter by timestamp
+SELECT * FROM "public"."DataReadings" WHERE data ->> 'timestamp' > '20161019T170136' order by id desc
+
+// filter by KEY fields inside DATA table column
+SELECT * FROM "public"."DataReadings" WHERE data ?& array['flow','timestamp'] order by id desc
+
+// filter by DEVICE NAME
+Select * From "public"."DataReadings" WHERE identification ->> 'name' = 'pedox_electron_1' Order By Id Desc;
+
+Select * From "public"."DataReadings" WHERE event ->> 'id' = 'reset/lpr' order by id DESC;
+
+

@@ -253,9 +253,8 @@ loadIVLData = 1;
                 %tNoPower = sum(~powerArray)  / 60;
                 tPower = sum(powerArray);
                 
+                tFill = sum(simplePowerTimeseries.powerCycle(logical(fillArray),2)) * 60;
                 
-                
-    
                 output(ii).CDF.performanceCDF = performance_CDF;
                 output(ii).CDF.performancePDF = performance_PDF;
                 output(ii).CDF.performanceOccurance = performanceOutageOccuranceCDF;
@@ -273,8 +272,10 @@ loadIVLData = 1;
                 output(ii).oxygen.tPower = tPower;
                 output(ii).oxygen.tNoPower = tNoPower;
                 output(ii).oxygen.tTotal = t(end);
-                output(ii).oxygen.percentOxygenOutageTime = totalMinutes_oxygenoutage / output(ii).oxygen.tPower * 100;
+                output(ii).oxygen.tFill = tFill;
+                output(ii).oxygen.tFillPerWeek = tFill / (t(end) / 10080);
                 output(ii).oxygen.resCoveragePercent = (tNoPower - totalMinutes_oxygenoutage) / tNoPower;
+                output(ii).oxygen.percentOxygenOutageTime = 1 - output(ii).oxygen.resCoveragePercent;
                 
                 %output.modeloutput = struct;
                 output(ii).modeloutput.percentTimeEmptyDuringOutage = timedead;
@@ -282,6 +283,7 @@ loadIVLData = 1;
                 output(ii).modeloutput.powerTimeOn = timeon / 60;
                 output(ii).modeloutput.reservoirEmptyCount = OutageZero;
                 output(ii).modeloutput.powerOutageCount = TotalOutage;
+                
                 output(ii).modeloutput.modeltimeseries_raw = [t;p];
                 output(ii).modeloutput.modeltimeseries.date = simplePowerTimeseries.timestamp(1);
                 output(ii).modeloutput.modeltimeseries.pressure = p;

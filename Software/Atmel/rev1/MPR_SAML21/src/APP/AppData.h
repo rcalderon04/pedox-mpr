@@ -10,7 +10,10 @@
 #define APPDATA_H_
 #include "conf_pinout.h"
 #include "conf_board.h"
+#include "TimeLib.h"
 #include <stdint.h>
+#include <vector>
+#include <string>
 
 #ifdef LPR_SYSTEM_ARCHITECTURE
 const float KEG_VOLUME					= 58.67;		// half barrel, [L]
@@ -40,8 +43,8 @@ const uint8_t MPR_OXYGEN_PERCENT_MIN		= 82;			// O2 %
 #elif (MPR_VERSION_CONFIG == 111)
 
 const float MPR_ROTAMETER_OUT_OF_SPEC		= 15;			// PSIG
-const float MPR_MAX_TANK_PRESSURE			= 149.5;		// PSIG
-const float MPR_HYSTERESIS_RESTART_PRESSURE	= 135;			// PSIG
+const float MPR_MAX_TANK_PRESSURE			= 100;			// PSIG
+const float MPR_HYSTERESIS_RESTART_PRESSURE	= 85;			// PSIG
 const float MPR_BACKPRESSURE_MIN			= 20;			// PSIG
 const float MPR_COMP_START_PRESSURE_MIN		= 12;			// PSIG
 const uint8_t MPR_OXYGEN_PERCENT_MIN		= 82;			// O2 %
@@ -67,10 +70,12 @@ const uint8_t OXYGEN_MOLAR_MASS			= 32;			// g/mol
 #define LED_ON							false
 #define LED_OFF							true
 
-#define API_ALARM_INTERVAL				4		// seconds
+#define API_ALARM_INTERVAL				6		// seconds
 #define API_LOG_INTERVAL_ALARM			ALARM_1
 
-#define API_CELLULAR_SEND_INTERVAL		15   // iterations of ALARM
+#define API_COMP_OPTIMIZE_TIMEOUT		240		// seconds
+
+#define API_CELLULAR_SEND_INTERVAL		1		// minutes
 
 #define API_LOCAL_REC_TIMEOUT			10
 
@@ -143,6 +148,8 @@ struct APP_HEADERS
 // APP data displayed and logged
 struct APP_DATA
 {
+	
+	// Recorded information
 	float slpm_flow_rate;
 	float psig_pressure_0;
 	float psig_pressure_1;
@@ -176,6 +183,8 @@ struct APP_DATA
 	float battery_voltage;
 	uint8_t user_notification;
 	
+	// helper data storage
+	tmElements_t callbackTime;
 };
 
 // SD file Headers, CSV header
@@ -220,6 +229,20 @@ struct AC_LOAD {
 	uint8_t idx_ac3;
 };
 
+struct SYSTEM_TIME {
+	time_t callback_time;
+	time_t oxygen_vent_start_time = 0;
+	
+};
+extern SYSTEM_TIME sys_time;
+
+
+struct CELLULAR_DATA {
+	bool awake = true;
+	std::vector<std::string> data;
+};
+extern CELLULAR_DATA cellular;
+
 #endif
 
 struct flags_t {
@@ -231,5 +254,6 @@ struct flags_t {
 extern APP_HEADERS dHeaders;
 extern APP_DATA data;
 extern AC_LOAD ac_rms;
+
 
 #endif /* APPDATA_H_ */

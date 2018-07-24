@@ -29,6 +29,10 @@ if ~isempty(nopoweridx)
             idxSeg = [idxSeg,outageMatrix(kk,2):outageMatrix(kk,3)];
             
         end
+        
+        % REMOVED [1] minute OUTAGES, not sure why I added them in the
+        % first place as they are just SINGLE points in time (ie. single
+        % data point entry) with OUTAGE. 
         % compare all outages with 2+ length segments
         c = ismember(iidx,idxSeg);
         % combine to single array
@@ -39,13 +43,16 @@ if ~isempty(nopoweridx)
             % reformat to match findseq output
             smallOutage(i,:) = [0,isolatedEvents(i),isolatedEvents(i),1];
         end
-        outageMatrix = [outageMatrix;smallOutage];
-        [~,nIdx] = sort(outageMatrix(:,2));
-        outageMatrix = outageMatrix(nIdx,:);
         
-        for kk=1:length(outageMatrix)
-            powerOutage(kk) = sum(minutes(data(outageMatrix(kk,2):outageMatrix(kk,3),:).duration));
-        end
+%         outageMatrix = [outageMatrix;smallOutage];
+%         [~,nIdx] = sort(outageMatrix(:,2));
+%         outageMatrix = outageMatrix(nIdx,:);
+%         
+%         for kk=1:length(outageMatrix)
+%             powerOutage(kk) = sum(minutes(data(outageMatrix(kk,2):outageMatrix(kk,3),:).duration));
+%         end
+        
+        powerOutage = outageMatrix(:,4);
         
         totalMinutes_poweroutage = sum(powerOutage);
         
@@ -65,7 +72,8 @@ if ~isempty(nopoweridx)
             powerOutageOccuranceCDF = c.Values;
             
             
-            power_PDF = counts .* TimeBin_p ./ totalMinutes_poweroutage;
+            %power_PDF = counts .* TimeBin_p ./ totalMinutes_poweroutage;
+            power_PDF = c.BinCounts .* TimeBin_p ./ totalMinutes_poweroutage;
             power_CDF = cumsum(power_PDF);
             runningOutage = cumsum(c.BinCounts .* TimeBin_p);
             
@@ -78,7 +86,7 @@ if ~isempty(nopoweridx)
             power_median = median(powerOutage(pb1));
         else
             powerOutage = 0;
-            totalMinutes_poweroutage = 0;
+            totalMinutes_poweroutage = 0;cum
             power_PDF = 0;
             power_CDF = 0;
             powerOutageOccuranceCDF = 0;
@@ -106,7 +114,7 @@ if ~isempty(nopoweridx)
     
     output.power.tPower = tPower;
     output.power.tTotal = t(end);
-    output.power.percentOutageTime = totalMinutes_poweroutage / tPower * 100;
+    output.power.percentOutageTime = totalMinutes_poweroutage / tTotal * 100;
     
 end
 

@@ -1,6 +1,5 @@
 
 #include "API.h"
-#include "command_set.h"
 
 // make INTEGRAGE WEBHOOK have API_KEY value hardcoded
 // let this file send LESS DATA and doesn't tie FIRMWARE to thingspeak channel
@@ -25,6 +24,7 @@ CellLocate cl;
 bool timestampUpdateFlag = false;
 WebSocketClient client;
 WebSocketClient report;
+
 
 Subscriber pSubscriber = Subscriber();
 json_t TSjson;
@@ -282,6 +282,7 @@ void serialRXhandler(int msg, std::vector<uint8_t> *buff) {
       TSjson.msgSize = i-1; // full message minus COMMAND index
       i = 0;
       bool sendLogic = false;
+      bool sleepLogic = false;
 
       // JSON creator
       //createJson();
@@ -289,7 +290,7 @@ void serialRXhandler(int msg, std::vector<uint8_t> *buff) {
       //buff->clear();
       // send
       //Serial.println("Creating STRING");
-      String jsonMsg0,jsonMsg1;
+      String jsonMsg0,jsonMsg1,dd,jsonTest,s;
       enum serial_commands command = static_cast<serial_commands>(TSjson.testArray[TSjson.msgSize].toInt());
       switch (command) {
         case COMMAND_GENERIC_EVENT:
@@ -314,10 +315,9 @@ void serialRXhandler(int msg, std::vector<uint8_t> *buff) {
         case COMMAND_DATA:
           Serial.println("COMMAND_DATA");
           // create JSON
-          String jsonTest;
           generateJSON(jsonTest,TSjson.testArray,TSjson.dataMsgHeader,TSjson.msgSize);
           wrapJsonTableColumn(jsonTest,"data");
-          String dd = "{\"id\":\"update/data\"}";
+          dd = "{\"id\":\"update/data\"}";
           wrapJsonTableColumn(dd,"event");
           concatJson(jsonTest,dd);
 
@@ -328,7 +328,7 @@ void serialRXhandler(int msg, std::vector<uint8_t> *buff) {
           //csv2Json();
 
           // Store TIMESTAMP for later check
-          String s = TSjson.testArray[LPR_TIMESTAMP_IDX];
+          s = TSjson.testArray[LPR_TIMESTAMP_IDX];
           s.toCharArray(TSjson.msg[LPR_TIMESTAMP_IDX], 16);
           static uint8_t sendIntervalCounter = 0;
           sendIntervalCounter += 1;
@@ -337,6 +337,13 @@ void serialRXhandler(int msg, std::vector<uint8_t> *buff) {
             sendIntervalCounter = 0;
           }
           break;
+        case COMMAND_PARTICLE_SLEEP:
+          sendLogic = false;
+          sleepLogic = true;
+        break;
+        case QUERY_PARTICLE_AWAKE:
+          notify_sleep_status();
+        break;
       }
 
       //TSjson.msg[LPR_TIMESTAMP_IDX] = TSjson.testArray[LPR_TIMESTAMP_IDX].c_str();
@@ -349,6 +356,9 @@ void serialRXhandler(int msg, std::vector<uint8_t> *buff) {
       }else {
         clearFields();
         TSjson.fullMsg2Send = "";
+      }
+      if (sleepLogic) {
+        State = TO_SLEEP;
       }
       //publishJSON();
       //push2Heroku();
@@ -372,6 +382,15 @@ void serial_router() {
   while (Serial1.available() > 0) {
     serialRXhandler(Serial1.read(),&rxBuffer1);
   }
+}
+
+void notify_sleep_status() {
+  // notify MASTER of AWAKEN
+  String toPrint;
+  uint8_t command = static_cast<uint8_t>(COMMAND_WIRELESS_AWAKE);
+  toPrint.concat(String(command));
+  toPrint.concat(String(",\n"));
+  Serial1.write(toPrint);
 }
 
 uint8_t cloud_connection_handler() {

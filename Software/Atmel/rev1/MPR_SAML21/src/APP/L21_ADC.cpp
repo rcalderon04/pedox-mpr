@@ -245,7 +245,7 @@ void L21_ADC::read_asyc(uint16_t adcSamples)
 	L21_ADC::adc_read_done = false;
 	memset(adc_result_buffer,0, sizeof(adc_result_buffer));
 	
-	if (this->adcNumSamples > adcSamples) {
+	if (adcSamples > ADC_SAMPLES_MAX) {
 		this->adcNumSamples = ADC_SAMPLES_MAX;
 	} else {
 		this->adcNumSamples = adcSamples;

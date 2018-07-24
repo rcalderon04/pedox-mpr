@@ -61,8 +61,11 @@ APP_DATA data;								// global data structure
 APP_HEADERS dHeaders;						// global data header, for SD
 flags_t flags;								// global flag structure
 technical_alarm_struct tAlarmStruct;		// technical alarm logic holder
+oxygen_vent_struct oxygenVent;				// oxygen vent holder
+SYSTEM_TIME sys_time;	
 
 AC_LOAD ac_rms;								// AC load structure
+CELLULAR_DATA cellular;						// wireless data structure
 
 void rtcCallback(){
 	flags.flagDataCollection = true;
@@ -327,6 +330,74 @@ void write_csv(char *dataArray)
 		
 }
 
+int write_app_data_to_particle(char * buff, tmElements_t sysTime) {
+	
+	int res = 0;
+	// check elapsed time
+	
+	static time_t lastSendTime = makeTime(sysTime);
+	time_t currentTime = makeTime(sysTime);
+	
+	unsigned long int elapsedMinutes = (currentTime - lastSendTime)/60;
+	
+	wdt_reset_count();
+	
+	buff[strlen(buff)-1] = 0;
+	
+	if (elapsedMinutes >= API_CELLULAR_SEND_INTERVAL) {
+		// ADD TO BUFFER
+		char b[6];
+		sprintf(b,",%d\n",COMMAND_DATA);
+		strcat(buff,b);
+		cellular.data.push_back(buff);
+		
+		// Query particle sleep status
+		particle.write(",10\n");
+		
+		// make this a VECTOR, to hold all data
+		if (cellular.awake) {
+			cellular.awake = false;
+			
+			// send BUFFER
+			for (int i = 0; i < cellular.data.size(); i++) {
+				//char toParticle[300];
+				//char b[6];
+				//sprintf(b,",%d\n",COMMAND_DATA);
+				//strcpy(toParticle,cellular.data[i]);
+				//strcat(toParticle,b);
+				//particle.write(toParticle);
+				particle.write(cellular.data[i].c_str());
+				
+				printf("\r\nsending data [%d / %d] \r\n",i+1,cellular.data.size());
+				printf(cellular.data[i].c_str());
+				
+				delay(1000);
+			}
+			
+			// command cellular to sleep
+			char bb[10];
+			sprintf(bb,",%d\n",COMMAND_PARTICLE_SLEEP);
+			particle.write(bb);
+			
+			cellular.data.clear();
+		}
+		
+		// update LAST SEND TIME
+		lastSendTime = makeTime(sysTime);
+	}
+	
+	// end critical section
+	//cpu_irq_leave_critical();
+	
+	//buff[strlen(buff)-1] = 0;
+	strcat(buff,"\r\n");
+	printf(buff);
+	
+	
+	return res;
+	
+}
+
 int write_app_data_to_particle(char * buff) {
 	int res = 0;
 	static uint8_t cellular_send_count = 5;
@@ -361,6 +432,16 @@ int write_app_data_to_particle(char * buff) {
 	
 }
 
+void command_particle_to_sleep() 
+
+{
+	static char buff[6];
+	sprintf(buff,"slp,%d\n",COMMAND_PARTICLE_SLEEP);
+	particle.write(buff);
+	printf("writing to particle...\r\n");
+	printf(buff);
+}
+
 int write_csv(char * buff, char * head) {
 	int res = 0;
 		
@@ -372,6 +453,10 @@ int write_csv(char * buff, char * head) {
 	if (data.local_recording_status) {
 		if (!bod33_is_detected()) {
 			// check for low level VDD, dont write to file system to prevent corruption
+			
+			// Disable SCREEN interrupts during FILE ACCESS
+			//extint_chan_disable_callback(FT_VM800_INTERRUPT, EXTINT_CALLBACK_TYPE_DETECT);
+			
 			if(!logger.exists(logFile))
 			{
 				/*
@@ -393,15 +478,19 @@ int write_csv(char * buff, char * head) {
 			res	= logger.write(logFile,buff);
 			
 			port_pin_set_output_level(LED1, LED_OFF);
+			
 			if (res) printf("%s :: log file data write error :: %d", logFile,res);
 			
 			} else {
-			port_pin_set_output_level(LED1, LED_ON);
-			// clear interrupt flag
-			bod33_clear_detected();
-		}
+				port_pin_set_output_level(LED1, LED_ON);
+				// clear interrupt flag
+				bod33_clear_detected();
+			}
 		
-		} else {
+			// re-enable SCREEN TOUCH interrupt
+			//extint_chan_enable_callback(FT_VM800_INTERRUPT, EXTINT_CALLBACK_TYPE_DETECT);
+		
+	} else {
 		
 	}
 	
@@ -428,6 +517,7 @@ int write_csv(APP_DATA d)
 	// check RECORDING FLAG
 	if (data.local_recording_status) {
 		if (!bod33_is_detected()) {
+			
 			// check for low level VDD, dont write to file system to prevent corruption
 			if(!logger.exists(logFile))
 			{
@@ -795,10 +885,14 @@ void eval_state(){
 	
 	//data.ac_line_status 
 	static float pressure_threshold = MPR_MAX_TANK_PRESSURE;
+	static float initial_compressor_start_threshold = MPR_COMP_START_PRESSURE_MIN;
 	
 	if (!(data.ac_switch_status && data.ac_line_status) || tAlarmStruct.failure_drain_flag) {
 		set_state(DRAIN);
+		initial_compressor_start_threshold = MPR_COMP_START_PRESSURE_MIN;
+		//oxygenVent.was_power_outage = true;
 	}else if (tAlarmStruct.failure_bypass_flag) {
+		printf("technical bypass\r\n");
 		set_state(BYPASS);
 	}else{
 		/*
@@ -807,31 +901,39 @@ void eval_state(){
 		*/
 		//if (data.psig_pressure_0 < MPR_MAX_TANK_PRESSURE) {
 		printf("avg_p: %.2f\r\n",data.avg_tank_pressure);
+		
 		/*
 		PRESSURE_THRESHOLD - HYSTERESIS set to limit compressor switching
 		MPR_COMP_START_PRESSURE_MIN - input oxygen from concentrator will FILL tank (through compressor) while 
 		tank pressure is low (<12 @10lpm). So, no need to turn compressor ON prior, thus lowering compressor runtime
 		*/
-		if (data.avg_tank_pressure < pressure_threshold && data.psig_pressure_0 > MPR_COMP_START_PRESSURE_MIN){
-			
-			#ifdef COMPRESSOR_OP_TEST
-				set_state(FILL);
-				fill_rate_calc(data.avg_tank_pressure,false)
-			#else
-				if (fill_rate_calc(data.avg_tank_pressure,false)){
-					set_state(FILL);
-					pressure_threshold = MPR_MAX_TANK_PRESSURE;
-				} else {
-					set_state(BYPASS);
-				}
-			#endif
-
-		} else if( data.alarm_status == ALARM_LOW_02_QUAL) {
-			// do not fill tank with poor quality O2
-			//set_state(BYPASS);
-		}else{
-			set_state(BYPASS);
-			pressure_threshold = MPR_HYSTERESIS_RESTART_PRESSURE;
+		if ((sys_time.callback_time - sys_time.oxygen_vent_start_time) >= O2_VENT_TIMEOUT) {
+			if (data.avg_tank_pressure < pressure_threshold && data.psig_pressure_0 > initial_compressor_start_threshold){
+					initial_compressor_start_threshold = MPR_COMP_START_PRESSURE_MIN - 2;
+					#ifdef COMPRESSOR_OP_TEST
+						set_state(FILL);
+						fill_rate_calc(data.avg_tank_pressure,false,sys_time.callback_time);
+					#else
+						if (fill_rate_calc(data.avg_tank_pressure,false,sys_time.callback_time)){
+							set_state(FILL);
+							pressure_threshold = MPR_MAX_TANK_PRESSURE;
+						} else {
+							
+							set_state(BYPASS);
+						}
+					#endif
+			} else if( data.alarm_status == ALARM_LOW_02_QUAL) {
+				// do not fill tank with poor quality O2
+				//set_state(BYPASS);
+			}else{
+				//		- reached maximum storage pressure
+				//		- set hysteresis pressure
+				//		- set state to BYPASS
+				set_state(BYPASS);
+				pressure_threshold = MPR_HYSTERESIS_RESTART_PRESSURE;
+			}
+		} else {
+			printf("AC LOADS blocked by O2_VENT_TIMEOUT \r\n");
 		}
 	}
 }
@@ -908,7 +1010,7 @@ void set_state(state_machine_t mpr_state) {
 				//port_pin_set_output_level(SSR3,false);
 				
 				// reset FILL buffer for logic
-				fill_rate_calc(0,true);
+				fill_rate_calc(0,true,sys_time.callback_time);
 				break;
 			case (FILL):
 				printf("STATE: FILL\r\n");
@@ -943,9 +1045,8 @@ void set_state(state_machine_t mpr_state) {
 				delay_ms(500);
 				port_pin_set_output_level(CONCENTRATOR_CTRL_2,true);
 				delay_ms(500);
-				
 				// reset FILL buffer for logic
-				fill_rate_calc(0,true);
+				fill_rate_calc(0,true,sys_time.callback_time);
 				
 				break;
 		}
@@ -1243,26 +1344,38 @@ void acquireLogCallback()
 	
 		tmElements_t time;
 		dsRTC.getTime(time);
+		//data.callbackTime = time;
+		sys_time.callback_time = makeTime(time);;
 		
 		// check AC MAINS status
 		checkVAC();
+		
+		if (data.ac_line_status && oxygenVent.was_power_outage) {
+			// start TIMER to allow chamber venting
+			sys_time.oxygen_vent_start_time = sys_time.callback_time;
+			oxygenVent.was_power_outage = false;
+		} else if (!data.ac_line_status) {
+			oxygenVent.was_power_outage = true;
+		}
+		
+		set_alarm();
 	
 		//get data from Hardware
 		data.slpm_flow_rate = flowMeter.readFlow();
 		
-		float t = read_adc(P0_ADC_CH);
+		float t = read_adc(P0_ADC_CH,50);
 		data.psig_pressure_0 = conv_adc_to_p(t,P0_CONV);
 			
-		t = read_adc(P1_ADC_CH);
+		t = read_adc(P1_ADC_CH,50);
 		data.psig_pressure_1 = conv_adc_to_p(t,P1_CONV);
 			
-		t = read_adc(P2_ADC_CH);
+		t = read_adc(P2_ADC_CH,50);
 		data.psig_pressure_2 = conv_adc_to_p(t,P2_CONV);
 			
-		t = read_adc(O2_ADC_CH);
+		t = read_adc(O2_ADC_CH,20);
 		data.o2_voltage = conv_adc_to_o2(t,O2_CONV);
 		
-		t = read_adc(B0_ADC_CH);
+		t = read_adc(B0_ADC_CH,50);
 		data.battery_voltage = conv_adc_to_batt(t,BATT_CONV);
 	
 		if (data.ac_line_status) {	
@@ -1302,7 +1415,7 @@ void acquireLogCallback()
 		check_for_technical_alarms();
 				
 		// technical alarm TIMEOUT flag - sets system timeout sequence for compressor error
-		if ((data.technical_alarm_status & 0x1) && !tAlarmStruct.failure_bypass_flag) {
+		if ((data.technical_alarm_status & ALARM_COMP_FAILURE_TECHNICAL_MSK) && !tAlarmStruct.failure_bypass_flag) {
 			tAlarmStruct.failure_bypass_flag = true;
 			tAlarmStruct.failure_bypass_time = time;
 		}
@@ -1312,10 +1425,11 @@ void acquireLogCallback()
 			time_t sTime = makeTime(tAlarmStruct.failure_bypass_time);
 			time_t nTime = makeTime(time);
 			
-			unsigned long int elapsedMinutes = numberOfMinutes(nTime) - numberOfMinutes(sTime);
+			unsigned long int elapsedSeconds = (nTime - sTime);
 			
+			printf("bypass from technical alarm remaining time: %d seconds\r\n",failure_bypass_timeout - elapsedSeconds );
 			// reset bypass flag when ELAPSED TIMEOUT and COMPRESSOR TEMPERATURE within operating range
-			if (elapsedMinutes >= failure_bypass_timeout && data.compressor_temperature <= compressor_overtemp) {
+			if (elapsedSeconds >= failure_bypass_timeout && data.compressor_temperature <= compressor_overtemp) {
 				tAlarmStruct.failure_bypass_flag = false;
 			}
 		}
@@ -1365,8 +1479,8 @@ void acquireLogCallback()
 			dHeaders.reservoirSize,dHeaders.pcb_temperature,dHeaders.humidity, \
 			dHeaders.alarmStatus, dHeaders.alarmO2Status,dHeaders.o2percent,dHeaders.mprStatus);
 			*/
-			char head[250]; // make sure this is large enough
-			sprintf(head,"%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s\n",dHeaders.timestamp,dHeaders.flowRate,dHeaders.tank_pressure, \
+			char head[350]; // make sure this is large enough
+			sprintf(head,"%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s\n",dHeaders.timestamp,dHeaders.flowRate,dHeaders.tank_pressure, \
 			dHeaders.patient_pressure, dHeaders.aux_pressure, dHeaders.gasVolume, dHeaders.gasTime, dHeaders.mainsStatus, dHeaders.switchStatus,\
 			dHeaders.reservoirSize,dHeaders.pcb_temperature,dHeaders.humidity, dHeaders.comp_temp,dHeaders.o2percent,dHeaders.batt_volt, \
 			dHeaders.ac0, dHeaders.ac1, dHeaders.ac2, dHeaders.ac3, dHeaders.mprStatus,dHeaders.alarmStatus, dHeaders.techStatus, dHeaders.warnStatus);			
@@ -1402,7 +1516,11 @@ void acquireLogCallback()
 		*/
 		
 		// SEND data to PARTICLE
-		write_app_data_to_particle(buff);
+		write_app_data_to_particle(buff, time);
+			
+		// Particle to SLEEP, power saving
+		//command_particle_to_sleep();
+		
 		/*
 		data.cellular_counter += 1;
 		if (data.cellular_counter >= API_CELLULAR_SEND_INTERVAL) {
@@ -1421,8 +1539,7 @@ void acquireLogCallback()
 		// Update display
 		taskResume_Display();
 	
-		//set_L21_rtc_alarm();
-		set_alarm();
+		//set_alarm();
 	
 		// watchdog reset
 		wdt_reset_count();
@@ -1691,6 +1808,12 @@ void init_app()
 	buzzer_ctrl(NONE_ALARM_DIVISOR);
 	
 	while(1) {
+		/*
+		if (flags.flagDataCollection) {
+			flags.flagDataCollection = false;
+			acquireLogCallback();
+		}
+		*/
 	}
 }
 
@@ -1706,25 +1829,89 @@ uint8_t check_for_alarms()
 		
 */
 {
+	static float battery_voltage_threshold = battery_depletion;
+	
+	data.alarm_status = ALARM_NONE;
+	
+	if (data.o2_voltage < MPR_OXYGEN_PERCENT_MIN && data.slpm_flow_rate > minumum_o2_flow && OXGYEN_SENSOR_CONFIG) {
+		// ALARM - LOW QUALITY OXYGEN
+		//set_alarm_state(ALARM_LOW_02_QUAL);
+		
+		data.alarm_status |= ALARM_LOW_02_QUAL_CRITICAL_MSK;
+	}
+	
+	if (!data.ac_line_status && data.battery_voltage < battery_voltage_threshold) {
+		// ALARM - LOW BATTERY
+		
+		//set_alarm_state(ALARM_BATTERY_DEPLETION);
+		
+		data.alarm_status |= ALARM_BATTERY_DEPLETION_CRITICAL_MSK;
+		
+		//battery_voltage_threshold = battery_depletion_hysteresis;
+	}
+	/*
+	if (data.battery_voltage > battery_voltage_threshold) {
+		battery_voltage_threshold = battery_depletion;
+	}
+	*/
+	if (!data.ac_line_status && data.psig_pressure_0 < ALARM_TANK_EMPTY_RED) {
+		// ALARM - RED ALERT - TANK EMPTY
+		
+		//set_alarm_state(ALARM_POWER_FAILURE_LOW_O2);
+		
+		data.alarm_status |= ALARM_POWER_FAILURE_LOW_O2_CRITICAL_MSK;
+	}
+	
+	
+	
+	if (data.alarm_status == ALARM_NONE) {
+		// ALARM - NONE
+		set_alarm_state(ALARM_NONE);
+		return 0;
+	} else {
+		// set Audible alarm based on priority
+		if (data.alarm_status & ALARM_POWER_FAILURE_LOW_O2_CRITICAL_MSK) {
+			set_alarm_state(ALARM_POWER_FAILURE_LOW_O2);
+		} else if (data.alarm_status & ALARM_BATTERY_DEPLETION_CRITICAL_MSK) {
+			set_alarm_state(ALARM_BATTERY_DEPLETION);
+		} else if (data.alarm_status & ALARM_LOW_02_QUAL_CRITICAL_MSK) {
+			set_alarm_state(ALARM_LOW_02_QUAL);
+		}
+	}
+	
+	return 1;
+	 
+	 
+	 
+		/*
 		if (!data.ac_line_status && data.psig_pressure_0 < ALARM_TANK_EMPTY_RED) {
 			// ALARM - RED ALERT - TANK EMPTY
 			set_alarm_state(ALARM_POWER_FAILURE_LOW_O2);
+			data.alarm_status |= ALARM_POWER_FAILURE_LOW_O2_CRITICAL_MSK;
+			
 		} 
 		else if (data.battery_voltage < battery_depletion)
 		{
 			set_alarm_state(ALARM_BATTERY_DEPLETION);
+			crit_alarm |= ALARM_BATTERY_DEPLETION_CRITICAL_MSK;
 		}
 
 		else if (data.o2_voltage < MPR_OXYGEN_PERCENT_MIN && data.slpm_flow_rate > minumum_o2_flow && OXGYEN_SENSOR_CONFIG) {
 			// ALARM - LOW QUALITY OXYGEN
 			set_alarm_state(ALARM_LOW_02_QUAL);
+			crit_alarm |= ALARM_LOW_02_QUAL_CRITICAL_MSK;
 		} 
 		else {
 			// ALARM - NONE
 			set_alarm_state(ALARM_NONE);
 			return 0;
 		}
+		
+		data.alarm_status = crit_alarm;
+		
 		return 1;
+		
+		*/
 }
 
 uint8_t check_for_technical_alarms()  
@@ -1733,20 +1920,23 @@ uint8_t check_for_technical_alarms()
 */
 {
 	uint8_t tech_alarm = 0b0000;
-	if (data.mpr_state == FILL && (data.ac_load_0 > compressor_overcurrent || data.ac_load_0 < compressor_undercurrent || data.compressor_temperature > compressor_overtemp)){
+	//if (data.mpr_state == FILL && (data.ac_load_0 > compressor_overcurrent || data.ac_load_0 < compressor_undercurrent || data.compressor_temperature > compressor_overtemp)){
+	if (data.mpr_state == FILL && (data.ac_load_1 > compressor_overcurrent || data.compressor_temperature > compressor_overtemp)){
+
 		// Compressor on AND (compressor outside current range OR compressor overtemp)
 		//data.technical_alarm_status = ALARM_COMP_FAILURE;
-		tech_alarm |= 1 << 0;
+		printf("TEMP: %.2f, Amps: %.2f\r\n",data.compressor_temperature, data.ac_load_1);
+		tech_alarm |= ALARM_COMP_FAILURE_TECHNICAL_MSK;
 	} 
 	if (data.system_temperature > pcb_overtemp) {
 		//data.technical_alarm_status = ALARM_PCB_OVER_TEMP;
-		tech_alarm |= 1 << 1;
+		tech_alarm |= ALARM_PCB_OVER_TEMP_TECHNICAL_MSK;
 	} 
 	if (data.psig_pressure_1 > rotameter_overpressure || data.psig_pressure_1 <= roatmeter_underpressure){
 		// 
 		//data.technical_alarm_status = ALARM_FLOW_CAL_ERR;
 		//tech_alarm |= 1 << 2;
-		tech_alarm |= 1 << 2;
+		tech_alarm |= ALARM_FLOW_CAL_ERR_TECHNICAL_MSK;
 	} else {
 		//printf("no tech\r\n");
 	}
@@ -1787,21 +1977,23 @@ uint8_t create_user_notification()
 	3: Notify staff immediately
 */
 {
-	if (data.alarm_status == ALARM_POWER_FAILURE_LOW_O2) {
+	//if (data.alarm_status == ALARM_POWER_FAILURE_LOW_O2) {
+	if (data.alarm_status & ALARM_POWER_FAILURE_LOW_O2_CRITICAL_MSK){
 		// CASE 1
 		data.user_notification = 1;
 	}
-	else if (	data.alarm_status == ALARM_BATTERY_DEPLETION || \
+	//else if (	data.alarm_status == ALARM_BATTERY_DEPLETION || \
 				data.alarm_status == ALARM_LOW_02_QUAL) {
+	else if (	data.alarm_status & ALARM_BATTERY_DEPLETION_CRITICAL_MSK || \
+				data.alarm_status & ALARM_LOW_02_QUAL_CRITICAL_MSK) {
 		// CASE 2				
 		data.user_notification = 2;
 	}
-	else if (	data.technical_alarm_status || \
-				data.sd_alarm_status == ALARM_SD_NOT_FOUND || \
-				data.sd_alarm_status == ALARM_SD_WRITE_ERROR) {
+	else if (	data.technical_alarm_status ) {
 		// CASE 3
 		data.user_notification = 3;
-	} else {
+	} 
+	else {
 		data.user_notification = 0;
 	}
 	
@@ -1865,10 +2057,10 @@ void set_power_state(power_state p)
 		//data.mpr_state = static_cast<uint8_t>(p);
 		switch (p){
 			case (FULL_POWER):
-				display_set_backlight(75);
+				display_set_backlight(85);
 				break;
 			case (LOW_POWER):
-				display_set_backlight(25);
+				display_set_backlight(10);
 				break;
 		}
 	}
@@ -2289,29 +2481,40 @@ float read_adc(uint8_t ch) {
 	return adc.getValue();
 }
 
+float read_adc(uint8_t ch, uint16_t numsamples) {
+	// read ADC channels, I dont like WAITING for read to finish
+	adc.set_positive_pin(ch);
+	adc.read_asyc(numsamples);
+	
+	while (L21_ADC::adc_read_done == false) {
+	}
+	
+	return adc.getValue();
+}
+
 float read_adc_current(uint8_t ch) 
 /*
 	INPUT:	(uint8_t) ch - ADC channel number
 	RETURN: (float) - Irms current, convert output voltage of current transformer
 */
 {
-	
+	static const uint16_t numSamples = 100;
 	// read ADC channels, I dont like WAITING for read to finish
 	adc.set_positive_pin(ch);
-	adc.read_asyc();
+	adc.read_asyc(numSamples);
 	
 	while (L21_ADC::adc_read_done == false) {
 	}
-	static float value[ADC_SAMPLES_MAX];
+	static float value[numSamples];
 	
 	// get ADC storage array
 	adc.getValueArray(value);
 	float sum = 0;
-	for (int i = 0; i < ADC_SAMPLES_MAX; i++) {
+	for (int i = 0; i < numSamples; i++) {
 		// convert according to DATASHEET
 		sum += pow(((value[i] / A_CONV - 2.5)),2);
 	}
-	sum /= (float)ADC_SAMPLES_MAX; //500.0f
+	sum /= (float)numSamples; //500.0f
 	
 	sum = sqrt(sum);
 	return (sum / 0.047f);
@@ -2609,6 +2812,10 @@ uint8_t comm_handler(std::vector<uint8_t> rxBuff) {
 				particle.write(dataptr);
 				response_code = (uint8_t)COMMAND_RELAY;
 				break;
+			case COMMAND_WIRELESS_AWAKE:
+				cellular.awake = true;//(bool)framebuffer[1];
+				response_code = 0;
+				break;
 			default:
 				printf("unrecognized operation code\r\n%s\r\n",b);
 				response_code = 0;
@@ -2769,6 +2976,63 @@ float running_average(float M)
 	if (count < LM_SIZE) count++;
 
 	return sum / count;
+}
+
+unsigned long int timeDifference(tmElements_t startTime, tmElements_t EndTime) {
+	
+}
+
+bool fill_rate_calc(float M, bool refresh, time_t tElement) {
+	static bool timeoutActive = false;
+	static float threshold = 0.75;
+	static float LM[2];
+	static bool firstInsert = true;
+	static time_t timeoutStart = tElement;
+	
+	if (refresh) {
+		firstInsert = true;
+		//timeoutActive = false;
+		return 1;
+	}
+	if (firstInsert) {
+		firstInsert = false;
+		LM[0] = M;
+		timeoutStart = tElement;
+	}
+	unsigned long int elapsedSeconds = tElement - (timeoutStart);
+	
+	if (!timeoutActive) {
+		float pChange = M - LM[0];	
+		float instaSlope = (pChange) / (elapsedSeconds);
+		printf("instaSlope: %.5f\r\n",instaSlope);
+		printf("Pressure Start: %.2f :: Pressure Now: %.2f :: pChange: %.3f\r\n", LM[0],M,pChange);
+		printf("Fill Segment Remaining: %d sec.\r\n",API_COMP_OPTIMIZE_TIMEOUT - elapsedSeconds);
+		
+		if (elapsedSeconds >= API_COMP_OPTIMIZE_TIMEOUT) {
+			firstInsert = true;
+			timeoutStart = tElement;
+			if (pChange < threshold) {
+				printf("pRise: %.5f\r\n",pChange);
+				timeoutActive = true;
+				// BYPASS
+				return 0;
+			}
+		}
+		// FILL
+		return 1;
+	}else {
+		printf("timeoutCounter: %d\r\n",elapsedSeconds);
+		if (elapsedSeconds >= API_COMP_OPTIMIZE_TIMEOUT) {
+			timeoutActive = false;
+			firstInsert = true;
+			// FILL
+			return 1;
+	}
+	// BYPASS
+	return 0;
+		
+	}
+	
 }
 
 bool fill_rate_calc(float M, bool refresh){

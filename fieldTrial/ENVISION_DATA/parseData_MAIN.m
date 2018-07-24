@@ -89,7 +89,7 @@ t = [t, g];
     
     v.powerGood = inrangeVoltageIdx;
     t = [t,v];
-    
+        
     simplePowerTimeseries = struct;
     pc = [[t.powerGood],([hours(t.duration)])];
     simplePowerTimeseries.powerCycle = pc;
@@ -151,6 +151,8 @@ output = runModelMPR(simplePowerTimeseries);
 
 save([dirPath,'modelMPR'],'output','-v7.3');
 
+
+
 % hh = figure;grid on;hold on;
 % plot(output.CDF.performanceTimebin,output.CDF.performanceCDF);
 % plot(output.CDF.performanceTimebin,output.CDF.performanceOccurance);
@@ -188,6 +190,10 @@ ylabel('Cumulative Probabilty Density Function');
 xlabel('Power Outage [minutes]');
 legend('TimeWeighted','Occurance');
 saveas(h2,[dirPath,PR,'powerCDF.png']);
+
+
+plotModelData( output,stats, dirPath );
+
 
 % save([dirPath,PR,'_CDF_Data'],'cdf');
 % save([dirPath,PR,'powerStatistics'],'powerStatistics');

@@ -144,7 +144,8 @@ pressure = zeros(1,ss);
 
 try
 
-for i=1:length(Powercycle(:,1))
+for i=1:length(Powercycle(:,1))    
+    timestep = Powercycle(i,2) * 3600;
     if Powercycle(i,1)
         
         % POWER ON
@@ -451,10 +452,11 @@ TimeDeadPercentage=timedead/Timeoff;
 
 stateArray = [powerArray;fillArray;drainArray;oxygenOutageArray];
 
-xaxis=1:1:length(pressure);
-xaxis=xaxis.*timestep;
-xaxis=xaxis./3600;
-time=xaxis;
+time = cumsum(Powercycle(:,2))';
+% xaxis=1:1:length(pressure);
+% xaxis=xaxis.*timestep;
+% xaxis=xaxis./3600;
+% time=xaxis;
 
 end
 

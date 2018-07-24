@@ -105,6 +105,7 @@ void rtc_alarm_callback();
 void config_adc(void);
 
 float read_adc(uint8_t ch);
+float read_adc(uint8_t ch, uint16_t numsamples);
 float read_adc_current(uint8_t ch);
 
 uint8_t check_for_alarms();
@@ -129,12 +130,17 @@ void hdlc_command_router(const uint8_t *framebuffer, uint16_t framelength);
 
 void send_character(uint8_t data);
 
+void command_particle_to_sleep();
+
 uint8_t command_timesync(const char *d,const char *t,uint16_t framelength);
 
 uint8_t command_reset(void);
 uint8_t command_set_local_recording(uint8_t status);
 
 uint8_t command_error(void);
+
+int write_app_data_to_particle(char * buff);
+int write_app_data_to_particle(char * buff, tmElements_t sysTime);
 
 int write_csv(APP_DATA);
 void write_csv(char *dataArray);
@@ -145,6 +151,7 @@ float conv_adc_to_batt(float adc_val, float conv_factor);
 float conv_adc_to_amps(float adc_val, float conv_factor);
 
 float running_average(float val);
+bool fill_rate_calc(float M,bool refresh, time_t tElement);
 bool fill_rate_calc(float M,bool refresh);
 float fill_slope_calc(float M,uint8_t cmd);
 

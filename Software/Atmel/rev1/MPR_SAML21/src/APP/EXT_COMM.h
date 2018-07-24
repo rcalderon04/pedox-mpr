@@ -18,6 +18,7 @@
 #include <usart_interrupt.h>
 
 #include "stdio_serial.h"
+#include <string>
 //#include "COMM.h"
 
 //! [rx_buffer_var]
@@ -41,7 +42,8 @@ public:
 	~EXT_COMM();
 	void begin(Sercom* sercom, usart_signal_mux_settings mux_setting, uint32_t pinmux_pad0, uint32_t pinmux_pad1,uint32_t baudrate,bool isSTDIO = false);
 	
-	
+	//void write(std::string str);
+	void write(const char *string);
 	void write(char *string);
 	void write(uint8_t *string);
 	void configure_usart(Sercom* sercom, usart_signal_mux_settings mux_setting, uint32_t pinmux_pad0, uint32_t pinmux_pad1,uint32_t baudrate,bool isSTDIO);

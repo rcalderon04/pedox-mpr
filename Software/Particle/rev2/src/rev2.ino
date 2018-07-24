@@ -24,6 +24,8 @@
 
  int led2blue(String extra);
  void socketMessageHandler(WebSocketClient client, char* message);
+ void system_sleep_handler();
+
  unsigned long lastSync = millis();
 
  /*
@@ -108,6 +110,23 @@
    return 0;
  }
 
+
+void system_sleep_handler() {
+  Serial.println("entering sleep mode.....");
+  delay(5000);  // need to delay in order to wait for PUBLISH to finsih
+  //client.disconnect();
+
+  delay(100);
+  // PIN + TIME, either or but the PIN is not configured on MPR application
+ System.sleep(A7,RISING,SLEEP_NETWORK_STANDBY,SLEEP_LENGTH);
+ Serial.println("waking up....");
+
+ //client.connect(clientURL,80);
+
+ notify_sleep_status();
+
+}
+
  void setup() {
    pinMode(D7,OUTPUT);
 
@@ -183,12 +202,17 @@
      case (TO_SAFEMODE):
        System.enterSafeMode();
        break;
+     case (TO_SLEEP):
+       system_sleep_handler();
+       State = RUNNING;
+       break;
      case (TO_HEROKU):
        //Particle.publish("/RELAY","MESSAGE");
        push2Heroku(TSjson.fullMsg2Send);
        if (client.connected()) {
          //push2Heroku(TSjson.fullMsg2Send);
        }
+
 
        if (compareTS(TSjson.msg[LPR_TIMESTAMP_IDX])) {
          Serial.println("timestamp offset found....event queue submitted");
@@ -197,6 +221,7 @@
 
        clearFields();
        TSjson.fullMsg2Send = "";
+       //State = RUNNING;
        State = RUNNING;
        break;
      default:

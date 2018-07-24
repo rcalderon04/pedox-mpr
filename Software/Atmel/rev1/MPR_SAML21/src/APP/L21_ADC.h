@@ -17,7 +17,7 @@
 #include <adc_callback.h>
 
 #define NUM_ADC  20
-#define ADC_SAMPLES_MAX 100
+#define ADC_SAMPLES_MAX 500
 
 
 class L21_ADC
