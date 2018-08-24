@@ -1,7 +1,7 @@
 
 [filename,dirPath] = uigetfile();
 
-data = importfile([dirPath,filesep,filename]);
+data = importfile1([dirPath,filesep,filename]);
 
 parsedData = data;
 
