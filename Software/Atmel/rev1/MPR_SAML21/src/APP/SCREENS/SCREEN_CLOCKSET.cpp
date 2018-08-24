@@ -228,8 +228,13 @@ void SCREEN_CLOCKSET::ProcessIncomingTouch(uint8_t tag)
 	switch(tag)	{
 		case TAG_SETBUTTON:
 			printf("SETTING TIME.\r\n");
+			
 			rtc_time_for_setting.Year = tmYearToCalendar(rtc_time_for_setting.Year);
+			
 			dsRTC.setTime(rtc_time_for_setting);
+			
+			// clear existing alarm, set new alarm
+			set_alarm();
 			
 			setActiveScreen(&LPR_SETTINGS_SCREEN);
 			taskResume_Display();

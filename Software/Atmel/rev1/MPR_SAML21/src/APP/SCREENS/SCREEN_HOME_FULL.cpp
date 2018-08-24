@@ -232,7 +232,8 @@ FTImpl.RestoreContext();
 FTImpl.SaveContext();
 FTImpl.ColorRGB(255, 255, 255);
 memcpy(buff,0,sizeof(buff));
-sprintf(buff,"%.0f",data.o2_volume_remaining/data.res_volume_max * 100);
+sprintf(buff,"%.0f",data.psig_pressure_0 / (MPR_MAX_TANK_PRESSURE) * 100);
+//sprintf(buff,"%.0f",data.o2_volume_remaining/data.res_volume_max * 100);
 FTImpl.Cmd_Text(62, 118, 27, FT_OPT_CENTERY | FT_OPT_RIGHTX, buff);
 FTImpl.RestoreContext();
 

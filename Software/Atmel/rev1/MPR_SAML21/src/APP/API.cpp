@@ -360,16 +360,11 @@ int write_app_data_to_particle(char * buff, tmElements_t sysTime) {
 			
 			// send BUFFER
 			for (int i = 0; i < cellular.data.size(); i++) {
-				//char toParticle[300];
-				//char b[6];
-				//sprintf(b,",%d\n",COMMAND_DATA);
-				//strcpy(toParticle,cellular.data[i]);
-				//strcat(toParticle,b);
-				//particle.write(toParticle);
+				
 				particle.write(cellular.data[i].c_str());
 				
 				printf("\r\nsending data [%d / %d] \r\n",i+1,cellular.data.size());
-				printf(cellular.data[i].c_str());
+				printf("%s\r\n",cellular.data[i].c_str());
 				
 				delay(1000);
 			}
@@ -635,7 +630,9 @@ void set_alarm_state(alarm_state as) {
 	if (as != ALARM_SILENCE) {
 		if (as != prev_state) {
 		prev_state = as;
-			data.alarm_status = static_cast<uint8_t>(as);
+			//data.alarm_status = static_cast<uint8_t>(as);
+			//data.alarm_status = ALARM_NONE;
+			//data.alarm_status = as;//reinterpret_cast<uint8_t>(as);
 			switch (as) {
 				case (ALARM_NONE):
 					buzzer_ctrl(NONE_ALARM_DIVISOR);
@@ -909,7 +906,7 @@ void eval_state(){
 		*/
 		if ((sys_time.callback_time - sys_time.oxygen_vent_start_time) >= O2_VENT_TIMEOUT) {
 			if (data.avg_tank_pressure < pressure_threshold && data.psig_pressure_0 > initial_compressor_start_threshold){
-					initial_compressor_start_threshold = MPR_COMP_START_PRESSURE_MIN - 2;
+					initial_compressor_start_threshold = MPR_COMP_START_PRESSURE_MIN - 5;
 					#ifdef COMPRESSOR_OP_TEST
 						set_state(FILL);
 						fill_rate_calc(data.avg_tank_pressure,false,sys_time.callback_time);
@@ -1028,8 +1025,10 @@ void set_state(state_machine_t mpr_state) {
 				port_pin_set_output_level(CONCENTRATOR_CTRL_1,true);
 				delay_ms(500);
 				port_pin_set_output_level(CONCENTRATOR_CTRL_2,true);
-				delay_ms(500);
+				//delay_ms(500);
+				
 				delay(1000);
+				
 				//open tank solenoid
 				port_pin_set_output_level(SOL_RESERVOIR_ISOLATION,false);
 				break;
@@ -1426,6 +1425,9 @@ void acquireLogCallback()
 			time_t nTime = makeTime(time);
 			
 			unsigned long int elapsedSeconds = (nTime - sTime);
+			
+			// re-establish ALARM ID, so that it's clear in DATA LOG
+			//data.technical_alarm_status &= ALARM_COMP_FAILURE_TECHNICAL_MSK;
 			
 			printf("bypass from technical alarm remaining time: %d seconds\r\n",failure_bypass_timeout - elapsedSeconds );
 			// reset bypass flag when ELAPSED TIMEOUT and COMPRESSOR TEMPERATURE within operating range
@@ -1831,13 +1833,13 @@ uint8_t check_for_alarms()
 {
 	static float battery_voltage_threshold = battery_depletion;
 	
-	data.alarm_status = ALARM_NONE;
+	uint8_t critical_alarm = ALARM_NONE;
 	
 	if (data.o2_voltage < MPR_OXYGEN_PERCENT_MIN && data.slpm_flow_rate > minumum_o2_flow && OXGYEN_SENSOR_CONFIG) {
 		// ALARM - LOW QUALITY OXYGEN
 		//set_alarm_state(ALARM_LOW_02_QUAL);
 		
-		data.alarm_status |= ALARM_LOW_02_QUAL_CRITICAL_MSK;
+		critical_alarm |= ALARM_LOW_02_QUAL_CRITICAL_MSK;
 	}
 	
 	if (!data.ac_line_status && data.battery_voltage < battery_voltage_threshold) {
@@ -1845,7 +1847,7 @@ uint8_t check_for_alarms()
 		
 		//set_alarm_state(ALARM_BATTERY_DEPLETION);
 		
-		data.alarm_status |= ALARM_BATTERY_DEPLETION_CRITICAL_MSK;
+		critical_alarm |= ALARM_BATTERY_DEPLETION_CRITICAL_MSK;
 		
 		//battery_voltage_threshold = battery_depletion_hysteresis;
 	}
@@ -1859,22 +1861,23 @@ uint8_t check_for_alarms()
 		
 		//set_alarm_state(ALARM_POWER_FAILURE_LOW_O2);
 		
-		data.alarm_status |= ALARM_POWER_FAILURE_LOW_O2_CRITICAL_MSK;
+		critical_alarm |= ALARM_POWER_FAILURE_LOW_O2_CRITICAL_MSK;
 	}
 	
 	
+	data.alarm_status = static_cast<uint8_t>(critical_alarm);
 	
-	if (data.alarm_status == ALARM_NONE) {
+	if (critical_alarm == ALARM_NONE) {
 		// ALARM - NONE
 		set_alarm_state(ALARM_NONE);
 		return 0;
 	} else {
 		// set Audible alarm based on priority
-		if (data.alarm_status & ALARM_POWER_FAILURE_LOW_O2_CRITICAL_MSK) {
+		if (critical_alarm & ALARM_POWER_FAILURE_LOW_O2_CRITICAL_MSK) {
 			set_alarm_state(ALARM_POWER_FAILURE_LOW_O2);
-		} else if (data.alarm_status & ALARM_BATTERY_DEPLETION_CRITICAL_MSK) {
+		} else if (critical_alarm & ALARM_BATTERY_DEPLETION_CRITICAL_MSK) {
 			set_alarm_state(ALARM_BATTERY_DEPLETION);
-		} else if (data.alarm_status & ALARM_LOW_02_QUAL_CRITICAL_MSK) {
+		} else if (critical_alarm & ALARM_LOW_02_QUAL_CRITICAL_MSK) {
 			set_alarm_state(ALARM_LOW_02_QUAL);
 		}
 	}
@@ -2998,6 +3001,9 @@ bool fill_rate_calc(float M, bool refresh, time_t tElement) {
 		firstInsert = false;
 		LM[0] = M;
 		timeoutStart = tElement;
+		
+		// flip status for TIMER
+		//timeoutActive = !timeoutActive;
 	}
 	unsigned long int elapsedSeconds = tElement - (timeoutStart);
 	
@@ -3021,7 +3027,7 @@ bool fill_rate_calc(float M, bool refresh, time_t tElement) {
 		// FILL
 		return 1;
 	}else {
-		printf("timeoutCounter: %d\r\n",elapsedSeconds);
+		printf("Timeout remaining: %d sec.\r\n",API_COMP_OPTIMIZE_TIMEOUT - elapsedSeconds);
 		if (elapsedSeconds >= API_COMP_OPTIMIZE_TIMEOUT) {
 			timeoutActive = false;
 			firstInsert = true;

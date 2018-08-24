@@ -93,6 +93,8 @@ uint8_t parseConfigFile(char *filePath, char *key,char (&buf)[50]);
 
 void set_alarm_state(enum alarm_state);
 
+void set_alarm();
+
 void buzzer_ctrl(int divisor);
 
 void set_airsep_alarm_state(enum alarm_state);
