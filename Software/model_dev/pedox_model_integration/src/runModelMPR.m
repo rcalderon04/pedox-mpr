@@ -285,7 +285,7 @@ loadIVLData = 1;
                 output(ii).modeloutput.powerOutageCount = TotalOutage;
                 
                 output(ii).modeloutput.modeltimeseries_raw = [t;p];
-                output(ii).modeloutput.modeltimeseries.date = simplePowerTimeseries.timestamp(1);
+                %output(ii).modeloutput.modeltimeseries.date = simplePowerTimeseries.timestamp(1);
                 output(ii).modeloutput.modeltimeseries.pressure = p;
                 
                 %output.modelinput = struct;

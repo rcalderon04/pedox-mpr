@@ -15,6 +15,7 @@ Global
 		Debug|ARM = Debug|ARM
 		Release_v1|ARM = Release_v1|ARM
 		Release|ARM = Release|ARM
+		v1.1.1-rc.4|ARM = v1.1.1-rc.4|ARM
 		v2|ARM = v2|ARM
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
@@ -26,6 +27,8 @@ Global
 		{FE0FAB0E-04F1-4FE0-95E1-F3DF032BF054}.Release_v1|ARM.Build.0 = Release_v1|ARM
 		{FE0FAB0E-04F1-4FE0-95E1-F3DF032BF054}.Release|ARM.ActiveCfg = A000-release|ARM
 		{FE0FAB0E-04F1-4FE0-95E1-F3DF032BF054}.Release|ARM.Build.0 = A000-release|ARM
+		{FE0FAB0E-04F1-4FE0-95E1-F3DF032BF054}.v1.1.1-rc.4|ARM.ActiveCfg = v1.1.1-rc.4|ARM
+		{FE0FAB0E-04F1-4FE0-95E1-F3DF032BF054}.v1.1.1-rc.4|ARM.Build.0 = v1.1.1-rc.4|ARM
 		{FE0FAB0E-04F1-4FE0-95E1-F3DF032BF054}.v2|ARM.ActiveCfg = v2|ARM
 		{FE0FAB0E-04F1-4FE0-95E1-F3DF032BF054}.v2|ARM.Build.0 = v2|ARM
 		{DCE6C7E3-EE26-4D79-826B-08594B9AD897}.A000-release|ARM.ActiveCfg = Release|ARM
@@ -35,6 +38,7 @@ Global
 		{DCE6C7E3-EE26-4D79-826B-08594B9AD897}.Release_v1|ARM.Build.0 = Release|ARM
 		{DCE6C7E3-EE26-4D79-826B-08594B9AD897}.Release|ARM.ActiveCfg = Release|ARM
 		{DCE6C7E3-EE26-4D79-826B-08594B9AD897}.Release|ARM.Build.0 = Release|ARM
+		{DCE6C7E3-EE26-4D79-826B-08594B9AD897}.v1.1.1-rc.4|ARM.ActiveCfg = Debug|ARM
 		{DCE6C7E3-EE26-4D79-826B-08594B9AD897}.v2|ARM.ActiveCfg = Release|ARM
 		{1600EA65-B29B-42E9-BCB7-DC6643900850}.A000-release|ARM.ActiveCfg = Release|ARM
 		{1600EA65-B29B-42E9-BCB7-DC6643900850}.Debug|ARM.ActiveCfg = Debug|ARM
@@ -43,6 +47,7 @@ Global
 		{1600EA65-B29B-42E9-BCB7-DC6643900850}.Release_v1|ARM.Build.0 = Release|ARM
 		{1600EA65-B29B-42E9-BCB7-DC6643900850}.Release|ARM.ActiveCfg = Release|ARM
 		{1600EA65-B29B-42E9-BCB7-DC6643900850}.Release|ARM.Build.0 = Release|ARM
+		{1600EA65-B29B-42E9-BCB7-DC6643900850}.v1.1.1-rc.4|ARM.ActiveCfg = Debug|ARM
 		{1600EA65-B29B-42E9-BCB7-DC6643900850}.v2|ARM.ActiveCfg = Release|ARM
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution

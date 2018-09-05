@@ -111,10 +111,11 @@ if ~isempty(nopoweridx)
     output.power.outage_mean = power_mean;
     output.power.outage_median = power_median;
     output.power.tNoPower = totalMinutes_poweroutage;
+    output.power.outageOccurances = length(powerOutage);
     
     output.power.tPower = tPower;
     output.power.tTotal = t(end);
-    output.power.percentOutageTime = totalMinutes_poweroutage / tTotal * 100;
+    output.power.percentOutageTime = totalMinutes_poweroutage / output.power.tTotal * 100;
     
 end
 

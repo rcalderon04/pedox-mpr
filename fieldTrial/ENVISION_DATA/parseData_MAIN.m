@@ -4,7 +4,7 @@ function [ t ] = parseData_MAIN( p )
 %
 %   generates '_simplePowerTimeseries' for use with MODEL MPR
 %
-%
+%   INPUT DATA is from online Thingspeak download, .csv
 
 powerConstants = struct;
 powerConstants.uvlo = 200;%171.6
