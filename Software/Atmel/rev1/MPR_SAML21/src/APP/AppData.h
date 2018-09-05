@@ -50,6 +50,7 @@ const float MPR_COMP_START_PRESSURE_MIN		= 12;			// PSIG
 const uint8_t MPR_OXYGEN_PERCENT_MIN		= 82;			// O2 %
 const float MPR_EMPTY_OFFSET				= 15;			// PSIG
 
+
 #endif
 
 
@@ -217,16 +218,15 @@ struct APP_HEADERS
 	const char *ac3				= "AC3 [A]";
 };
 
-struct AC_LOAD {
-	uint32_t ac0;
-	uint32_t ac1;
-	uint32_t ac2;
-	uint32_t ac3;
-		
-	uint8_t idx_ac0;
-	uint8_t idx_ac1;
-	uint8_t idx_ac2;
-	uint8_t idx_ac3;
+struct AC_LOAD {	
+	float irms = 0;
+	float irms_raw = 0;
+	//const uint8_t LM_SIZE = 10;
+	const uint8_t LM_SIZE = 20;
+	float LM[20];
+	uint8_t index = 0;
+	float sum = 0;
+	uint8_t count = 0;
 };
 
 struct SYSTEM_TIME {
@@ -253,7 +253,10 @@ struct flags_t {
 
 extern APP_HEADERS dHeaders;
 extern APP_DATA data;
-extern AC_LOAD ac_rms;
+extern AC_LOAD ac_rms_0;
+extern AC_LOAD ac_rms_1;
+extern AC_LOAD ac_rms_2;
+extern AC_LOAD ac_rms_3;
 
 
 #endif /* APPDATA_H_ */

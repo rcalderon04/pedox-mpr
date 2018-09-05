@@ -64,7 +64,11 @@ technical_alarm_struct tAlarmStruct;		// technical alarm logic holder
 oxygen_vent_struct oxygenVent;				// oxygen vent holder
 SYSTEM_TIME sys_time;	
 
-AC_LOAD ac_rms;								// AC load structure
+AC_LOAD ac_rms_0;
+AC_LOAD ac_rms_1; 
+AC_LOAD ac_rms_2;
+AC_LOAD ac_rms_3;								// AC load structure
+
 CELLULAR_DATA cellular;						// wireless data structure
 
 void rtcCallback(){
@@ -345,28 +349,31 @@ int write_app_data_to_particle(char * buff, tmElements_t sysTime) {
 	buff[strlen(buff)-1] = 0;
 	
 	if (elapsedMinutes >= API_CELLULAR_SEND_INTERVAL) {
-		// ADD TO BUFFER
+		// Query particle sleep status
 		char b[6];
+		sprintf(b,"%d\n",QUERY_PARTICLE_AWAKE);
+		particle.write(b);
+		
+		// ADD TO BUFFER
+		memcpy(b,0,sizeof(b));
 		sprintf(b,",%d\n",COMMAND_DATA);
 		strcat(buff,b);
 		cellular.data.push_back(buff);
-		
-		// Query particle sleep status
-		particle.write(",10\n");
-		
+	
 		// make this a VECTOR, to hold all data
 		if (cellular.awake) {
 			cellular.awake = false;
 			
 			// send BUFFER
-			for (int i = 0; i < cellular.data.size(); i++) {
+			for (uint8_t i = 0; i < cellular.data.size(); i++) {
+				//printf("%s\r\n", cellular.data.at(i).c_str());
 				
-				particle.write(cellular.data[i].c_str());
-				
-				printf("\r\nsending data [%d / %d] \r\n",i+1,cellular.data.size());
+				printf("\r\nsending data to wireless [%d / %d] \r\n",i+1,cellular.data.size());
 				printf("%s\r\n",cellular.data[i].c_str());
 				
-				delay(1000);
+				particle.write(cellular.data[i].c_str());
+		
+				delay_ms(1000);
 			}
 			
 			// command cellular to sleep
@@ -596,7 +603,8 @@ void init_rtc()
 	alarm.time.second = alarm.time.second % 60;
 	
 	// attach ISR and enable alarm
-	rtc.attachInterrupt(acquireLogCallback);
+	rtc.attachInterrupt(rtcCallback);
+	//rtc.attachInterrupt(acquireLogCallback);
 	rtc.setAlarm(&alarm,RTC_CALENDAR_ALARM_MASK_SEC);
 	
 	// create LOGFILE name
@@ -887,6 +895,8 @@ void eval_state(){
 	if (!(data.ac_switch_status && data.ac_line_status) || tAlarmStruct.failure_drain_flag) {
 		set_state(DRAIN);
 		initial_compressor_start_threshold = MPR_COMP_START_PRESSURE_MIN;
+		pressure_threshold = MPR_MAX_TANK_PRESSURE;
+		
 		//oxygenVent.was_power_outage = true;
 	}else if (tAlarmStruct.failure_bypass_flag) {
 		printf("technical bypass\r\n");
@@ -910,10 +920,14 @@ void eval_state(){
 					#ifdef COMPRESSOR_OP_TEST
 						set_state(FILL);
 						fill_rate_calc(data.avg_tank_pressure,false,sys_time.callback_time);
+						pressure_threshold = MPR_MAX_TANK_PRESSURE;
 					#else
 						if (fill_rate_calc(data.avg_tank_pressure,false,sys_time.callback_time)){
 							set_state(FILL);
 							pressure_threshold = MPR_MAX_TANK_PRESSURE;
+							
+							//printf("SETTING PRESSURE THRESHOLD: %.2f \r\n",pressure_threshold);
+							
 						} else {
 							
 							set_state(BYPASS);
@@ -928,6 +942,8 @@ void eval_state(){
 				//		- set state to BYPASS
 				set_state(BYPASS);
 				pressure_threshold = MPR_HYSTERESIS_RESTART_PRESSURE;
+				//printf("SETTING PRESSURE THRESHOLD: %.2f \r\n",pressure_threshold);
+
 			}
 		} else {
 			printf("AC LOADS blocked by O2_VENT_TIMEOUT \r\n");
@@ -1349,11 +1365,12 @@ void acquireLogCallback()
 		// check AC MAINS status
 		checkVAC();
 		
-		if (data.ac_line_status && oxygenVent.was_power_outage) {
+		// Internal FANS are tied to SWITCH power, so oxygen vent is dependent on switch logic
+		if (data.ac_switch_status && oxygenVent.was_power_outage) {
 			// start TIMER to allow chamber venting
 			sys_time.oxygen_vent_start_time = sys_time.callback_time;
 			oxygenVent.was_power_outage = false;
-		} else if (!data.ac_line_status) {
+		} else if (!data.ac_switch_status) {
 			oxygenVent.was_power_outage = true;
 		}
 		
@@ -1377,12 +1394,22 @@ void acquireLogCallback()
 		t = read_adc(B0_ADC_CH,50);
 		data.battery_voltage = conv_adc_to_batt(t,BATT_CONV);
 	
-		if (data.ac_line_status) {	
+		if (data.ac_switch_status) {	
 			// AC load invalid when AC Mains OFF
-			data.ac_load_0 = read_adc_current(L0_ADC_CH);
-			data.ac_load_1 = read_adc_current(L1_ADC_CH);
-			data.ac_load_2 = read_adc_current(L2_ADC_CH);
-			data.ac_load_3 = read_adc_current(L3_ADC_CH);
+			ac_rms_0.irms_raw = read_adc_current(L0_ADC_CH);
+			ac_rms_1.irms_raw  = read_adc_current(L1_ADC_CH);
+			ac_rms_2.irms_raw  = read_adc_current(L2_ADC_CH);
+			ac_rms_3.irms_raw  = read_adc_current(L3_ADC_CH);
+			
+			irms_running_average(ac_rms_0.irms_raw, &ac_rms_0);
+			irms_running_average(ac_rms_1.irms_raw, &ac_rms_1);
+			irms_running_average(ac_rms_2.irms_raw, &ac_rms_2);
+			irms_running_average(ac_rms_3.irms_raw, &ac_rms_3);
+			
+			data.ac_load_0 = ac_rms_0.irms;
+			data.ac_load_1 = ac_rms_1.irms;
+			data.ac_load_2 = ac_rms_2.irms;
+			data.ac_load_3 = ac_rms_3.irms;
 			
 		} else { 
 			data.ac_load_0 = 0;
@@ -1570,7 +1597,7 @@ void init_flowMeter()
 {
 	flowMeter.init();
 	
-	flowMeter.setGasType(CONCENTRATOR_90_O2);
+	flowMeter.setGasType(CONCENTRATOR_92_O2_CAL);	
 	flowMeter.setFullScaleFlow(HW_ZEPHYR_FS_20_SLPM);
 	
 	// delay after POR
@@ -1802,21 +1829,53 @@ void init_app()
 	
 	config_adc();
 	
-	config_wdt();
+	free_i2c();
 	
+	config_wdt();
+		
 	init_lpr();
 	
 	// Buzzer test - OFF
 	buzzer_ctrl(NONE_ALARM_DIVISOR);
 	
 	while(1) {
-		/*
+		
 		if (flags.flagDataCollection) {
 			flags.flagDataCollection = false;
 			acquireLogCallback();
 		}
-		*/
+		
 	}
+}
+
+void free_i2c() 
+{
+	struct port_config pin_conf;
+	port_get_config_defaults(&pin_conf);
+	
+	/* Edit config to set the pin as output */
+	pin_conf.direction = PORT_PIN_DIR_OUTPUT;
+	
+	/* Set config */
+	port_pin_set_config(SCL_I2C, &pin_conf);
+	port_pin_set_output_level(SCL_I2C, true);
+	
+	port_get_config_defaults(&pin_conf);
+	
+	/* Edit config to set the pin as output */
+	pin_conf.direction = PORT_PIN_DIR_INPUT;
+	
+	/* Set config */
+	port_pin_set_config(SDA_I2C, &pin_conf);
+	
+	// toggle SCL to free SDA
+	while (!port_pin_get_input_level(SDA_I2C)) {
+		port_pin_set_output_level(SCL_I2C, false);
+		delay_ms(1);
+		port_pin_set_output_level(SCL_I2C, true);
+		delay_ms(2);
+	}	
+		
 }
 
 #if (MPR_VERSION_CONFIG == 111)
@@ -1924,7 +1983,7 @@ uint8_t check_for_technical_alarms()
 {
 	uint8_t tech_alarm = 0b0000;
 	//if (data.mpr_state == FILL && (data.ac_load_0 > compressor_overcurrent || data.ac_load_0 < compressor_undercurrent || data.compressor_temperature > compressor_overtemp)){
-	if (data.mpr_state == FILL && (data.ac_load_1 > compressor_overcurrent || data.compressor_temperature > compressor_overtemp)){
+	if (data.mpr_state == FILL && (ac_rms_1.irms_raw > compressor_overcurrent || data.compressor_temperature > compressor_overtemp)){
 
 		// Compressor on AND (compressor outside current range OR compressor overtemp)
 		//data.technical_alarm_status = ALARM_COMP_FAILURE;
@@ -2501,7 +2560,7 @@ float read_adc_current(uint8_t ch)
 	RETURN: (float) - Irms current, convert output voltage of current transformer
 */
 {
-	static const uint16_t numSamples = 100;
+	static const uint16_t numSamples = 80;
 	// read ADC channels, I dont like WAITING for read to finish
 	adc.set_positive_pin(ch);
 	adc.read_asyc(numSamples);
@@ -2719,7 +2778,7 @@ void usart_read_callback(struct usart_module *const usart_module)
 		
 	rxBuff.push_back(comm_rx_buffer[0]);
 	
-	if (rxBuff.back() == 10) {
+	if (rxBuff.back() == 10 & rxBuff.size() > 1) {
 		//uint8_t dd = rxBuff.back();
 		
 		uint8_t *t = reinterpret_cast<uint8_t*> (&rxBuff[0]);
@@ -2769,37 +2828,40 @@ uint8_t comm_handler(std::vector<uint8_t> rxBuff) {
 		// OPCODE-DATA
 		char *pch, *opcodeptr, *dataptr;
 		
+		
 		// create vector copy
 		std::vector<uint8_t> buffHolder(rxBuff);
 	
 		uint8_t *buffer = reinterpret_cast<uint8_t*> (&rxBuff[0]);
-		uint8_t *b = reinterpret_cast<uint8_t*> (&buffHolder[0]);
+		uint8_t *b = reinterpret_cast<uint8_t*> (&buffHolder[0]);		
 		dataptr = strtok((char*)b,"\n");
-		strcat(dataptr,"\n");
-		//std::string s;
-		//s.assign(dataptr);
-		//s.append("\n");
+		if (dataptr != NULL) {
+			strcat(dataptr,"\n");
+			//std::string s;
+			//s.assign(dataptr);
+			//s.append("\n");
 		
-		uint8_t framebuffer[16] = {0};
-		char holder[16][25] = {0};
-		uint8_t i = 0;
-		// strtok affects "buffer", 
-		pch = strtok((char*)buffer,",");
-		strcpy(holder[i],pch);
-		framebuffer[i++] =  (uint32_t) atoi(pch);
-		opcodeptr = pch;
-		while (pch != NULL) {
-			pch = strtok(NULL, ",");
-			//dataptr = pch;
+			uint8_t framebuffer[16] = {0};
+			char holder[16][25] = {0};
+			uint8_t i = 0;
+			// strtok affects "buffer", 
+			pch = strtok((char*)buffer,",");
 			strcpy(holder[i],pch);
-			framebuffer[i++] = (uint32_t)atoi(pch);
+			framebuffer[i++] =  (uint32_t) atoi(pch);
+			opcodeptr = pch;
+			while (pch != NULL) {
+				pch = strtok(NULL, ",");
+				//dataptr = pch;
+				strcpy(holder[i],pch);
+				framebuffer[i++] = (uint32_t)atoi(pch);
 			
-		}
-		uint8_t * ptr = framebuffer;
-		ptr += 1;
+			}
+			uint8_t * ptr = framebuffer;
+			ptr += 1;
 		
 		
 		enum serial_commands command = static_cast<serial_commands>(framebuffer[0]);
+		
 		switch (command){
 			case COMMAND_ERROR:break;
 			case COMMAND_TIMESYNC:
@@ -2817,14 +2879,18 @@ uint8_t comm_handler(std::vector<uint8_t> rxBuff) {
 				break;
 			case COMMAND_WIRELESS_AWAKE:
 				cellular.awake = true;//(bool)framebuffer[1];
-				response_code = 0;
+				response_code = 1;
 				break;
 			default:
 				printf("unrecognized operation code\r\n%s\r\n",b);
 				response_code = 0;
 		}
 		
+		
 		return response_code;
+			}
+			printf("NULL STRTOK!\r\n");
+			return 0;
 }
 
 uint8_t comm_handler(volatile uint8_t *buffer)
@@ -2927,7 +2993,9 @@ uint8_t command_set_local_recording(uint8_t status) {
 	return 0;
 }
 
-uint8_t command_reset(void) {
+uint8_t command_reset(void) 
+/* system resets, so doesn't return a value */
+{
 	printf("SYSTEM RESETTING....\r\n");
 	system_reset();
 }
@@ -2947,7 +3015,11 @@ float conv_adc_to_p(float adc_val, float conv_factor) {
 }
 
 float conv_adc_to_o2(float adc_val,float conv_factor) {
-	return (adc_val * conv_factor) + O2_OFFSET;
+	float baseValue = (adc_val * conv_factor) + O2_OFFSET;
+	float pChange = (-0.0017*(baseValue) + 0.1696);
+	return baseValue - (baseValue * pChange);
+	
+	//return (adc_val * conv_factor) + O2_OFFSET;
 }
 
 float conv_adc_to_batt(float adc_val, float conv_factor) {
@@ -2964,12 +3036,14 @@ float conv_adc_to_amps(float adc_val, float conv_factor) {
 // helper function
 float running_average(float M)
 {
-	#define LM_SIZE 10				// Buffer Size
+	//#define LM_SIZE 10				// Buffer Size
+	const uint8_t LM_SIZE = 10;
 	static float LM[LM_SIZE];			// LastMeasurements
+	
 	static BYTE index = 0;
 	static float sum = 0;
 	static BYTE count = 0;
-
+	
 	// keep sum updated to improve speed.
 	sum -= LM[index];
 	LM[index] = M;
@@ -2979,6 +3053,20 @@ float running_average(float M)
 	if (count < LM_SIZE) count++;
 
 	return sum / count;
+}
+
+void irms_running_average(float M, AC_LOAD *ac_rms) 
+{
+	
+	// keep sum updated to improve speed.
+	ac_rms->sum -= ac_rms->LM[ac_rms->index];
+	ac_rms->LM[ac_rms->index] = M;
+	ac_rms->sum += ac_rms->LM[ac_rms->index];
+	ac_rms->index++;
+	ac_rms->index = ac_rms->index % ac_rms->LM_SIZE;
+	if (ac_rms->count < ac_rms->LM_SIZE) ac_rms->count++;
+
+	ac_rms->irms = ac_rms->sum / ac_rms->count;
 }
 
 unsigned long int timeDifference(tmElements_t startTime, tmElements_t EndTime) {

@@ -5,3 +5,9 @@ Model/PowerDataModelIntegration/NH_data/
 Software/model_dev/pedox_model_integration/IVL_data/
 Software/model_dev/pedox_model_integration/NH_data/
 photos/
+Software/Atmel/rev1/release/v1.1.1-rc4/src/ASF/sam0/utils/syscalls/gcc/syscalls.o
+Software/Atmel/rev1/release/v1.1.1-rc4/src/ASF/thirdparty/fatfs/fatfs-port-r0.09/diskio.d
+Software/Atmel/rev1/release/v1.1.1-rc4/src/ASF/thirdparty/fatfs/fatfs-port-r0.09/diskio.o
+Software/Atmel/rev1/release/v1.1.1-rc4/src/ASF/thirdparty/fatfs/fatfs-port-r0.09/sam0/fattime_rtc.d
+Software/Atmel/rev1/release/v1.1.1-rc4/src/ASF/thirdparty/fatfs/fatfs-port-r0.09/sam0/fattime_rtc.o
+Software/Atmel/rev1/release/v1.1.1-rc4/src/ASF/thirdparty/fatfs/fatfs-r0.09/src/ff.d

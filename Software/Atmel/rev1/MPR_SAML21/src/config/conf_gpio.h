@@ -228,6 +228,9 @@ static const uint8_t ac_loads_array[4] = {SSR0,SSR1,SSR2,SSR3};
 #define VAC_POST_PINMUX				PINMUX_PB15A_EIC_EXTINT15
 #define VAC_POST_INTERRUPT			15
 
+#define SDA_I2C						PIN_PA08
+#define SCL_I2C						PIN_PA09
+
 
 #define CONF_STDIO_USART			SERCOM3
 #define CONF_STDIO_MUX_SETTING		USART_RX_1_TX_0_XCK_1

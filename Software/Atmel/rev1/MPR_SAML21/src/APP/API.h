@@ -153,6 +153,10 @@ float conv_adc_to_batt(float adc_val, float conv_factor);
 float conv_adc_to_amps(float adc_val, float conv_factor);
 
 float running_average(float val);
+void irms_running_average(float M, AC_LOAD *ac_rms);
+
+void free_i2c();
+
 bool fill_rate_calc(float M,bool refresh, time_t tElement);
 bool fill_rate_calc(float M,bool refresh);
 float fill_slope_calc(float M,uint8_t cmd);

@@ -81,6 +81,10 @@ void HW_ZEPHYR::setGasType(GAS_TYPES_t gasType)
 			gasConversion = gas_conversion_factor.N_10_90_O2;
 			useLinearFit = true;
 			break;
+		case CONCENTRATOR_92_O2_CAL:
+			gasConversion = gas_conversion_factor.AIR;
+			useLinearFit = true;
+			break;
 	}
 }
 
@@ -138,7 +142,10 @@ float HW_ZEPHYR::readFlow()
 		
 		if (useLinearFit) {
 			// linear fit specific to 93% oxygen
-			flowApplied = 1.1377 * flowApplied + 0.129;
+			//flowApplied = 1.1377 * flowApplied + 0.129;
+			//flowApplied = 1.1485 * flowApplied;
+			
+			flowApplied = 1.123 * flowApplied - 0.0917;
 		}else{
 			flowApplied = flowApplied * gasConversion;
 		}

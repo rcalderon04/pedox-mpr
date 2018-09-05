@@ -22,8 +22,8 @@ class SCREEN_SETTINGS : public DISP_SCREEN
 		
 		uint8_t backlight = 25;
 	private:
-		uint16_t screen_tgle_state = 1;	
-		uint16_t local_rec_tgle_state = 1;
+		uint16_t screen_tgle_state = 0xFFFF;	
+		uint16_t local_rec_tgle_state = 0xFFFF;
 }; //SCREEN_SETTINGS
 
 #endif //__SCREEN_SETTINGS_H__

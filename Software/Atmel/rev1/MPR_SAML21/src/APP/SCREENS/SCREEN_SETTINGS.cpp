@@ -42,10 +42,10 @@ void SCREEN_SETTINGS::Show(void)
 	FTImpl.Cmd_BGColor(0x002040);
 	FTImpl.Tag(TAG_SETTINGS_DETAIL_TGLE);
 	char buf[5];
-	if (!screen_tgle_state){
-		 sprintf(buf,"ON");
+	if (screen_tgle_state){
+		 sprintf(buf,"OFF");
 	}else{
-		sprintf(buf,"OFF");
+		sprintf(buf,"ON");
 	}	
 	FTImpl.Cmd_Toggle(189, 63, 70, 27, 0, screen_tgle_state, buf);
 	FTImpl.Tag(TAG_UNDEFINED);

@@ -89,7 +89,7 @@
 #define		SYSTEM_CONFIG				"PHILIPS"
 #define		OXGYEN_SENSOR_CONFIG		true
 //#define		MPR_VERSION_CONFIG			111
-#define		COMPRESSOR_OP_TEST			true		// true - disable minimum tank fill rate
+//#define		COMPRESSOR_OP_TEST			false		// true - disable minimum tank fill rate
 
 #else
 
