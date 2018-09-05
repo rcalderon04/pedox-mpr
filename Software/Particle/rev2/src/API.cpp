@@ -329,7 +329,13 @@ void serialRXhandler(int msg, std::vector<uint8_t> *buff) {
 
           // Store TIMESTAMP for later check
           s = TSjson.testArray[LPR_TIMESTAMP_IDX];
+
+          Serial.print("TIMESTAMP STORED: ");
+          Serial.println(TSjson.testArray[LPR_TIMESTAMP_IDX]);
+
           s.toCharArray(TSjson.msg[LPR_TIMESTAMP_IDX], 16);
+          s.toCharArray(TSjson.tHolder,16);
+
           static uint8_t sendIntervalCounter = 0;
           sendIntervalCounter += 1;
           if (sendIntervalCounter >= HEROKU_SEND_COUNT) {
@@ -425,20 +431,45 @@ void watchdogCallback() {
   System.reset();
 }
 
+int compareTS(String ots) {
+
+  String s = ots.substring(1,4);
+  float holder = s.toFloat();
+  int result = Time.year() - holder;
+
+  Serial.print("helpers: ");
+  Serial.print(ots);
+  Serial.print("  ");
+  Serial.print(s);
+  Serial.print("  ");
+  Serial.print(holder);
+  Serial.print("  ");
+  Serial.println(result);
+  return 0;
+}
+
 int compareTS(char* oTs)
 /*
  * compare PARTICLE TIME with other hardware TIME
- * RETURN:  1 - Timestamp is off by 5 seconds or more
- *          0 - Timestamp is under 5 second difference
+ * RETURN:  1 - Timestamp is off by 25 seconds or more
+ *          0 - Timestamp is under 25 second difference
 */
 {
   int result,holder;
   char pHolder[5];
   char *ptr = oTs;
   result = 0;
+
+  Serial.print("TIMESTAMP TO COMPARE: ");
+  Serial.println(oTs);
+
   strncpy(pHolder,ptr,4);
   holder = atoi(pHolder);
   result = Time.year() - holder;
+
+  Serial.print("year OFFSET: ");
+  Serial.println(abs(result));
+
   if (abs(result)) return 1;
 
 
@@ -447,6 +478,10 @@ int compareTS(char* oTs)
   strncpy(pHolder,ptr,2);
   holder = atoi(pHolder);
   result = Time.month() - holder;
+
+  Serial.print("month OFFSET: ");
+  Serial.println(abs(result));
+
   if (abs(result)) return 1;
 
 
@@ -455,6 +490,10 @@ int compareTS(char* oTs)
   strncpy(pHolder,ptr,2);
   holder = atoi(pHolder);
   result = Time.day() - holder;
+
+  Serial.print("day OFFSET: ");
+  Serial.println(abs(result));
+
   if (abs(result)) return 1;
 
 
@@ -463,6 +502,10 @@ int compareTS(char* oTs)
   strncpy(pHolder,ptr,2);
   holder = atoi(pHolder);
   result = Time.hour() - holder;
+
+  Serial.print("hour OFFSET: ");
+  Serial.println(abs(result));
+
   if (abs(result)) return 1;
 
 
@@ -471,6 +514,10 @@ int compareTS(char* oTs)
   strncpy(pHolder,ptr,2);
   holder = atoi(pHolder);
   result = Time.minute() - holder;
+
+  Serial.print("MINUTE OFFSET: ");
+  Serial.println(abs(result));
+
   if (abs(result)) return 1;
 
 
@@ -479,6 +526,10 @@ int compareTS(char* oTs)
   strncpy(pHolder,ptr,2);
   holder = atoi(pHolder);
   result = Time.second() - holder;
+
+  Serial.print("SECONDS OFFSET: ");
+  Serial.println(abs(result));
+
   if (abs(result) > 25) {
     return 1;
   }
@@ -571,7 +622,7 @@ void idFillData(String s[]) {
 void metaFillData(String s[]) {
 
   #if (PLATFORM_ID == PLAT_ELECTRON)
-  findLocation();
+  //findLocation();
   CellularSignal sig = Cellular.RSSI();
   TSjson.rssi = String(sig.rssi);
   TSjson.qual = String(sig.qual);

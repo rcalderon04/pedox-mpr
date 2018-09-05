@@ -10,8 +10,8 @@
  //#include "Particle.h"
  #include "API.h"
 
- PRODUCT_ID(3748);
- PRODUCT_VERSION(1);
+ PRODUCT_ID(7742);
+ PRODUCT_VERSION(2);
 
  #define ONE_DAY_MILLIS 					(24 * 60 * 60 * 1000)
  #define HALF_DAY_MILLIS         (12 * 60 * 60 * 1000)
@@ -118,7 +118,8 @@ void system_sleep_handler() {
 
   delay(100);
   // PIN + TIME, either or but the PIN is not configured on MPR application
- System.sleep(A7,RISING,SLEEP_NETWORK_STANDBY,SLEEP_LENGTH);
+ //System.sleep(A7,RISING,SLEEP_NETWORK_STANDBY,SLEEP_LENGTH);
+
  Serial.println("waking up....");
 
  //client.connect(clientURL,80);
@@ -147,6 +148,8 @@ void system_sleep_handler() {
  	 client.connect(clientURL,80);
    lastPing = millis();
 
+   // notify Particle startup
+   notify_sleep_status();
 
 
    State = RUNNING;
@@ -214,7 +217,9 @@ void system_sleep_handler() {
        }
 
 
-       if (compareTS(TSjson.msg[LPR_TIMESTAMP_IDX])) {
+       //if (compareTS(TSjson.msg[LPR_TIMESTAMP_IDX])) {
+       //if (compareTS(TSjson.testArray[LPR_TIMESTAMP_IDX])) {
+       if (compareTS(TSjson.tHolder)){
          Serial.println("timestamp offset found....event queue submitted");
          timestampUpdateFlag = true;
        }

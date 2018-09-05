@@ -136,6 +136,8 @@ struct json_t {
   String el = "";
   String status = "";
   String createdAt = "";
+
+  char tHolder[25];;
   //char msg[17][50];
   char msg[1][25]; //unused
 };
@@ -181,6 +183,7 @@ void serial_router();
 void serialRXhandler(int msg, std::vector<uint8_t> *buff);
 void notify_sleep_status();
 
+int compareTS(String ots);
 int compareTS(char* oTs);
 //void onMessage(WebSocketClient client, char* message);
 
