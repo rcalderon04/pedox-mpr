@@ -891,14 +891,19 @@ void eval_state(){
 	//data.ac_line_status 
 	static float pressure_threshold = MPR_MAX_TANK_PRESSURE;
 	static float initial_compressor_start_threshold = MPR_COMP_START_PRESSURE_MIN;
-	
+		
 	if (!(data.ac_switch_status && data.ac_line_status) || tAlarmStruct.failure_drain_flag) {
 		set_state(DRAIN);
 		initial_compressor_start_threshold = MPR_COMP_START_PRESSURE_MIN;
 		pressure_threshold = MPR_MAX_TANK_PRESSURE;
+	
+	} else if ((sys_time.callback_time - sys_time.oxygen_vent_start_time) < O2_VENT_TIMEOUT) {
+		// Prevent AC LOADS during TIMEOUT period
+		printf("AC LOADS blocked by O2_VENT_TIMEOUT \r\n");
 		
 		//oxygenVent.was_power_outage = true;
 	}else if (tAlarmStruct.failure_bypass_flag) {
+		// Technical Alarm creating STATE change to BYPASS
 		printf("technical bypass\r\n");
 		set_state(BYPASS);
 	}else{
@@ -911,28 +916,30 @@ void eval_state(){
 		
 		/*
 		PRESSURE_THRESHOLD - HYSTERESIS set to limit compressor switching
-		MPR_COMP_START_PRESSURE_MIN - input oxygen from concentrator will FILL tank (through compressor) while 
+		MPR_COMP_START_PRESSURE_MIN - input oxygen from concentrator will FILL tank (through compressor) while
 		tank pressure is low (<12 @10lpm). So, no need to turn compressor ON prior, thus lowering compressor runtime
 		*/
-		if ((sys_time.callback_time - sys_time.oxygen_vent_start_time) >= O2_VENT_TIMEOUT) {
-			if (data.avg_tank_pressure < pressure_threshold && data.psig_pressure_0 > initial_compressor_start_threshold){
-					initial_compressor_start_threshold = MPR_COMP_START_PRESSURE_MIN - 5;
-					#ifdef COMPRESSOR_OP_TEST
-						set_state(FILL);
-						fill_rate_calc(data.avg_tank_pressure,false,sys_time.callback_time);
-						pressure_threshold = MPR_MAX_TANK_PRESSURE;
-					#else
-						if (fill_rate_calc(data.avg_tank_pressure,false,sys_time.callback_time)){
-							set_state(FILL);
-							pressure_threshold = MPR_MAX_TANK_PRESSURE;
-							
-							//printf("SETTING PRESSURE THRESHOLD: %.2f \r\n",pressure_threshold);
-							
-						} else {
-							
-							set_state(BYPASS);
-						}
-					#endif
+		if (data.avg_tank_pressure < pressure_threshold && data.psig_pressure_0 > initial_compressor_start_threshold){
+			initial_compressor_start_threshold = MPR_COMP_START_PRESSURE_MIN - 5;
+			#ifdef COMPRESSOR_OP_TEST
+			
+			set_state(FILL);
+			fill_rate_calc(data.avg_tank_pressure,false,sys_time.callback_time);
+			pressure_threshold = MPR_MAX_TANK_PRESSURE;
+			
+			#else
+			
+			if (fill_rate_calc(data.avg_tank_pressure,false,sys_time.callback_time)){
+				set_state(FILL);
+				pressure_threshold = MPR_MAX_TANK_PRESSURE;
+				
+				//printf("SETTING PRESSURE THRESHOLD: %.2f \r\n",pressure_threshold);
+				
+				} else {
+				
+				set_state(BYPASS);
+			}
+			#endif
 			} else if( data.alarm_status == ALARM_LOW_02_QUAL) {
 				// do not fill tank with poor quality O2
 				//set_state(BYPASS);
@@ -944,9 +951,6 @@ void eval_state(){
 				pressure_threshold = MPR_HYSTERESIS_RESTART_PRESSURE;
 				//printf("SETTING PRESSURE THRESHOLD: %.2f \r\n",pressure_threshold);
 
-			}
-		} else {
-			printf("AC LOADS blocked by O2_VENT_TIMEOUT \r\n");
 		}
 	}
 }
@@ -1360,7 +1364,7 @@ void acquireLogCallback()
 		tmElements_t time;
 		dsRTC.getTime(time);
 		//data.callbackTime = time;
-		sys_time.callback_time = makeTime(time);;
+		sys_time.callback_time = makeTime(time);
 		
 		// check AC MAINS status
 		checkVAC();
@@ -1440,12 +1444,19 @@ void acquireLogCallback()
 		// check for technical alarms
 		check_for_technical_alarms();
 				
+		/* TO ERASE!!!!!
+		
 		// technical alarm TIMEOUT flag - sets system timeout sequence for compressor error
 		if ((data.technical_alarm_status & ALARM_COMP_FAILURE_TECHNICAL_MSK) && !tAlarmStruct.failure_bypass_flag) {
 			tAlarmStruct.failure_bypass_flag = true;
 			tAlarmStruct.failure_bypass_time = time;
 		}
 		if (tAlarmStruct.failure_bypass_flag) {
+			
+			// Maintain Alarm compressor failure alarm during BYPASS period
+			// this isn't most elegant way since other alarms could trigger a BYPASS
+			// but for now this alarm is the only way to enter BYPASS
+			data.technical_alarm_status |= ALARM_COMP_FAILURE_TECHNICAL_MSK;
 			
 			// check elapsed time
 			time_t sTime = makeTime(tAlarmStruct.failure_bypass_time);
@@ -1462,7 +1473,8 @@ void acquireLogCallback()
 				tAlarmStruct.failure_bypass_flag = false;
 			}
 		}
-		
+		*/
+				
 		// technical alarm FLAG - PCB over-temperature, switch to DRAIN mode
 		if (data.technical_alarm_status & 0x2) {
 			tAlarmStruct.failure_drain_flag = true;
@@ -1983,13 +1995,36 @@ uint8_t check_for_technical_alarms()
 {
 	uint8_t tech_alarm = 0b0000;
 	//if (data.mpr_state == FILL && (data.ac_load_0 > compressor_overcurrent || data.ac_load_0 < compressor_undercurrent || data.compressor_temperature > compressor_overtemp)){
-	if (data.mpr_state == FILL && (ac_rms_1.irms_raw > compressor_overcurrent || data.compressor_temperature > compressor_overtemp)){
+	if ((ac_rms_1.irms_raw > compressor_overcurrent || data.compressor_temperature > compressor_overtemp) || \
+			tAlarmStruct.failure_bypass_flag) {
 
 		// Compressor on AND (compressor outside current range OR compressor overtemp)
 		//data.technical_alarm_status = ALARM_COMP_FAILURE;
 		printf("TEMP: %.2f, Amps: %.2f\r\n",data.compressor_temperature, data.ac_load_1);
 		tech_alarm |= ALARM_COMP_FAILURE_TECHNICAL_MSK;
+		
+		// technical alarm TIMEOUT flag - sets system timeout sequence for compressor error
+		if (!tAlarmStruct.failure_bypass_flag) {
+			tAlarmStruct.failure_bypass_flag = true;
+			//tAlarmStruct.failure_bypass_time = time;
+			tAlarmStruct.failure_bypass_time = sys_time.callback_time;
+		}
+		if (tAlarmStruct.failure_bypass_flag) {
+			
+			// check elapsed time
+			unsigned long int elapsedSeconds = (sys_time.callback_time - tAlarmStruct.failure_bypass_time);
+			
+			// re-establish ALARM ID, so that it's clear in DATA LOG
+			//data.technical_alarm_status &= ALARM_COMP_FAILURE_TECHNICAL_MSK;
+			
+			printf("bypass from technical alarm remaining time: %d seconds\r\n",failure_bypass_timeout - elapsedSeconds );
+			// reset bypass flag when ELAPSED TIMEOUT and COMPRESSOR TEMPERATURE within operating range
+			if (elapsedSeconds >= failure_bypass_timeout && data.compressor_temperature <= compressor_overtemp) {
+				tAlarmStruct.failure_bypass_flag = false;
+			}
+		}
 	} 
+	
 	if (data.system_temperature > pcb_overtemp) {
 		//data.technical_alarm_status = ALARM_PCB_OVER_TEMP;
 		tech_alarm |= ALARM_PCB_OVER_TEMP_TECHNICAL_MSK;
@@ -1999,14 +2034,12 @@ uint8_t check_for_technical_alarms()
 		//data.technical_alarm_status = ALARM_FLOW_CAL_ERR;
 		//tech_alarm |= 1 << 2;
 		tech_alarm |= ALARM_FLOW_CAL_ERR_TECHNICAL_MSK;
-	} else {
-		//printf("no tech\r\n");
-	}
+	} 
 	
 	// NEED TO IMPLIMENT ALARM_FLOW_LOW_PRESSURE
 	/*
 	if (data.mpr_state == FILL && data.)
-	tech_alarm |= 1 << 3;
+		tech_alarm |= ALARM_FLOW_LOW_PRESSURE_TECHNICAL_MSK;
 	*/
 	
 	data.technical_alarm_status = tech_alarm;
@@ -2047,11 +2080,14 @@ uint8_t create_user_notification()
 	//else if (	data.alarm_status == ALARM_BATTERY_DEPLETION || \
 				data.alarm_status == ALARM_LOW_02_QUAL) {
 	else if (	data.alarm_status & ALARM_BATTERY_DEPLETION_CRITICAL_MSK || \
-				data.alarm_status & ALARM_LOW_02_QUAL_CRITICAL_MSK) {
+				data.alarm_status & ALARM_LOW_02_QUAL_CRITICAL_MSK || \
+				data.technical_alarm_status & ALARM_FLOW_CAL_ERR_TECHNICAL_MSK || \
+				data.technical_alarm_status & ALARM_FLOW_LOW_PRESSURE_TECHNICAL_MSK) {
 		// CASE 2				
 		data.user_notification = 2;
 	}
-	else if (	data.technical_alarm_status ) {
+	else if (	data.technical_alarm_status & ALARM_PCB_OVER_TEMP_TECHNICAL_MSK || \
+				data.technical_alarm_status & ALARM_COMP_FAILURE_TECHNICAL_MSK ) {
 		// CASE 3
 		data.user_notification = 3;
 	} 

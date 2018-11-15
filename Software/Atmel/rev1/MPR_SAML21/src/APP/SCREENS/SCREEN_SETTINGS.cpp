@@ -93,6 +93,8 @@ void SCREEN_SETTINGS::Show(void)
 	FTImpl.Tag(TAG_UNDEFINED);
 	FTImpl.RestoreContext();
 	
+	/* REMOVED in VERSION rc-5
+	
 	FTImpl.SaveContext();
 	FTImpl.ColorRGB(255, 255, 255);
 	FTImpl.Cmd_FGColor(0x003870);
@@ -110,6 +112,7 @@ void SCREEN_SETTINGS::Show(void)
 	FTImpl.Cmd_Button(70, 200, 60, 36, 26, 0, "Set Tank");
 	FTImpl.Tag(TAG_UNDEFINED);
 	FTImpl.RestoreContext();
+	*/
 	
 	FTImpl.Tag((uint8_t)TAG_POWERDOWN);
 	FTImpl.SaveContext();
@@ -183,8 +186,10 @@ void SCREEN_SETTINGS::ProcessIncomingTouch(uint8_t tag)
 			}
 			break;
 		case TAG_SETTINGS_TO_SETRESORVOIR:
+			/*
 			setActiveScreen(&LPR_SETRES_SCREEN);
 			taskResume_Display();
+			*/
 			break;
 		case TAG_POWERDOWN:
 			setActiveScreen(&LPR_LOWPOWER_SCREEN);

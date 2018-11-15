@@ -25,7 +25,7 @@ if ~isempty(nopoweridx)
         fIdx = find(~outageMatrix(:,1));
         outageMatrix = outageMatrix(fIdx,:);
                     
-        for kk=1:length(outageMatrix)
+        for kk=1:size(outageMatrix,1)
             idxSeg = [idxSeg,outageMatrix(kk,2):outageMatrix(kk,3)];
             
         end

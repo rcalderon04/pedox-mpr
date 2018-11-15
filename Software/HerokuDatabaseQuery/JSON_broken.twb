@@ -1,0 +1,1185 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 10500.17.1226.1925                               -->
+<workbook original-version='10.5' source-build='10.5.0 (10500.17.1226.1925)' source-platform='win' version='10.5' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='2018-10-16_JSON' inline='true' name='federated.0mqx7qa18o9u7118mp78h1nofwws' version='10.5'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='2018-10-16_JSON' name='semistructpassivestore-direct.05ouzkp0ywbr8j1f46fjz0ujbttv'>
+            <connection class='semistructpassivestore-direct' directory='C:/Users/rcalderon/Dropbox (IVL)/pedox-mpr/pedox-mpr/Software/HerokuDatabaseQuery' filename='2018-10-16_JSON.txt' password='' server=''>
+              <semistruct-schemas>
+                <semistruct-schema table='[2018-10-16_JSON.txt]'>
+                  <map key='data' value='true' />
+                  <map key='event' value='true' />
+                  <map key='identification' value='true' />
+                  <map key='{root}' value='true' />
+                </semistruct-schema>
+                <semistruct-schema-sequel table='[2018-10-16_JSON.txt]'>
+                  <semistruct-schema-node global-name='meta'>
+                    <name>meta</name>
+                    <parent-name />
+                    <type>object</type>
+                    <is-selected>false</is-selected>
+                    <is-newly-discovered>true</is-newly-discovered>
+                    <sample-data />
+                  </semistruct-schema-node>
+                  <semistruct-schema-node global-name='meta.latitude'>
+                    <name>latitude</name>
+                    <parent-name>meta</parent-name>
+                    <type>string</type>
+                    <is-selected>false</is-selected>
+                    <is-newly-discovered>true</is-newly-discovered>
+                    <sample-data />
+                  </semistruct-schema-node>
+                  <semistruct-schema-node global-name='meta.longitude'>
+                    <name>longitude</name>
+                    <parent-name>meta</parent-name>
+                    <type>string</type>
+                    <is-selected>false</is-selected>
+                    <is-newly-discovered>true</is-newly-discovered>
+                    <sample-data />
+                  </semistruct-schema-node>
+                  <semistruct-schema-node global-name='meta.qual'>
+                    <name>qual</name>
+                    <parent-name>meta</parent-name>
+                    <type>string</type>
+                    <is-selected>false</is-selected>
+                    <is-newly-discovered>true</is-newly-discovered>
+                    <sample-data>43</sample-data>
+                  </semistruct-schema-node>
+                  <semistruct-schema-node global-name='meta.rssi'>
+                    <name>rssi</name>
+                    <parent-name>meta</parent-name>
+                    <type>string</type>
+                    <is-selected>false</is-selected>
+                    <is-newly-discovered>true</is-newly-discovered>
+                    <sample-data>-93</sample-data>
+                  </semistruct-schema-node>
+                </semistruct-schema-sequel>
+              </semistruct-schemas>
+            </connection>
+          </named-connection>
+        </named-connections>
+        <relation connection='semistructpassivestore-direct.05ouzkp0ywbr8j1f46fjz0ujbttv' name='2018-10-16_JSON.txt' table='[2018-10-16_JSON.txt]' type='table' />
+        <cols>
+          <map key='[AC0]' value='[2018-10-16_JSON.txt].[data.AC0]' />
+          <map key='[AC1]' value='[2018-10-16_JSON.txt].[data.AC1]' />
+          <map key='[AC2]' value='[2018-10-16_JSON.txt].[data.AC2]' />
+          <map key='[AC3]' value='[2018-10-16_JSON.txt].[data.AC3]' />
+          <map key='[AuxPressure]' value='[2018-10-16_JSON.txt].[data.AuxPressure]' />
+          <map key='[Document Index (generated)]' value='[2018-10-16_JSON.txt].[Document Index (generated)]' />
+          <map key='[PCBtemperature]' value='[2018-10-16_JSON.txt].[data.PCBtemperature]' />
+          <map key='[acLineStatus]' value='[2018-10-16_JSON.txt].[data.acLineStatus]' />
+          <map key='[acSwitchStatus]' value='[2018-10-16_JSON.txt].[data.acSwitchStatus]' />
+          <map key='[alarmO2]' value='[2018-10-16_JSON.txt].[data.alarmO2]' />
+          <map key='[alarmSD]' value='[2018-10-16_JSON.txt].[data.alarmSD]' />
+          <map key='[alarmSystem]' value='[2018-10-16_JSON.txt].[data.alarmSystem]' />
+          <map key='[batteryVoltage]' value='[2018-10-16_JSON.txt].[data.batteryVoltage]' />
+          <map key='[compressorTemp]' value='[2018-10-16_JSON.txt].[data.compressorTemp]' />
+          <map key='[criticalAlarm]' value='[2018-10-16_JSON.txt].[data.criticalAlarm]' />
+          <map key='[data.]' value='[2018-10-16_JSON.txt].[data.]' />
+          <map key='[flowrate]' value='[2018-10-16_JSON.txt].[data.flowrate]' />
+          <map key='[humidity]' value='[2018-10-16_JSON.txt].[data.humidity]' />
+          <map key='[id]' value='[2018-10-16_JSON.txt].[event.id]' />
+          <map key='[mprPressure]' value='[2018-10-16_JSON.txt].[data.mprPressure]' />
+          <map key='[mprState]' value='[2018-10-16_JSON.txt].[data.mprState]' />
+          <map key='[name (data)]' value='[2018-10-16_JSON.txt].[data.name]' />
+          <map key='[name (identification)]' value='[2018-10-16_JSON.txt].[identification.name]' />
+          <map key='[o2Percent]' value='[2018-10-16_JSON.txt].[data.o2Percent]' />
+          <map key='[part (data)]' value='[2018-10-16_JSON.txt].[data.part]' />
+          <map key='[part (identification)]' value='[2018-10-16_JSON.txt].[identification.part]' />
+          <map key='[patientPressure]' value='[2018-10-16_JSON.txt].[data.patientPressure]' />
+          <map key='[reservoirSize]' value='[2018-10-16_JSON.txt].[data.reservoirSize]' />
+          <map key='[statusSDLogging]' value='[2018-10-16_JSON.txt].[data.statusSDLogging]' />
+          <map key='[swVersion (data)]' value='[2018-10-16_JSON.txt].[data.swVersion]' />
+          <map key='[swVersion (identification)]' value='[2018-10-16_JSON.txt].[identification.swVersion]' />
+          <map key='[techAlarm]' value='[2018-10-16_JSON.txt].[data.techAlarm]' />
+          <map key='[temperature]' value='[2018-10-16_JSON.txt].[data.temperature]' />
+          <map key='[timeRemainingO2]' value='[2018-10-16_JSON.txt].[data.timeRemainingO2]' />
+          <map key='[timestamp]' value='[2018-10-16_JSON.txt].[data.timestamp]' />
+          <map key='[value]' value='[2018-10-16_JSON.txt].[value]' />
+          <map key='[volumeO2]' value='[2018-10-16_JSON.txt].[data.volumeO2]' />
+          <map key='[warnAlarm]' value='[2018-10-16_JSON.txt].[data.warnAlarm]' />
+        </cols>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>Document Index (generated)</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Document Index (generated)]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>Document Index (generated)</remote-alias>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[data.]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.AC0</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[AC0]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.AC0</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.AC1</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[AC1]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.AC1</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.AC2</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[AC2]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.AC2</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.AC3</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[AC3]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.AC3</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.AuxPressure</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[AuxPressure]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.AuxPressure</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.PCBtemperature</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[PCBtemperature]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.PCBtemperature</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.acLineStatus</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[acLineStatus]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.acLineStatus</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.acSwitchStatus</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[acSwitchStatus]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.acSwitchStatus</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.alarmO2</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[alarmO2]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.alarmO2</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.alarmSD</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[alarmSD]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.alarmSD</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.alarmSystem</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[alarmSystem]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.alarmSystem</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.batteryVoltage</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[batteryVoltage]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.batteryVoltage</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.compressorTemp</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[compressorTemp]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.compressorTemp</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.criticalAlarm</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[criticalAlarm]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.criticalAlarm</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.flowrate</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[flowrate]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.flowrate</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.humidity</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[humidity]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.humidity</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.mprPressure</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[mprPressure]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.mprPressure</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.mprState</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[mprState]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.mprState</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[name (data)]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.name</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.o2Percent</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[o2Percent]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.o2Percent</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.part</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[part (data)]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.part</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.patientPressure</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[patientPressure]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.patientPressure</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.reservoirSize</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[reservoirSize]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.reservoirSize</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.statusSDLogging</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[statusSDLogging]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.statusSDLogging</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.swVersion</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[swVersion (data)]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.swVersion</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.techAlarm</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[techAlarm]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.techAlarm</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.temperature</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[temperature]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.temperature</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.timeRemainingO2</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[timeRemainingO2]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.timeRemainingO2</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.timestamp</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[timestamp]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.timestamp</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.volumeO2</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[volumeO2]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.volumeO2</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.warnAlarm</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[warnAlarm]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>data.warnAlarm</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>event.id</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[id]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>event.id</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>identification.name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[name (identification)]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>identification.name</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>identification.part</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[part (identification)]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>identification.part</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>identification.swVersion</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[swVersion (identification)]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>identification.swVersion</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>value</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[value]</local-name>
+            <parent-name>[2018-10-16_JSON.txt]</parent-name>
+            <remote-alias>value</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[AC0]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.AC0</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column datatype='string' name='[AC1]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.AC1</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column datatype='string' name='[AC2]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.AC2</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column datatype='string' name='[AC3]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.AC3</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Aux Pressure' datatype='string' name='[AuxPressure]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.AuxPressure</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='T' datatype='datetime' name='[Calculation_770678539323879424]' role='dimension' type='ordinal'>
+        <calculation class='tableau' formula='DATEPARSE(&apos;YYYYMMddHHmmss&apos;,REPLACE([timestamp],&quot;T&quot;,&quot;&quot;))' />
+      </column>
+      <column aggregation='Sum' datatype='integer' name='[Document Index (generated)]' role='dimension' type='ordinal'>
+        <desc>
+          <formatted-text>
+            <run>Document Index (generated)</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column datatype='integer' name='[Number of Records]' role='measure' type='quantitative' user:auto-column='numrec'>
+        <calculation class='tableau' formula='1' />
+      </column>
+      <column caption='PC Btemperature' datatype='string' name='[PCBtemperature]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.PCBtemperature</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Ac Line Status' datatype='string' name='[acLineStatus]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.acLineStatus</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Ac Switch Status' datatype='string' name='[acSwitchStatus]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.acSwitchStatus</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column datatype='string' name='[alarmO2]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.alarmO2</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Alarm SD' datatype='string' name='[alarmSD]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.alarmSD</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Alarm System' datatype='string' name='[alarmSystem]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.alarmSystem</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Battery Voltage' datatype='string' name='[batteryVoltage]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.batteryVoltage</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Compressor Temp' datatype='string' name='[compressorTemp]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.compressorTemp</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Critical Alarm' datatype='string' name='[criticalAlarm]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.criticalAlarm</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Data.' datatype='string' name='[data.]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Flowrate' datatype='string' name='[flowrate]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.flowrate</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Humidity' datatype='string' name='[humidity]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.humidity</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Id' datatype='string' name='[id]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>event.id</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Mpr Pressure' datatype='string' name='[mprPressure]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.mprPressure</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Mpr State' datatype='string' name='[mprState]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.mprState</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Name (Data)' datatype='string' name='[name (data)]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.name</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Name (Identification)' datatype='string' name='[name (identification)]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>identification.name</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column datatype='string' name='[o2Percent]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.o2Percent</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Part (Data)' datatype='string' name='[part (data)]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.part</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Part (Identification)' datatype='string' name='[part (identification)]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>identification.part</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Patient Pressure' datatype='string' name='[patientPressure]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.patientPressure</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Reservoir Size' datatype='string' name='[reservoirSize]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.reservoirSize</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Status SD Logging' datatype='string' name='[statusSDLogging]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.statusSDLogging</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column datatype='string' name='[swVersion (data)]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.swVersion</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column datatype='string' name='[swVersion (identification)]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>identification.swVersion</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Tech Alarm' datatype='string' name='[techAlarm]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.techAlarm</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Temperature' datatype='string' name='[temperature]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.temperature</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column datatype='string' name='[timeRemainingO2]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.timeRemainingO2</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Timestamp' datatype='string' name='[timestamp]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.timestamp</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Value' datatype='string' name='[value]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>value</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column datatype='string' name='[volumeO2]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.volumeO2</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Warn Alarm' datatype='string' name='[warnAlarm]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.warnAlarm</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <folder name='2018-10-16 Json' role='dimensions'>
+        <folder-item name='[Document Index (generated)]' type='field' />
+        <folder-item name='[value]' type='field' />
+      </folder>
+      <folder name='Data' role='dimensions'>
+        <folder-item name='[AC0]' type='field' />
+        <folder-item name='[AC1]' type='field' />
+        <folder-item name='[AC2]' type='field' />
+        <folder-item name='[AC3]' type='field' />
+        <folder-item name='[AuxPressure]' type='field' />
+        <folder-item name='[PCBtemperature]' type='field' />
+        <folder-item name='[acLineStatus]' type='field' />
+        <folder-item name='[acSwitchStatus]' type='field' />
+        <folder-item name='[alarmO2]' type='field' />
+        <folder-item name='[alarmSD]' type='field' />
+        <folder-item name='[alarmSystem]' type='field' />
+        <folder-item name='[batteryVoltage]' type='field' />
+        <folder-item name='[compressorTemp]' type='field' />
+        <folder-item name='[criticalAlarm]' type='field' />
+        <folder-item name='[data.]' type='field' />
+        <folder-item name='[flowrate]' type='field' />
+        <folder-item name='[humidity]' type='field' />
+        <folder-item name='[mprPressure]' type='field' />
+        <folder-item name='[mprState]' type='field' />
+        <folder-item name='[name (data)]' type='field' />
+        <folder-item name='[o2Percent]' type='field' />
+        <folder-item name='[part (data)]' type='field' />
+        <folder-item name='[patientPressure]' type='field' />
+        <folder-item name='[reservoirSize]' type='field' />
+        <folder-item name='[statusSDLogging]' type='field' />
+        <folder-item name='[swVersion (data)]' type='field' />
+        <folder-item name='[techAlarm]' type='field' />
+        <folder-item name='[temperature]' type='field' />
+        <folder-item name='[timeRemainingO2]' type='field' />
+        <folder-item name='[timestamp]' type='field' />
+        <folder-item name='[volumeO2]' type='field' />
+        <folder-item name='[warnAlarm]' type='field' />
+      </folder>
+      <folder name='Event' role='dimensions'>
+        <folder-item name='[id]' type='field' />
+      </folder>
+      <folder name='Identification' role='dimensions'>
+        <folder-item name='[name (identification)]' type='field' />
+        <folder-item name='[part (identification)]' type='field' />
+        <folder-item name='[swVersion (identification)]' type='field' />
+      </folder>
+      <layout dim-ordering='alphabetic' dim-percentage='0.863354' measure-ordering='alphabetic' measure-percentage='0.136646' show-structure='false' user-set-layout='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <field-sort-info field-sort-order-type='custom-order'>
+        <field-sort-custom-order field='Document Index (generated)' />
+        <field-sort-custom-order field='data.' />
+        <field-sort-custom-order field='AC0' />
+        <field-sort-custom-order field='AC1' />
+        <field-sort-custom-order field='AC2' />
+        <field-sort-custom-order field='AC3' />
+        <field-sort-custom-order field='AuxPressure' />
+        <field-sort-custom-order field='PCBtemperature' />
+        <field-sort-custom-order field='acLineStatus' />
+        <field-sort-custom-order field='acSwitchStatus' />
+        <field-sort-custom-order field='alarmO2' />
+        <field-sort-custom-order field='alarmSD' />
+        <field-sort-custom-order field='alarmSystem' />
+        <field-sort-custom-order field='batteryVoltage' />
+        <field-sort-custom-order field='compressorTemp' />
+        <field-sort-custom-order field='criticalAlarm' />
+        <field-sort-custom-order field='flowrate' />
+        <field-sort-custom-order field='humidity' />
+        <field-sort-custom-order field='mprPressure' />
+        <field-sort-custom-order field='mprState' />
+        <field-sort-custom-order field='name (data)' />
+        <field-sort-custom-order field='o2Percent' />
+        <field-sort-custom-order field='part (data)' />
+        <field-sort-custom-order field='patientPressure' />
+        <field-sort-custom-order field='reservoirSize' />
+        <field-sort-custom-order field='statusSDLogging' />
+        <field-sort-custom-order field='swVersion (data)' />
+        <field-sort-custom-order field='techAlarm' />
+        <field-sort-custom-order field='temperature' />
+        <field-sort-custom-order field='timeRemainingO2' />
+        <field-sort-custom-order field='timestamp' />
+        <field-sort-custom-order field='Calculation_770678539323879424' />
+        <field-sort-custom-order field='Calculation_770678539327467522' />
+        <field-sort-custom-order field='volumeO2' />
+        <field-sort-custom-order field='warnAlarm' />
+        <field-sort-custom-order field='id' />
+        <field-sort-custom-order field='name (identification)' />
+        <field-sort-custom-order field='part (identification)' />
+        <field-sort-custom-order field='swVersion (identification)' />
+        <field-sort-custom-order field='value' />
+      </field-sort-info>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='2018-10-16_JSON' name='federated.0mqx7qa18o9u7118mp78h1nofwws' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0mqx7qa18o9u7118mp78h1nofwws'>
+            <column caption='T' datatype='datetime' name='[Calculation_770678539323879424]' role='dimension' type='ordinal'>
+              <calculation class='tableau' formula='DATEPARSE(&apos;YYYYMMddHHmmss&apos;,REPLACE([timestamp],&quot;T&quot;,&quot;&quot;))' />
+            </column>
+            <column caption='Id' datatype='string' name='[id]' role='dimension' type='nominal'>
+              <desc>
+                <formatted-text>
+                  <run>event.id</run>
+                </formatted-text>
+              </desc>
+            </column>
+            <column caption='Mpr Pressure' datatype='string' name='[mprPressure]' role='dimension' type='nominal'>
+              <desc>
+                <formatted-text>
+                  <run>data.mprPressure</run>
+                </formatted-text>
+              </desc>
+            </column>
+            <column caption='Mpr State' datatype='string' name='[mprState]' role='dimension' type='nominal'>
+              <desc>
+                <formatted-text>
+                  <run>data.mprState</run>
+                </formatted-text>
+              </desc>
+            </column>
+            <column caption='Name (Identification)' datatype='string' name='[name (identification)]' role='dimension' type='nominal'>
+              <desc>
+                <formatted-text>
+                  <run>identification.name</run>
+                </formatted-text>
+              </desc>
+            </column>
+            <column-instance column='[Calculation_770678539323879424]' derivation='None' name='[none:Calculation_770678539323879424:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[id]' derivation='None' name='[none:id:nk]' pivot='key' type='nominal' />
+            <column-instance column='[mprPressure]' derivation='None' name='[none:mprPressure:nk]' pivot='key' type='nominal' />
+            <column-instance column='[mprState]' derivation='None' name='[none:mprState:nk]' pivot='key' type='nominal' />
+            <column-instance column='[name (identification)]' derivation='None' name='[none:name (identification):nk]' pivot='key' type='nominal' />
+            <column caption='Timestamp' datatype='string' name='[timestamp]' role='dimension' type='nominal'>
+              <desc>
+                <formatted-text>
+                  <run>data.timestamp</run>
+                </formatted-text>
+              </desc>
+            </column>
+            <column-instance column='[Calculation_770678539323879424]' derivation='Second-Trunc' name='[tsc:Calculation_770678539323879424:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.0mqx7qa18o9u7118mp78h1nofwws].[none:Calculation_770678539323879424:qk]' included-values='in-range'>
+            <min>#2018-10-05 00:00:00#</min>
+            <max>#2018-10-16 23:59:59#</max>
+          </filter>
+          <filter class='categorical' column='[federated.0mqx7qa18o9u7118mp78h1nofwws].[none:id:nk]'>
+            <groupfilter function='member' level='[none:id:nk]' member='&quot;update/data&quot;' user:ui-domain='relevant' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0mqx7qa18o9u7118mp78h1nofwws].[none:mprState:nk]'>
+            <groupfilter function='union' user:ui-domain='relevant' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:mprState:nk]' member='&quot;0&quot;' />
+              <groupfilter function='member' level='[none:mprState:nk]' member='&quot;1&quot;' />
+              <groupfilter function='member' level='[none:mprState:nk]' member='&quot;2&quot;' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0mqx7qa18o9u7118mp78h1nofwws].[none:name (identification):nk]'>
+            <groupfilter function='member' level='[none:name (identification):nk]' member='&quot;MPR002&quot;' user:ui-domain='relevant' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0mqx7qa18o9u7118mp78h1nofwws].[none:mprState:nk]</column>
+            <column>[federated.0mqx7qa18o9u7118mp78h1nofwws].[none:Calculation_770678539323879424:qk]</column>
+            <column>[federated.0mqx7qa18o9u7118mp78h1nofwws].[none:id:nk]</column>
+            <column>[federated.0mqx7qa18o9u7118mp78h1nofwws].[none:name (identification):nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0mqx7qa18o9u7118mp78h1nofwws].[none:mprState:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([federated.0mqx7qa18o9u7118mp78h1nofwws].[none:id:nk] / [federated.0mqx7qa18o9u7118mp78h1nofwws].[none:mprPressure:nk])</rows>
+        <cols>[federated.0mqx7qa18o9u7118mp78h1nofwws].[tsc:Calculation_770678539323879424:qk]</cols>
+      </table>
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' maximized='true' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0mqx7qa18o9u7118mp78h1nofwws].[none:mprState:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0mqx7qa18o9u7118mp78h1nofwws].[none:Calculation_770678539323879424:qk]</field>
+            <field>[federated.0mqx7qa18o9u7118mp78h1nofwws].[none:id:nk]</field>
+            <field>[federated.0mqx7qa18o9u7118mp78h1nofwws].[none:mprPressure:nk]</field>
+            <field>[federated.0mqx7qa18o9u7118mp78h1nofwws].[none:mprState:nk]</field>
+            <field>[federated.0mqx7qa18o9u7118mp78h1nofwws].[none:name (identification):nk]</field>
+            <field>[federated.0mqx7qa18o9u7118mp78h1nofwws].[none:timestamp:nk]</field>
+            <field>[federated.0mqx7qa18o9u7118mp78h1nofwws].[none:value:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Sheet 1' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>

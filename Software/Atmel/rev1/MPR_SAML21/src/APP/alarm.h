@@ -55,7 +55,7 @@ const float underpressure_multiplier			= 0.03;		// 3% of full pressure rating
 const float overpressure_multiplier				= 1.2;
 const float empty_tank_cutoff_time_remaining	= 5;	// minutes
 const float empty_tank_cutoff_yield_threshold	= 15;	// minutes
-const float minumum_o2_flow						= 0.4;					// LPM
+const float minumum_o2_flow						= 0.4;	// LPM
 const float ALARM_TANK_EMPTY_RED				= 20;	// PSIG			//(MPR_MAX_TANK_PRESSURE * .03);
 const float compressor_overcurrent				= 5;	// amps
 const float compressor_undercurrent				= .2;	// amps
@@ -68,7 +68,7 @@ const float rotameter_overpressure				= 30;	// psig
 const float roatmeter_underpressure				= 15;	// psig
 
 #define failure_bypass_timeout			900			// seconds
-#define O2_VENT_TIMEOUT					9			// seconds, allow FANS time to vent chamber in case of O2 leak
+#define O2_VENT_TIMEOUT					30			// seconds, allow FANS time to vent chamber in case of O2 leak
 
 struct oxygen_vent_struct {
 	bool was_power_outage = true;
@@ -78,7 +78,8 @@ extern oxygen_vent_struct oxygenVent;
 struct technical_alarm_struct {
 	bool failure_bypass_flag = false;
 	bool failure_drain_flag = false;
-	tmElements_t failure_bypass_time;
+	//tmElements_t failure_bypass_time;
+	time_t failure_bypass_time;
 };
 extern technical_alarm_struct tAlarmStruct;
 
@@ -110,6 +111,7 @@ enum alarm_state {
 #define ALARM_COMP_FAILURE_TECHNICAL_MSK			1 << 0
 #define ALARM_PCB_OVER_TEMP_TECHNICAL_MSK			1 << 1
 #define ALARM_FLOW_CAL_ERR_TECHNICAL_MSK			1 << 2
+#define ALARM_FLOW_LOW_PRESSURE_TECHNICAL_MSK		1 << 3
 #endif
 
 #endif /* ALARM_H_ */

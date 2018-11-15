@@ -17,7 +17,7 @@ for i=1:length(modelData)
 end
 
 legend(['Power Data',L],'Location','best');
-saveas(h2,[dirPath,'performanceCDFsummation ALL',t,'.png']);
+saveas(h2,[dirPath,filesep,'performanceCDFsummation ALL',t,'.png']);
 
 for i=1:length(modelData)
     cStruct(i) = catstruct(modelData(i).oxygen,modelData(i).modelinput);
@@ -35,7 +35,7 @@ for i=1:length(modelData)
     title([cStruct(i).resString,...
         t]);
     
-    saveas(hh,[dirPath,'performanceCDF',t,'.png']);
+    saveas(hh,[dirPath,filesep,'performanceCDF',t,'.png']);
     
     h1 = figure;grid on;hold on;
     
@@ -49,7 +49,7 @@ for i=1:length(modelData)
     title([cStruct(i).resString,...
         t]);
     
-    saveas(h1,[dirPath,'performanceCDFsummation',t,'.png']);
+    saveas(h1,[dirPath,filesep,'performanceCDFsummation',t,'.png']);
     close all;
     %plot(modelData(i).CDF.performanceTimebin,modelData(i).CDF.performanceCDF);
     %plot(modelData(i).CDF.performanceTimebin,modelData(i).CDF.performanceOccurance);
@@ -64,7 +64,7 @@ for i=1:length(modelData)
 end
 tt = struct2table(cStruct);
 
-writetable(tt,[dirPath,'modelStats.csv']);
+writetable(tt,[dirPath,filesep,'modelStats.csv']);
 
 
 

@@ -154,7 +154,138 @@ output = runModelMPR(simplePowerTimeseries);
 
 save([dirPath,'modelMPR'],'output','-v7.3');
 
+%% RUN MPR MODEL with POWER SERIES and PATIENT LOAD
 
+RunPatientModel = true;
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+if RunPatientModel
+    
+pData = importPatientDataset([pwd,filesep,'Merged_dataset.xlsx'],'Consolidated_dataset_clean');
+pData = modifyPatientData(pData);
+
+idx = strfind(filename,'_');
+facilityIdx = find(contains(pData.facilityfacty,lower(filename(1:idx-1))));
+
+
+simpleFlowTimeSeries = struct;
+simpleFlowTimeSeries.TIMESTAMPUTC = data.TIMESTAMPUTC;    
+simpleFlowTimeSeries.flowHigh = zeros(length(simpleFlowTimeSeries.TIMESTAMPUTC),1);
+simpleFlowTimeSeries.flowLow = zeros(length(simpleFlowTimeSeries.TIMESTAMPUTC),1);
+simpleFlowTimeSeries.uuid = cell(length(simpleFlowTimeSeries.TIMESTAMPUTC),1);
+simpleFlowTimeSeries.flowSetting = {'High','Low'};
+
+simpleFlowTimeSeries.patientTreatment = {};
+
+for i=1:length(facilityIdx)
+    ts = find(simpleFlowTimeSeries.TIMESTAMPUTC >= pData.enrollDT(facilityIdx(i)) &...
+        simpleFlowTimeSeries.TIMESTAMPUTC <= pData.endTreatmentDT(facilityIdx(i)));
+    simpleFlowTimeSeries.uuid(ts) = pData.uuid(facilityIdx(i));
+    simpleFlowTimeSeries.flowHigh(ts) = pData.oxygenDeliveryHigh(facilityIdx(i));
+    simpleFlowTimeSeries.flowLow(ts) = pData.oxygenDeliveryLow(facilityIdx(i));
+
+    simpleFlowTimeSeries.patientTreatment{i,1} = pData.uuid(facilityIdx(i));
+    simpleFlowTimeSeries.patientTreatment{i,2} = min(ts);
+    simpleFlowTimeSeries.patientTreatment{i,3} = max(ts);
+    simpleFlowTimeSeries.patientTreatment{i,4} = pData.oxygenDeliveryHigh(facilityIdx(i));
+    simpleFlowTimeSeries.patientTreatment{i,5} = pData.oxygenDeliveryLow(facilityIdx(i));
+    if ~isempty(ts)
+        simpleFlowTimeSeries.patientTreatment{i,6} = simpleFlowTimeSeries.TIMESTAMPUTC(min(ts));
+        simpleFlowTimeSeries.patientTreatment{i,7} = simpleFlowTimeSeries.TIMESTAMPUTC(max(ts));
+    else
+        simpleFlowTimeSeries.patientTreatment{i,6} = [];
+        simpleFlowTimeSeries.patientTreatment{i,7} = [];
+    end
+    
+end
+
+writetable(pData,[dirPath,'modifiedMergedDataset.xlsx']);
+
+mprOutputWithPatientData = runModelMPR_patientLoad(simplePowerTimeseries,simpleFlowTimeSeries);
+save([dirPath,'modelMPRwithPatientData'],'mprOutputWithPatientData','-v7.3');
+
+% try to add patient specific care information, 
+% how many liters a patient is treated
+% - liters from MPR
+% - liters delievered to patient (total liters)
+% - percent coverage by MPR
+
+for ii=1:size(simpleFlowTimeSeries.patientTreatment,1)
+    dx = find(~cellfun(@isempty,mprOutputWithPatientData(1).modelRawTimeSeries.uuid));
+    [uuid,l,idx] = unique(mprOutputWithPatientData(1).modelRawTimeSeries.uuid(dx));
+    dd = findseq(idx);
+    for ij=1:length(dd)
+        idxes = dx(dd(ij,2):dd(ij,3));
+        
+        % power off and oxygen not empty
+        mprDeliveryIdx = idxes & ~mprOutputWithPatientData(1).modelRawTimeSeries.powerStatus(idxes) &...
+            ~mprOutputWithPatientData(1).modelRawTimeSeries.oxygenOutage(idxes);
+        
+        % power on
+        oxygenDeliveryIdx = idxes & mprOutputWithPatientData(1).modelRawTimeSeries.powerStatus(idxes);
+        
+        oxygenOutageIdx = idxes & mprOutputWithPatientData(1).modelRawTimeSeries.powerStatus(idxes) &...
+            mprOutputWithPatientData(1).modelRawTimeSeries.oxygenOutage(idxes);
+        
+        powerOutageIdx = idxes & mprOutputWithPatientData(1).modelRawTimeSeries.powerStatus(idxes);
+        
+        litersDelivered = mprOutputWithPatientData(1).modelRawTimeSeries.flowRate(oxygenDeliveryIdx) .*...
+            mprOutputWithPatientData(1).modelRawTimeSeries.timestamp(oxygenDeliveryIdx);
+        
+        mprLitersDelivered = mprOutputWithPatientData(1).modelRawTimeSeries.flowRate(mprDeliveryIdx) .*...
+            mprOutputWithPatientData(1).modelRawTimeSeries.timestamp(mprDeliveryIdx);
+        
+        timeOxygenOutage = sum(mprOutputWithPatientData(1).modelRawTimeSeries.timestamp(oxygenOutageIdx));
+        
+        timePowerOutage = sum(mprOutputWithPatientData(1).modelRawTimeSeries.timestamp(powerOutageIdx));
+        
+        
+        
+    end
+    
+end
+
+sC  = cell2table(simpleFlowTimeSeries.patientTreatment);
+sC.Properties.VariableNames = {'uuid','treamentStartIdx','treamentStopIdx','flowHigh','flowLow','treatmentStartDT','treatmentStopDT'};
+
+writetable(sC,[dirPath,'patientTreatment.csv']);
+
+try
+ii = 1;
+for i=1:length(mprOutputWithPatientData)
+    T = struct2table(mprOutputWithPatientData(i).modelRawTimeSeries);
+    writetable(T,[dirPath,'patientModelRawTimeSeries_',num2str(i),'.csv']);
+    
+    mprOutputWithPatientData(i).modelinput.id = mprOutputWithPatientData(i).id;
+    if (length(mprOutputWithPatientData(i).oxygenOutageIdentifier.uuid) > 1)
+        fNames = fieldnames(mprOutputWithPatientData(i).oxygenOutageIdentifier);
+        for k=1:length(mprOutputWithPatientData(i).oxygenOutageIdentifier.uuid)
+            for j=1:length(fNames)
+                tStruct.(fNames{j}) = mprOutputWithPatientData(i).oxygenOutageIdentifier.(fNames{j})(k);
+            end
+            cStruct(ii) = catstruct(tStruct,...
+                mprOutputWithPatientData(i).modelinput);
+            ii = ii + 1;
+        end
+    else
+        cStruct(ii) = catstruct(mprOutputWithPatientData(i).oxygenOutageIdentifier,...
+            mprOutputWithPatientData(i).modelinput);
+        ii = ii + 1;
+    end
+    
+    
+    %cStruct(i).id = mprOutputWithPatientData(i).id;
+end
+
+catch me
+    
+end
+
+T = struct2table(cStruct);
+writetable(T,[dirPath,'patientOutageIdentifier.csv']);
+
+end
+
+%%
 
 % hh = figure;grid on;hold on;
 % plot(output.CDF.performanceTimebin,output.CDF.performanceCDF);
@@ -194,8 +325,15 @@ xlabel('Power Outage [minutes]');
 legend('TimeWeighted','Occurance');
 saveas(h2,[dirPath,filename,'powerCDF.png']);
 
+mprM = [dirPath,'mprModel'];
+mkdir(mprM);
+plotModelData( output,stats, mprM);
 
-plotModelData( output,stats, dirPath );
+if RunPatientModel
+mprM = [dirPath,'mprModelwithPatientData'];
+mkdir(mprM);
+plotModelDataWithPatientData( mprOutputWithPatientData,stats, mprM);
+end
 
 
 % save([dirPath,PR,'_CDF_Data'],'cdf');
