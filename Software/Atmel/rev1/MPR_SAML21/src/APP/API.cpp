@@ -1392,8 +1392,43 @@ void acquireLogCallback()
 		//get data from Hardware
 		data.slpm_flow_rate = flowMeter.readFlow();
 		
-		// update ADC external reference for calculations
-		update_adc_reference(50);
+		
+		
+		if (data.ac_switch_status) {
+			
+			//manually set reference to 3V3, for calculations
+			adc.adc_conv.reference = 3.3;
+			
+			// AC load invalid when AC Mains OFF
+			ac_rms_0.irms_raw = read_adc_current(L0_ADC_CH);
+			ac_rms_1.irms_raw  = read_adc_current(L1_ADC_CH);
+			ac_rms_2.irms_raw  = read_adc_current(L2_ADC_CH);
+			ac_rms_3.irms_raw  = read_adc_current(L3_ADC_CH);
+			
+			irms_running_average(ac_rms_0.irms_raw, &ac_rms_0);
+			irms_running_average(ac_rms_1.irms_raw, &ac_rms_1);
+			irms_running_average(ac_rms_2.irms_raw, &ac_rms_2);
+			irms_running_average(ac_rms_3.irms_raw, &ac_rms_3);
+			
+			data.ac_load_0 = ac_rms_0.irms;
+			data.ac_load_1 = ac_rms_1.irms;
+			data.ac_load_2 = ac_rms_2.irms;
+			data.ac_load_3 = ac_rms_3.irms;
+			
+		} else {
+			// update ADC external reference for calculations
+			// v1.1.1-rc11, moved update reference to ONLY when SWITCH STATUS active
+			update_adc_reference(50);	
+			irms_running_average(0, &ac_rms_0);
+			irms_running_average(0, &ac_rms_1);
+			irms_running_average(0, &ac_rms_2);
+			irms_running_average(0, &ac_rms_3);
+			
+			data.ac_load_0 = 0;
+			data.ac_load_1 = 0;
+			data.ac_load_2 = 0;
+			data.ac_load_3 = 0;
+		}
 		
 		float t = read_adc(P0_ADC_CH,50);
 		data.psig_pressure_0 = conv_adc_to_p(t,P0_CONV);
@@ -1412,35 +1447,7 @@ void acquireLogCallback()
 	
 		//printf("REFERENCE: %.2f; BATTERY: %.2f \r\n",adc.adc_conv.reference,data.battery_voltage);
 		
-		if (data.ac_switch_status) {	
-			// AC load invalid when AC Mains OFF
-			ac_rms_0.irms_raw = read_adc_current(L0_ADC_CH);
-			ac_rms_1.irms_raw  = read_adc_current(L1_ADC_CH);
-			ac_rms_2.irms_raw  = read_adc_current(L2_ADC_CH);
-			ac_rms_3.irms_raw  = read_adc_current(L3_ADC_CH);
-			
-			irms_running_average(ac_rms_0.irms_raw, &ac_rms_0);
-			irms_running_average(ac_rms_1.irms_raw, &ac_rms_1);
-			irms_running_average(ac_rms_2.irms_raw, &ac_rms_2);
-			irms_running_average(ac_rms_3.irms_raw, &ac_rms_3);
-			
-			data.ac_load_0 = ac_rms_0.irms;
-			data.ac_load_1 = ac_rms_1.irms;
-			data.ac_load_2 = ac_rms_2.irms;
-			data.ac_load_3 = ac_rms_3.irms;
-			
-		} else {
-			 
-			irms_running_average(0, &ac_rms_0);
-			irms_running_average(0, &ac_rms_1);
-			irms_running_average(0, &ac_rms_2);
-			irms_running_average(0, &ac_rms_3);
-			
-			data.ac_load_0 = 0;
-			data.ac_load_1 = 0;
-			data.ac_load_2 = 0;
-			data.ac_load_3 = 0;
-		}
+		
 
 		data.avg_tank_pressure = running_average(data.psig_pressure_0);
 		
@@ -2016,10 +2023,8 @@ uint8_t check_for_technical_alarms()
 	uint8_t tech_alarm = 0b0000;
 	//if (data.mpr_state == FILL && (data.ac_load_0 > compressor_overcurrent || data.ac_load_0 < compressor_undercurrent || data.compressor_temperature > compressor_overtemp)){
 	
-	/*if ((ac_rms_1.irms_raw > compressor_overcurrent || data.compressor_temperature > compressor_overtemp) || \
-			tAlarmStruct.failure_bypass_flag) {*/
-	if ((data.compressor_temperature > compressor_overtemp) || \
-		tAlarmStruct.failure_bypass_flag) {
+	if ((ac_rms_1.irms_raw > compressor_overcurrent || data.compressor_temperature > compressor_overtemp) || \
+			tAlarmStruct.failure_bypass_flag) {
 		// Compressor on AND (compressor outside current range OR compressor overtemp)
 		//data.technical_alarm_status = ALARM_COMP_FAILURE;
 		printf("TEMP: %.2f, Amps: %.2f\r\n",data.compressor_temperature, data.ac_load_1);
