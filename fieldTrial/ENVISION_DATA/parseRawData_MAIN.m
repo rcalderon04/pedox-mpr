@@ -84,6 +84,12 @@ d(end+1) = 1;
 g.duration = d;
 data = [data, g];
 
+%%
+
+%datevector = datetime(data.Timestamps,'format','MMMM-yyyy');
+
+
+
 %% Create power series for use with MPR model input
     
     v = table;
@@ -156,7 +162,7 @@ save([dirPath,'modelMPR'],'output','-v7.3');
 
 %% RUN MPR MODEL with POWER SERIES and PATIENT LOAD
 
-RunPatientModel = true;
+RunPatientModel = false;
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 if RunPatientModel
     
@@ -305,16 +311,44 @@ end
 % saveas(h,[dirPath,PR,'_CPDF_PB.png']);
 % saveas(h,[dirPath,PR,'_CPDF_PB.fig']);
 
+[y,m,~] = ymd(data.Timestamps);
+ym = [m,y];
+unique(ym,'rows');
+un = unique(ym,'rows');
+
+for i = 1:size(un,1)
+    
+    idxes = find(ym == un(i));
+    temp = data.Timestamps(idxes);
+    str = char(datetime(temp(1),'format','MMMM-yyyy'));
+    
+    h1 = figure;grid on;
+    plot(data.Timestamps(idxes),data.ACVOLTAGERMS(idxes));
+    ylabel('Voltage (AC RMS)');
+    locationStr = filename(1:strfind(filename,'_raw')-1);
+    saveas(h1,[dirPath,locationStr,'_',str,'_timeseries.png']);
+
+    stats = generatePowerData(data(idxes,:));
+    save([dirPath,'powerStats_',str],'stats');
+
+    tt = struct2table(stats.power);
+    writetable(tt,[dirPath,'_',str,'_powerOutageStats.csv']);
+    
+end
+
+str = 'all';
+
 h1 = figure;grid on;
-plot(data.TIMESTAMPUTC,data.ACVOLTAGERMS);
+plot(data.Timestamps,data.ACVOLTAGERMS);
 ylabel('Voltage (AC RMS)');
-saveas(h1,[dirPath,filename,'_timeseries.png']);
+locationStr = filename(1:strfind(filename,'_raw')-1);
+saveas(h1,[dirPath,locationStr,'_',str,'_timeseries.png']);
 
 stats = generatePowerData(data);
-save([dirPath,'powerStats'],'stats');
+save([dirPath,'powerStats_',str],'stats');
 
 tt = struct2table(stats.power);
-writetable(tt,[dirPath,'powerOutageStats.csv']);
+writetable(tt,[dirPath,'_',str,'_powerOutageStats.csv']);
 
 
 h2 = figure;grid on;hold on;
