@@ -33,6 +33,7 @@ const L21_ADC::adc_t L21_ADC::Adcs[NUM_ADC] = {
 	{ADC_POSITIVE_INPUT_PIN17},	
 	{ADC_POSITIVE_INPUT_PIN18},	
 	{ADC_POSITIVE_INPUT_PIN19},	
+	{ADC_POSITIVE_INPUT_BANDGAP},	
 };
 
 void (*L21_ADC::callbacks[NUM_ADC])() = {};
@@ -73,9 +74,23 @@ int L21_ADC::configure_adc() {
 	return init();
 }
 
-void L21_ADC::set_positive_pin(uint8_t ch) {
-	
+void L21_ADC::set_positive_pin(uint8_t ch) 
+/*
+	ch: index of ADC enumeration, above
+*/
+{
 	adc_set_positive_input(&this->adc_instance,Adcs[ch].positive_input);
+}
+
+void L21_ADC::set_positive_pin(adc_positive_input positiveInput) 
+/*
+	positiveInput: adc_feature - adc_positive_input enumeration from ASF
+*/
+{
+	adc_set_positive_input(&this->adc_instance,positiveInput);
+	
+	//Adc *const adc_module = this->adc_instance.hw;
+	//adc_module-->SAMPCTRL.reg = 0x13;
 }
 
 void L21_ADC::adc_complete_callback(struct adc_module *const module)
@@ -202,9 +217,9 @@ void L21_ADC::setAverging(uint8_t accum) {
 	}
 }
 
-float L21_ADC::getValue() 
+float L21_ADC::getAdcBitValue() 
 /*
-	RETURN: (float) - average value of result buffer
+	returns FLOAT due to averaging over adcNumSamples
 */
 {
 	float sum = 0;
@@ -213,6 +228,16 @@ float L21_ADC::getValue()
 		sum += adc_result_buffer[i];
 	}
 	res = sum / (float)adcNumSamples;
+	
+	return res;
+}
+
+float L21_ADC::getValue() 
+/*
+	RETURN: (float) - average value of result buffer
+*/
+{
+	float res = getAdcBitValue();
 	
 	// convert to voltage
 	// bit reading / total bits * reference

@@ -16,7 +16,7 @@
 #include <adc.h>
 #include <adc_callback.h>
 
-#define NUM_ADC  20
+#define NUM_ADC  21
 #define ADC_SAMPLES_MAX 500
 
 
@@ -57,6 +57,7 @@ class L21_ADC
 	int init(int r);
 	int configure_adc();
 	void set_positive_pin(uint8_t ch);
+	void set_positive_pin(adc_positive_input positiveInput);
 	void setAsDifferential(adc_negative_input neg_pin);
 	void setResolution(uint8_t res);
 	void setResolution(adc_resolution adc_res);
@@ -68,6 +69,7 @@ class L21_ADC
 	void read_asyc(uint16_t adcSamples);
 	void getValueArray(float * valueHolder);
 	
+	float getAdcBitValue();
 	float getValue();
 	
 	void configure_adc_callbacks(void);

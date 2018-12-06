@@ -358,8 +358,17 @@ int write_app_data_to_particle(char * buff, tmElements_t sysTime) {
 		memcpy(b,0,sizeof(b));
 		sprintf(b,",%d\n",COMMAND_DATA);
 		strcat(buff,b);
+		
+		//cellular.data[cellular.data_size_counter] = buff;
 		cellular.data.push_back(buff);
-	
+		
+		if (cellular.data.size() > 10) {
+			cellular.data.erase(cellular.data.begin());
+			//cellular.it = cellular.data.cbegin();
+		}
+		
+		
+		
 		// make this a VECTOR, to hold all data
 		if (cellular.awake) {
 			cellular.awake = false;
@@ -483,11 +492,11 @@ int write_csv(char * buff, char * head) {
 			
 			if (res) printf("%s :: log file data write error :: %d", logFile,res);
 			
-			} else {
-				port_pin_set_output_level(LED1, LED_ON);
-				// clear interrupt flag
-				bod33_clear_detected();
-			}
+		} else {
+			port_pin_set_output_level(LED1, LED_ON);
+			// clear interrupt flag
+			bod33_clear_detected();
+		}
 		
 			// re-enable SCREEN TOUCH interrupt
 			//extint_chan_enable_callback(FT_VM800_INTERRUPT, EXTINT_CALLBACK_TYPE_DETECT);
@@ -1383,6 +1392,9 @@ void acquireLogCallback()
 		//get data from Hardware
 		data.slpm_flow_rate = flowMeter.readFlow();
 		
+		// update ADC external reference for calculations
+		update_adc_reference(50);
+		
 		float t = read_adc(P0_ADC_CH,50);
 		data.psig_pressure_0 = conv_adc_to_p(t,P0_CONV);
 			
@@ -1398,6 +1410,8 @@ void acquireLogCallback()
 		t = read_adc(B0_ADC_CH,50);
 		data.battery_voltage = conv_adc_to_batt(t,BATT_CONV);
 	
+		//printf("REFERENCE: %.2f; BATTERY: %.2f \r\n",adc.adc_conv.reference,data.battery_voltage);
+		
 		if (data.ac_switch_status) {	
 			// AC load invalid when AC Mains OFF
 			ac_rms_0.irms_raw = read_adc_current(L0_ADC_CH);
@@ -1415,7 +1429,13 @@ void acquireLogCallback()
 			data.ac_load_2 = ac_rms_2.irms;
 			data.ac_load_3 = ac_rms_3.irms;
 			
-		} else { 
+		} else {
+			 
+			irms_running_average(0, &ac_rms_0);
+			irms_running_average(0, &ac_rms_1);
+			irms_running_average(0, &ac_rms_2);
+			irms_running_average(0, &ac_rms_3);
+			
 			data.ac_load_0 = 0;
 			data.ac_load_1 = 0;
 			data.ac_load_2 = 0;
@@ -1849,7 +1869,7 @@ void init_app()
 	
 	// Buzzer test - OFF
 	buzzer_ctrl(NONE_ALARM_DIVISOR);
-	
+		
 	while(1) {
 		
 		if (flags.flagDataCollection) {
@@ -1995,9 +2015,11 @@ uint8_t check_for_technical_alarms()
 {
 	uint8_t tech_alarm = 0b0000;
 	//if (data.mpr_state == FILL && (data.ac_load_0 > compressor_overcurrent || data.ac_load_0 < compressor_undercurrent || data.compressor_temperature > compressor_overtemp)){
-	if ((ac_rms_1.irms_raw > compressor_overcurrent || data.compressor_temperature > compressor_overtemp) || \
-			tAlarmStruct.failure_bypass_flag) {
-
+	
+	/*if ((ac_rms_1.irms_raw > compressor_overcurrent || data.compressor_temperature > compressor_overtemp) || \
+			tAlarmStruct.failure_bypass_flag) {*/
+	if ((data.compressor_temperature > compressor_overtemp) || \
+		tAlarmStruct.failure_bypass_flag) {
 		// Compressor on AND (compressor outside current range OR compressor overtemp)
 		//data.technical_alarm_status = ALARM_COMP_FAILURE;
 		printf("TEMP: %.2f, Amps: %.2f\r\n",data.compressor_temperature, data.ac_load_1);
@@ -2567,6 +2589,30 @@ float read_adc(){
 	return adc18.getValue();
 }
 */
+
+void update_adc_reference(uint16_t numsamples) 
+/*
+	update external reference by measuring internal BANDGAP reference
+	this is create accurate ADC calculations, even if EXTERNAL REFERENCE drops
+*/
+{
+	adc.set_positive_pin(ADC_POSITIVE_INPUT_SCALEDCOREVCC);
+	
+	adc.read_asyc(numsamples);
+	while (L21_ADC::adc_read_done == false) {
+	}
+	
+	// constants are calculated from Polynomial fit,
+	float adc_ref = adc.getAdcBitValue(); 
+	
+	adc.adc_conv.reference = ( adc_ref - 584.8849)/(-93.4617);
+	
+	// constants if BANDGAP is used
+	// I had an issue trying to configure bandgap, READ COMPLETE callback would never trigger
+	// datasheet says SAMPLE CONTROL register needs to the same as INPUT CHANNEL for bandgap to work
+	// but i couldn't get it to work by manually setting the bits. ASF does not provide an interface function
+	//adc.adc_conv.reference = ( adc_ref - 2650.0)/(-427.736);
+}
 
 float read_adc(uint8_t ch) {
 	// read ADC channels, I dont like WAITING for read to finish

@@ -106,6 +106,7 @@ void rtc_alarm_callback();
 
 void config_adc(void);
 
+void update_adc_reference(uint16_t numsamples);
 float read_adc(uint8_t ch);
 float read_adc(uint8_t ch, uint16_t numsamples);
 float read_adc_current(uint8_t ch);
