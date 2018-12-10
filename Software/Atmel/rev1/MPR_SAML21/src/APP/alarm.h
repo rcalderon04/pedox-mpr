@@ -61,9 +61,9 @@ const float compressor_overcurrent				= 5;	// amps
 const float compressor_undercurrent				= .2;	// amps
 const float compressor_overtemp					= 45;	// Celsius
 const float pcb_overtemp						= 50;	// Celsius
-const float battery_depletion_yield				= 3.5;	// volts
-const float battery_depletion					= 3.4;	// volts
-const float battery_depletion_hysteresis		= 3.5;	// volts
+const float battery_depletion_yield				= 3.6;	// volts
+const float battery_depletion					= 3.5;	// volts
+const float battery_depletion_hysteresis		= 3.6;	// volts
 const float rotameter_overpressure				= 30;	// psig
 const float roatmeter_underpressure				= 15;	// psig
 

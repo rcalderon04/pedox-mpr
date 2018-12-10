@@ -1397,7 +1397,7 @@ void acquireLogCallback()
 		if (data.ac_switch_status) {
 			
 			//manually set reference to 3V3, for calculations
-			adc.adc_conv.reference = 3.3;
+			//adc.adc_conv.reference = 3.3;
 			
 			// AC load invalid when AC Mains OFF
 			ac_rms_0.irms_raw = read_adc_current(L0_ADC_CH);
@@ -1418,7 +1418,8 @@ void acquireLogCallback()
 		} else {
 			// update ADC external reference for calculations
 			// v1.1.1-rc11, moved update reference to ONLY when SWITCH STATUS active
-			update_adc_reference(50);	
+			//update_adc_reference(50);	
+			
 			irms_running_average(0, &ac_rms_0);
 			irms_running_average(0, &ac_rms_1);
 			irms_running_average(0, &ac_rms_2);
