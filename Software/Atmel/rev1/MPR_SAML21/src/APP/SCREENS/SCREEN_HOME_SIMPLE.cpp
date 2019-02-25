@@ -109,7 +109,7 @@ void SCREEN_HOME_SIMPLE::Show(void){
 		FTImpl.RestoreContext();
 	}
 	
-	if (data.alarm_status) {
+	if (data.alarm_status || (data.technical_alarm_status & ALARM_FLOW_CAL_ERR_TECHNICAL_MSK)) {
 		// display SILENCE button during audible alarm condition (critical alarm)
 		FTImpl.SaveContext();
 		FTImpl.ColorRGB(255, 255, 255);
@@ -234,7 +234,7 @@ void SCREEN_HOME_SIMPLE::Show(void){
 		FTImpl.RestoreContext();
 	}
 		
-	if (data.alarm_status) {
+	if (data.alarm_status || (data.technical_alarm_status & ALARM_FLOW_CAL_ERR_TECHNICAL_MSK)) {
 		FTImpl.SaveContext();
 		FTImpl.ColorRGB(255, 255, 255);
 		FTImpl.Cmd_FGColor(0xAA0000);

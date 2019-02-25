@@ -232,7 +232,8 @@ struct AC_LOAD {
 struct SYSTEM_TIME {
 	time_t callback_time;
 	time_t oxygen_vent_start_time = 0;
-	
+	time_t low_quality_oxygen_start_time = 0;
+	time_t oxygen_concentrator_start_time = 0;
 };
 extern SYSTEM_TIME sys_time;
 

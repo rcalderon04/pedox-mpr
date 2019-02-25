@@ -664,8 +664,11 @@ void set_alarm_state(alarm_state as) {
 				case (ALARM_BATTERY_DEPLETION):
 					buzzer_ctrl(LOW_BATTERY_ALARM_DIVISOR);
 					break;
+				case (ALARM_FLOW_CAL_ERR):
+					buzzer_ctrl(FLOW_CAL_ERR_ALARM_DIVISOR);
+					break;
 				case (ALARM_POWER_FAILURE_LOW_O2_YIELD):
-					// downgraded to WARNING
+				// downgraded to WARNING
 					break;
 				default:
 				break;
@@ -1380,9 +1383,15 @@ void acquireLogCallback()
 		
 		// Internal FANS are tied to SWITCH power, so oxygen vent is dependent on switch logic
 		if (data.ac_switch_status && oxygenVent.was_power_outage) {
+			
 			// start TIMER to allow chamber venting
 			sys_time.oxygen_vent_start_time = sys_time.callback_time;
+			
+			// start TIMER to allow concentrator startup time	
+			sys_time.oxygen_concentrator_start_time = sys_time.callback_time;
+			
 			oxygenVent.was_power_outage = false;
+		
 		} else if (!data.ac_switch_status) {
 			oxygenVent.was_power_outage = true;
 		}
@@ -1471,6 +1480,23 @@ void acquireLogCallback()
 		
 		// check for technical alarms
 		check_for_technical_alarms();
+		
+		
+		/*
+			* Set audible buzzer, by priority of ALARMs
+			CHANGED: v1.1.1-rc.15
+		*/
+		if (data.alarm_status & ALARM_POWER_FAILURE_LOW_O2_CRITICAL_MSK) {
+			set_alarm_state(ALARM_POWER_FAILURE_LOW_O2);
+			} else if (data.alarm_status & ALARM_BATTERY_DEPLETION_CRITICAL_MSK) {
+			set_alarm_state(ALARM_BATTERY_DEPLETION);
+			} else if (data.alarm_status & ALARM_LOW_02_QUAL_CRITICAL_MSK) {
+			set_alarm_state(ALARM_LOW_02_QUAL);
+			} else if (data.technical_alarm_status & ALARM_FLOW_CAL_ERR_TECHNICAL_MSK) {
+			set_alarm_state(ALARM_FLOW_CAL_ERR);
+			} else {
+			set_alarm_state(ALARM_NONE);
+		}
 				
 		/* TO ERASE!!!!!
 		
@@ -1479,7 +1505,8 @@ void acquireLogCallback()
 			tAlarmStruct.failure_bypass_flag = true;
 			tAlarmStruct.failure_bypass_time = time;
 		}
-		if (tAlarmStruct.failure_bypass_flag) {
+		if (tAlarmStruct\
+		.failure_bypass_flag) {
 			
 			// Maintain Alarm compressor failure alarm during BYPASS period
 			// this isn't most elegant way since other alarms could trigger a BYPASS
@@ -1934,11 +1961,26 @@ uint8_t check_for_alarms()
 	
 	uint8_t critical_alarm = ALARM_NONE;
 	
-	if (data.o2_voltage < MPR_OXYGEN_PERCENT_MIN && data.slpm_flow_rate > minumum_o2_flow && OXGYEN_SENSOR_CONFIG) {
-		// ALARM - LOW QUALITY OXYGEN
-		//set_alarm_state(ALARM_LOW_02_QUAL);
-		
-		critical_alarm |= ALARM_LOW_02_QUAL_CRITICAL_MSK;
+	unsigned long int elapsedMinutes = (sys_time.callback_time - sys_time.oxygen_concentrator_start_time)/60;
+	static bool was_alarm_previous = false;
+	if (elapsedMinutes >= O2_TRANSIENT_TIMEOUT) {
+		if (data.o2_voltage < MPR_OXYGEN_PERCENT_MIN && data.slpm_flow_rate > minumum_o2_flow && OXGYEN_SENSOR_CONFIG) {
+			// ALARM - LOW QUALITY OXYGEN
+			
+			if (!was_alarm_previous) {
+				sys_time.low_quality_oxygen_start_time = sys_time.callback_time;
+			}
+			
+			was_alarm_previous = true;
+			elapsedMinutes = (sys_time.callback_time - sys_time.low_quality_oxygen_start_time)/60;
+			
+			if (elapsedMinutes >= O2_ALARM_MIN_PERIOD) {
+				critical_alarm |= ALARM_LOW_02_QUAL_CRITICAL_MSK;
+			}
+			
+		} else {
+			was_alarm_previous = false;
+		}
 	}
 	
 	if (!data.ac_line_status && data.battery_voltage < battery_voltage_threshold) {
@@ -1948,7 +1990,11 @@ uint8_t check_for_alarms()
 		
 		critical_alarm |= ALARM_BATTERY_DEPLETION_CRITICAL_MSK;
 		
+		battery_voltage_threshold = battery_depletion_hysteresis;
+		
 		//battery_voltage_threshold = battery_depletion_hysteresis;
+	} else {
+		battery_voltage_threshold = battery_depletion;
 	}
 	/*
 	if (data.battery_voltage > battery_voltage_threshold) {
@@ -1966,20 +2012,20 @@ uint8_t check_for_alarms()
 	
 	data.alarm_status = static_cast<uint8_t>(critical_alarm);
 	
-	if (critical_alarm == ALARM_NONE) {
-		// ALARM - NONE
-		set_alarm_state(ALARM_NONE);
-		return 0;
-	} else {
-		// set Audible alarm based on priority
-		if (critical_alarm & ALARM_POWER_FAILURE_LOW_O2_CRITICAL_MSK) {
-			set_alarm_state(ALARM_POWER_FAILURE_LOW_O2);
-		} else if (critical_alarm & ALARM_BATTERY_DEPLETION_CRITICAL_MSK) {
-			set_alarm_state(ALARM_BATTERY_DEPLETION);
-		} else if (critical_alarm & ALARM_LOW_02_QUAL_CRITICAL_MSK) {
-			set_alarm_state(ALARM_LOW_02_QUAL);
-		}
-	}
+	//if (critical_alarm == ALARM_NONE) {
+		//// ALARM - NONE
+		//set_alarm_state(ALARM_NONE);
+		//return 0;
+	//} else {
+		//// set Audible alarm based on priority
+		//if (critical_alarm & ALARM_POWER_FAILURE_LOW_O2_CRITICAL_MSK) {
+			//set_alarm_state(ALARM_POWER_FAILURE_LOW_O2);
+		//} else if (critical_alarm & ALARM_BATTERY_DEPLETION_CRITICAL_MSK) {
+			//set_alarm_state(ALARM_BATTERY_DEPLETION);
+		//} else if (critical_alarm & ALARM_LOW_02_QUAL_CRITICAL_MSK) {
+			//set_alarm_state(ALARM_LOW_02_QUAL);
+		//}
+	//}
 	
 	return 1;
 	 

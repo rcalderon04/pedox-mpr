@@ -44,6 +44,7 @@ enum alarm_state {
 
 #if (MPR_VERSION_CONFIG == 111)
 
+#define FLOW_CAL_ERR_ALARM_DIVISOR		12			// 1/16 duty
 #define LOW_O2_QUAL_ALARM_DIVISOR		12			// 1/16 duty
 #define LOW_BATTERY_ALARM_DIVISOR		12			// 1/16 duty
 #define LOW_O2_YIELD_ALARM_DIVISOR		8			// 1/8 duty
@@ -63,12 +64,18 @@ const float compressor_overtemp					= 45;	// Celsius
 const float pcb_overtemp						= 50;	// Celsius
 const float battery_depletion_yield				= 3.7;	// volts
 const float battery_depletion					= 3.55;	// volts
-const float battery_depletion_hysteresis		= 3.7;	// volts
+const float battery_depletion_hysteresis		= 3.6;	// volts
 const float rotameter_overpressure				= 30;	// psig
 const float roatmeter_underpressure				= 15;	// psig
 
 #define failure_bypass_timeout			900			// seconds
 #define O2_VENT_TIMEOUT					30			// seconds, allow FANS time to vent chamber in case of O2 leak
+
+// added on FIELD STUDY - Feb 12, 2019, v1.1.1-rc.15
+#define O2_ALARM_MIN_PERIOD				2			// minutes, minimum time of continuous low quality alarm
+#define O2_TRANSIENT_TIMEOUT			2			// minutes, time after a power outage before O2 alarm can become active
+
+
 
 struct oxygen_vent_struct {
 	bool was_power_outage = true;

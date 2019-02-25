@@ -269,7 +269,7 @@ FTImpl.ColorRGB(255, 255, 255);
 FTImpl.Cmd_Text(139, 154, 26, FT_OPT_CENTERX, "STATE");
 FTImpl.RestoreContext();
 
-if (data.alarm_status != ALARM_NONE) {
+if (data.alarm_status || (data.technical_alarm_status & ALARM_FLOW_CAL_ERR_TECHNICAL_MSK)) {
 FTImpl.SaveContext();
 FTImpl.ColorRGB(255, 255, 255);
 FTImpl.Cmd_FGColor(0xAA0000);
